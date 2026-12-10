@@ -118,6 +118,96 @@ test('check fails a missing index entry and an entry with no file', () => {
   }
 });
 
+test('check skips the size rule for a file with no measurable size', () => {
+  const root = workspace();
+  try {
+    mkdirSync(join(root, 'references'));
+    const rows = tinyCutout();
+    const a = makePng(rows);
+    const b = makePng(rows.map((row) => row.map(([r, g, , alpha]) => [r, g, 1, alpha])));
+    writeFileSync(join(root, 'references', 'vannon-portrait.png'), a);
+    writeFileSync(join(root, 'references', 'shinon-portrait.png'), b);
+    const source = '{"tool":"test"}';
+    writeFileSync(join(root, 'references', 'sources.json'), source);
+    const entry = (path, buffer, width) => ({
+      path,
+      kind: 'reference',
+      width,
+      height: width === null ? null : 3,
+      bytes: buffer.length,
+      sha256: sha256(buffer),
+      license: 'internal',
+      origin: 'test',
+      status: 'keep',
+      notes: '',
+    });
+    writeFileSync(
+      join(root, 'index', 'references.json'),
+      JSON.stringify(
+        [
+          entry('references/vannon-portrait.png', a, 3),
+          entry('references/shinon-portrait.png', b, 3),
+          entry('references/sources.json', Buffer.from(source), null),
+        ],
+        null,
+        2,
+      ),
+    );
+    const reasons = audit(root).violations.map((violation) => `${violation.path} ${violation.reason}`);
+    assert.deepEqual(reasons, []);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('check skips the size rule for an entry marked canvas: own', () => {
+  const root = workspace();
+  try {
+    mkdirSync(join(root, 'references'));
+    const rows = tinyCutout();
+    const good = makePng(rows);
+    const other = makePng(rows.map((row) => row.map(([r, g, , alpha]) => [r, g, 1, alpha])));
+    writeFileSync(join(root, 'references', 'vannon-portrait.png'), good);
+    writeFileSync(join(root, 'references', 'shinon-portrait.png'), other);
+    const red = [255, 0, 0, 255];
+    const wide = [red, red, red, red, red, red];
+    const sheet = makePng([wide, wide, wide]);
+    writeFileSync(join(root, 'references', 'chapter01-contact-sheet.png'), sheet);
+    const entry = (path, buffer, width, extra = {}) => ({
+      path,
+      kind: 'reference',
+      width,
+      height: 3,
+      bytes: buffer.length,
+      sha256: 'x' + path,
+      license: 'internal',
+      origin: 'test',
+      status: 'keep',
+      notes: '',
+      ...extra,
+    });
+    writeFileSync(
+      join(root, 'index', 'references.json'),
+      JSON.stringify(
+        [
+          entry('references/vannon-portrait.png', good, 3),
+          entry('references/shinon-portrait.png', good, 3),
+          entry('references/chapter01-contact-sheet.png', sheet, 6, {
+            canvas: 'own',
+            notes: 'montage sheet, own canvas',
+          }),
+        ],
+        null,
+        2,
+      ),
+    );
+    const reasons = audit(root).violations.map((violation) => `${violation.path} ${violation.reason}`);
+    assert.deepEqual(reasons, []);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
 test('check fails a size that differs from the family standard', () => {
   const root = workspace();
   try {

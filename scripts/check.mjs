@@ -141,7 +141,14 @@ export function audit(root) {
     for (const [file, info] of measured) {
       const rel = `${family.name}/${file}`;
       if (family.hasIndex && !entryPaths.has(rel)) add(rel, 'file has no entry in its family index');
-      if (standard && (info.width !== standard.width || info.height !== standard.height)) {
+      // A file with no measurable pixel size (a font, or a JSON provenance copy
+      // kept in its family) has no canvas to compare with the family standard.
+      const measurable = Number.isFinite(info.width) && Number.isFinite(info.height);
+      // An entry may carry `canvas: "own"` when its file cannot share the family
+      // canvas by nature, e.g. a contact sheet that montages sheets of that canvas.
+      // The reason goes in the entry notes; the size rule skips that file only.
+      const ownCanvas = entryPaths.get(rel)?.canvas === 'own';
+      if (standard && measurable && !ownCanvas && (info.width !== standard.width || info.height !== standard.height)) {
         add(rel, `size ${pretty(info)} differs from the family standard ${standard.key}`, standard.key);
       }
     }

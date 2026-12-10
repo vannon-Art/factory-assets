@@ -1,0 +1,21 @@
+{
+  "format": "factory-assets.palette/1",
+  "id": "chapter01-pov",
+  "kind": "render-palette",
+  "source": "Webkit-Factory story/recipe.mjs (main 678793b), copied 2026-12-10. No value here was chosen in the store; they are the constants the compiler already uses.",
+  "sourceRefs": {
+    "pov": "story/recipe.mjs PALETTE, lines 15-20",
+    "fallback": "story/recipe.mjs FALLBACK, line 21",
+    "fill": "story/recipe.mjs recipe.light.fill, line 152",
+    "doc": "story/INTERFACE.md line 182: light.key.color is the POV palette"
+  },
+  "tokens": {
+    "pov.vannon": "#38bdf8",
+    "pov.shinon": "#34d399",
+    "pov.lhytaria": "#fbbf24",
+    "pov.lillith": "#e879f9",
+    "pov.unknown": "#94a3b8",
+    "light.fill": "#02070d"
+  },
+  "notes": "The file header in recipe.mjs calls this 'Render palette, not canon': the key colour belongs to the POV character and the rim colour to the second figure. Strengths (key 0.24-0.46, rim 0.3-0.5, glow 0.12-0.22) depend on the pace and stay in recipe.mjs; they are not colour tokens."
+}
