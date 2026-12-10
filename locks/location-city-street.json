@@ -1,0 +1,39 @@
+{
+  "id": "city-street",
+  "label": "City street",
+  "plate": "backgrounds/city-street-night.jpg",
+  "status": "verified",
+  "anchors": [
+    "glass shopfronts lit cream on the left",
+    "pink neon signs over the right shopfronts",
+    "parked scooters on the right sidewalk",
+    "a green traffic light on a mast arm",
+    "deep puddle reflections across the foreground"
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "name": "street mouth",
+      "camera": "wide eye level from the street mouth",
+      "freeSpace": "the puddle mirror in the lower third, the far bus small at the centre"
+    },
+    {
+      "id": 2,
+      "name": "shopfront side",
+      "camera": "45 degrees from the left shopfront line",
+      "freeSpace": "the glass shopfronts on the left, the scooters and neon on the right"
+    },
+    {
+      "id": 3,
+      "name": "from above",
+      "camera": "high angle from a window above the left shopfronts",
+      "freeSpace": "the wet street and the scooter row in the lower half"
+    },
+    {
+      "id": 4,
+      "name": "puddle level",
+      "camera": "low angle from the puddle line at the kerb",
+      "freeSpace": "the reflected signs in the foreground, the shop lights above"
+    }
+  ]
+}

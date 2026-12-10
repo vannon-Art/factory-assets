@@ -1,0 +1,39 @@
+{
+  "id": "corridor-lobby",
+  "label": "Corridor lobby",
+  "plate": "backgrounds/corridor-lobby-night.jpg",
+  "status": "verified",
+  "anchors": [
+    "three lift doors with red floor indicators",
+    "a broken ceiling light panel spilling cracks",
+    "a glass entrance onto a night street",
+    "polished white tiles with wet footprints",
+    "a low reception cabinet on the left"
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "name": "lobby centre",
+      "camera": "wide eye level from the middle of the lobby",
+      "freeSpace": "the tiled floor and the wet footprints in the lower half"
+    },
+    {
+      "id": 2,
+      "name": "cabinet corner",
+      "camera": "45 degrees from the reception cabinet",
+      "freeSpace": "the cabinet on the left, the lift wall on the right"
+    },
+    {
+      "id": 3,
+      "name": "from the ceiling",
+      "camera": "high angle from the broken light panel looking down",
+      "freeSpace": "the floor pattern and the lifts below"
+    },
+    {
+      "id": 4,
+      "name": "floor level",
+      "camera": "low angle from the tiles by the lift doors",
+      "freeSpace": "the polished floor in the foreground, the lift frames above"
+    }
+  ]
+}

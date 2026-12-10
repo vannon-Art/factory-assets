@@ -1,0 +1,39 @@
+{
+  "id": "server-room",
+  "label": "Server room",
+  "plate": "backgrounds/server-room-night.jpg",
+  "status": "verified",
+  "anchors": [
+    "two rows of racks facing a central aisle",
+    "green and amber status LEDs on the racks",
+    "thick cable trays along the ceiling",
+    "light strips inlaid in the floor edges",
+    "a glass double door under a green exit sign"
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "name": "aisle head-on",
+      "camera": "wide eye level down the centre of the aisle",
+      "freeSpace": "the lit floor strips in the lower third, the glass door at the end"
+    },
+    {
+      "id": 2,
+      "name": "rack side",
+      "camera": "45 degrees from the left rack row",
+      "freeSpace": "the left racks close, the aisle depth on the right"
+    },
+    {
+      "id": 3,
+      "name": "from above",
+      "camera": "high angle from the ceiling trays looking down",
+      "freeSpace": "the aisle floor and both rack rows below"
+    },
+    {
+      "id": 4,
+      "name": "floor level",
+      "camera": "low angle from the floor at the rack base",
+      "freeSpace": "the rack base and floor strip in the foreground"
+    }
+  ]
+}

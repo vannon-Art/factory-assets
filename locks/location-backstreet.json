@@ -1,0 +1,39 @@
+{
+  "id": "backstreet",
+  "label": "Backstreet",
+  "plate": "backgrounds/backstreet-rain-night-front.jpg",
+  "status": "verified",
+  "anchors": [
+    "red-brown brick wall on the left with a black steel fire escape",
+    "two stacked pink neon shop signs on the right",
+    "a steam vent pipe at the far end",
+    "wet asphalt with pink neon reflections",
+    "a bundle of black cables crossing the sky"
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "name": "street mouth",
+      "camera": "wide eye level from the street mouth",
+      "freeSpace": "open wet asphalt in the lower third, brick wall clear on the left"
+    },
+    {
+      "id": 2,
+      "name": "corner",
+      "camera": "45 degrees from the corner",
+      "freeSpace": "the alley depth on the left, the neon signs clear on the right"
+    },
+    {
+      "id": 3,
+      "name": "window above",
+      "camera": "from a window above looking down",
+      "freeSpace": "the wet asphalt below, both walls narrowing to the steam pipe"
+    },
+    {
+      "id": 4,
+      "name": "brick wall low",
+      "camera": "low angle from the ground near the brick wall",
+      "freeSpace": "the asphalt foreground and the sign line above"
+    }
+  ]
+}

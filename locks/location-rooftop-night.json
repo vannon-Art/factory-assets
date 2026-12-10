@@ -1,0 +1,40 @@
+{
+  "id": "rooftop-night",
+  "label": "Rooftop at night",
+  "plate": "backgrounds/rooftop-night.jpg",
+  "status": "verified",
+  "note": "index/backgrounds.json marks this plate regenerate: the sky reads dusk, not night. The anchors describe the plate as it is.",
+  "anchors": [
+    "a concrete parapet wall across the frame",
+    "a tall lattice antenna mast with guy wires",
+    "a low skyline with a water tank and lit towers",
+    "a pink-to-violet dusk sky",
+    "a lit skylight in the parapet wall"
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "name": "roof centre",
+      "camera": "wide eye level from the middle of the roof",
+      "freeSpace": "the parapet line in the lower half, the antenna mast above"
+    },
+    {
+      "id": 2,
+      "name": "parapet corner",
+      "camera": "45 degrees from the parapet corner",
+      "freeSpace": "the skyline on the left, the pipe unit on the right"
+    },
+    {
+      "id": 3,
+      "name": "from above",
+      "camera": "high angle from the stairwell roof looking down",
+      "freeSpace": "the roof deck and the skylight below"
+    },
+    {
+      "id": 4,
+      "name": "parapet low",
+      "camera": "low angle from the deck at the parapet",
+      "freeSpace": "the parapet edge in the foreground, the dusk sky above it"
+    }
+  ]
+}

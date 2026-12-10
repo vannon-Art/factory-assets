@@ -1,0 +1,39 @@
+{
+  "id": "window-apartment",
+  "label": "Apartment window",
+  "plate": "backgrounds/window-apartment-night.jpg",
+  "status": "verified",
+  "anchors": [
+    "a wide window onto a lit city skyline",
+    "grey curtains tied back on both sides",
+    "an unmade bed with a rumpled duvet",
+    "a wooden chair with clothes draped over it",
+    "a TV on a dark dresser with a glass of water"
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "name": "window front",
+      "camera": "wide eye level at the window, straight on",
+      "freeSpace": "the sill and the bed edge in the lower third, the skyline above"
+    },
+    {
+      "id": 2,
+      "name": "room corner",
+      "camera": "45 degrees from the room corner by the bed",
+      "freeSpace": "the bed on the left, the dresser and TV on the right"
+    },
+    {
+      "id": 3,
+      "name": "from the ceiling",
+      "camera": "high angle from the ceiling corner looking down",
+      "freeSpace": "the floor and the rumpled bed below"
+    },
+    {
+      "id": 4,
+      "name": "bed level",
+      "camera": "low angle from the bed at the window",
+      "freeSpace": "the bed edge in the foreground, the skyline through the glass"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "format": "factory-assets.locks.style/1",
+  "style": [
+    "modern anime webtoon style",
+    "clean lineart",
+    "cel shading",
+    "soft gradients",
+    "muted realistic colors",
+    "sharp edges",
+    "consistent proportions",
+    "vertical webtoon composition",
+    "cinematic lighting"
+  ],
+  "quality": [
+    "high detail",
+    "clean silhouette",
+    "isolated cutout"
+  ],
+  "negative": [
+    "no photorealism",
+    "no 3D render",
+    "no Pixar look",
+    "no watercolor",
+    "no sketch",
+    "no text",
+    "no watermark",
+    "no logo",
+    "no extra limbs",
+    "no deformed hands",
+    "no distorted faces",
+    "no background clutter unless requested"
+  ]
+}

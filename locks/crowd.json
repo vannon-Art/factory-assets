@@ -1,0 +1,35 @@
+{
+  "format": "factory-assets.locks.crowd/1",
+  "shading": [
+    {
+      "level": "near",
+      "look": "dark silhouette",
+      "use": "front row, no interior detail, reads as a shape only"
+    },
+    {
+      "level": "mid",
+      "look": "mid grey",
+      "use": "second row, one flat value, no face detail"
+    },
+    {
+      "level": "far",
+      "look": "light grey and blurred",
+      "use": "background row, blurred, melts into the plate haze"
+    }
+  ],
+  "inventory": {
+    "singlePedestrians": 8,
+    "groups": 4,
+    "groupSize": "2-3",
+    "clusters": 1,
+    "clusterSize": "8-10",
+    "variants": [
+      "tall",
+      "short",
+      "bag",
+      "umbrella",
+      "phone",
+      "child"
+    ]
+  }
+}

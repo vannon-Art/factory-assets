@@ -1,0 +1,39 @@
+{
+  "id": "stairwell",
+  "label": "Stairwell",
+  "plate": "backgrounds/stairwell-night.jpg",
+  "status": "verified",
+  "anchors": [
+    "cracked concrete treads climbing to a bright doorway",
+    "one bare bulb on the ceiling",
+    "red and black graffiti on the left wall",
+    "steel handrails on both walls",
+    "a beam of cold light through the open door"
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "name": "at the foot",
+      "camera": "wide eye level from the bottom step",
+      "freeSpace": "the treads filling the lower half, the bright doorway above"
+    },
+    {
+      "id": 2,
+      "name": "mid flight",
+      "camera": "45 degrees from the middle of the flight",
+      "freeSpace": "the left handrail and graffiti close, the door frame beyond"
+    },
+    {
+      "id": 3,
+      "name": "from above",
+      "camera": "high angle from the top landing looking down",
+      "freeSpace": "the whole flight below, the cracked treads in the middle"
+    },
+    {
+      "id": 4,
+      "name": "low",
+      "camera": "low angle up the flight from the floor",
+      "freeSpace": "the bottom step in the foreground, the bulb and the light beam above"
+    }
+  ]
+}

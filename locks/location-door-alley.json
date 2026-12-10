@@ -1,0 +1,39 @@
+{
+  "id": "door-alley",
+  "label": "Door alley",
+  "plate": "backgrounds/door-alley-night.jpg",
+  "status": "verified",
+  "anchors": [
+    "a grey steel back door with a small vent grille",
+    "a warm caged wall lamp above the door",
+    "green wheelie bins on both sides",
+    "torn posters on the brick walls",
+    "large puddles on broken concrete paving"
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "name": "door front",
+      "camera": "wide eye level straight at the door",
+      "freeSpace": "the puddled paving in the lower third, the door centred"
+    },
+    {
+      "id": 2,
+      "name": "bin corner",
+      "camera": "45 degrees from the bin corner on the left",
+      "freeSpace": "the bins on the left, the brick wall and posters on the right"
+    },
+    {
+      "id": 3,
+      "name": "from above",
+      "camera": "high angle from the wall lamp looking down",
+      "freeSpace": "the wet paving and the puddle reflections below"
+    },
+    {
+      "id": 4,
+      "name": "puddle level",
+      "camera": "low angle from the puddle line at the threshold",
+      "freeSpace": "the reflected lamp in the foreground, the door above"
+    }
+  ]
+}
