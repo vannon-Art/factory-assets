@@ -553,6 +553,19 @@
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
   },
   {
+    "path": "references/lillith-guard-defensive.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 67115,
+    "sha256": "1dbd1857c056d1456d93081c483c642ca451d299ff514ec58baf375528432469",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/db04e631-cbec-4ce8-ad12-fdaf73565067.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch slot exact faces (lillith guard defensive), key green"
+  },
+  {
     "path": "references/lillith-hero-heroic.jpg",
     "kind": "reference",
     "width": 832,
@@ -564,6 +577,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/c05856de-213f-422b-a4f9-e7771c98479a.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
+    "path": "references/lillith-lean-amused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 75120,
+    "sha256": "fd3467c17d388acfd8742055e8f7a520b81065f899e10fe38d70a855585a0b61",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/16ed5642-3c15-45ec-b8c8-b084ae9a4981.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch slot exact faces (lillith lean amused), key green"
   },
   {
     "path": "references/lillith-lean-smirk-raw.jpg",
@@ -668,6 +694,19 @@
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-shocked.png."
   },
   {
+    "path": "references/lillith-walk-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 73330,
+    "sha256": "31067d2f7b2cf68c2e9509fbab63af493bee90d5592388684065f0dbb7a5b77e",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/d61109f7-9b63-4981-9d50-84c830ea0536.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch slot exact faces (lillith walk focused), key green"
+  },
+  {
     "path": "references/lillith-walk-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -692,6 +731,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/080830c1-3b27-42e7-a09a-2bd37ddcc9bf.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
+    "path": "references/shinon-close-arms-crossed-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 83654,
+    "sha256": "263f32f2ac8dbdcd12869c72e15c7be5cdf50cbc08c1dbce650cfa2721fe0a8d",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/fafa78d3-a861-4327-8c41-df698f83fd9f.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch slot exact faces (shinon arms-crossed focused), key green"
   },
   {
     "path": "references/shinon-close-challenged.jpg",
@@ -1080,6 +1132,19 @@
     "notes": "chroma green source for the keyer, batch movement poses (shinon walk neutral), key green"
   },
   {
+    "path": "references/shinon-walk-wary.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 57537,
+    "sha256": "953cf025d449d93d13805d733f5dc1a2df8dfc8a922926b417046d2c26913479",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/3f9236c9-fe4a-4dc2-8e1d-44f3127b032c.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch slot exact faces (shinon walk wary), key green"
+  },
+  {
     "path": "references/sources.json",
     "kind": "reference",
     "width": null,
@@ -1103,6 +1168,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/867f22c9-3eac-400e-84f3-cd4d05cf8f00.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close stand emotions (challenged), key green"
+  },
+  {
+    "path": "references/vannon-close-concerned.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 107501,
+    "sha256": "5b6eff22bff250b2aa0565e1cc103ff26f5ff746baf8af87e8449e53e0e10124",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/70ac48b5-5857-439f-86f9-a9c3d73db5f7.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch slot exact faces (vannon close concerned), key green"
   },
   {
     "path": "references/vannon-close-defensive-raw.jpg",
@@ -1374,6 +1452,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/vannon-walk-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 62015,
+    "sha256": "2e97bb3ce24983228bf8a3ebfc0d123421894d37fac4a747d625039c31edfdde",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/c91b8e1c-129d-428a-bd9e-915981f411bd.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch slot exact faces (vannon walk focused), key green"
+  },
+  {
     "path": "references/vannon-walk-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -1502,6 +1593,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/101d211c-c21e-4191-b445-2e48affdad78.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
+    "path": "references/vex-stand-defensive.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 60433,
+    "sha256": "68dff7dff582e435d27248c9b9ade9639ea1e85a93febc49ba564f261c0e5658",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/86bbb338-7275-42ba-b8c8-57193b811aae.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch slot exact faces (vex stand defensive), key green"
   },
   {
     "path": "references/vex-stand-neutral.jpg",

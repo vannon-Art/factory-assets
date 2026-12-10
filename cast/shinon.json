@@ -45,8 +45,8 @@
   },
   "cells": {
     "close": {
-      "filledCells": 9,
-      "emptyCells": 108,
+      "filledCells": 10,
+      "emptyCells": 107,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -333,8 +333,14 @@
             "angles": []
           },
           "focused": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-close-arms-crossed-focused.png",
+                "nameAngle": null
+              }
+            ]
           },
           "skeptical": {
             "filled": false,
@@ -602,8 +608,8 @@
       }
     },
     "full": {
-      "filledCells": 10,
-      "emptyCells": 107,
+      "filledCells": 11,
+      "emptyCells": 106,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -841,8 +847,14 @@
             ]
           },
           "wary": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-walk-wary.png",
+                "nameAngle": null
+              }
+            ]
           },
           "focused": {
             "filled": false,
@@ -1211,7 +1223,7 @@
         "unknown": 0
       },
       "arms-crossed": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1276,7 +1288,7 @@
         "unknown": 0
       },
       "walk": {
-        "front": 1,
+        "front": 2,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1328,13 +1340,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 77,
+    "assets": 79,
     "unfiled": 51,
-    "filledCells": 19,
-    "emptyCells": 215,
+    "filledCells": 21,
+    "emptyCells": 213,
     "totalCombinations": 234,
-    "filledSlots": 19,
-    "emptySlots": 1151,
+    "filledSlots": 21,
+    "emptySlots": 1149,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1361,17 +1373,17 @@
     },
     {
       "framing": "close",
-      "pose": "arms-crossed",
-      "missingCells": 13,
-      "totalCells": 13,
-      "score": 910
-    },
-    {
-      "framing": "close",
       "pose": "desk",
       "missingCells": 10,
       "totalCells": 13,
       "score": 900
+    },
+    {
+      "framing": "close",
+      "pose": "arms-crossed",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 840
     },
     {
       "framing": "close",
@@ -1439,9 +1451,9 @@
     {
       "framing": "full",
       "pose": "walk",
-      "missingCells": 12,
+      "missingCells": 11,
       "totalCells": 13,
-      "score": 480
+      "score": 440
     },
     {
       "framing": "full",
