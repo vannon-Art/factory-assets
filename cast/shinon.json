@@ -45,8 +45,8 @@
   },
   "cells": {
     "close": {
-      "filledCells": 6,
-      "emptyCells": 111,
+      "filledCells": 7,
+      "emptyCells": 110,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -135,6 +135,11 @@
           "wary": {
             "filled": true,
             "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-close-desk-wary-v2.png",
+                "nameAngle": null
+              },
               {
                 "angle": "front",
                 "path": "cutouts/shinon-close-desk-wary.png",
@@ -567,8 +572,14 @@
             "angles": []
           },
           "heroic": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-close-hero-heroic.png",
+                "nameAngle": null
+              }
+            ]
           }
         }
       }
@@ -1144,7 +1155,7 @@
         "unknown": 0
       },
       "desk": {
-        "front": 3,
+        "front": 4,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1193,7 +1204,7 @@
         "unknown": 0
       },
       "hero": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1282,29 +1293,29 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 69,
+    "assets": 71,
     "unfiled": 51,
-    "filledCells": 13,
-    "emptyCells": 221,
+    "filledCells": 14,
+    "emptyCells": 220,
     "totalCombinations": 234,
-    "filledSlots": 13,
-    "emptySlots": 1157,
+    "filledSlots": 14,
+    "emptySlots": 1156,
     "totalSlots": 1170
   },
   "gaps": [
-    {
-      "framing": "close",
-      "pose": "hero",
-      "missingCells": 13,
-      "totalCells": 13,
-      "score": 1040
-    },
     {
       "framing": "close",
       "pose": "stand",
       "missingCells": 10,
       "totalCells": 13,
       "score": 1000
+    },
+    {
+      "framing": "close",
+      "pose": "hero",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 960
     },
     {
       "framing": "full",

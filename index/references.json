@@ -155,6 +155,19 @@
     "notes": "chroma green source for the keyer, batch close desk 1, key green"
   },
   {
+    "path": "references/lhytaria-close-desk-wary-v2.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 78540,
+    "sha256": "bd3449ec9ae37adbc3941856e9bf8f6718ebfb64b7637bfde73f1730a73ca096",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/2904cc22-c53d-4e5e-a6bd-834ef7c9984e.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero and re-shoots (desk wary re-shoot), key green"
+  },
+  {
     "path": "references/lhytaria-close-desk-wary.jpg",
     "kind": "reference",
     "width": 832,
@@ -179,6 +192,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/ff7632ac-17d2-407b-9c30-cf4dc432e7db.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
+  },
+  {
+    "path": "references/lhytaria-close-hero-heroic.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 94536,
+    "sha256": "830123e0c0525a512a53681d79cffa33f0c56b719afb9a692f703dd82c250974",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/7070ff17-efd5-4858-ba5b-e35459468f41.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero and re-shoots (hero heroic), key green"
   },
   {
     "path": "references/lhytaria-close-neutral.jpg",
@@ -384,6 +410,19 @@
     "notes": "chroma green source for the keyer, batch close desk 1, key green"
   },
   {
+    "path": "references/lillith-close-desk-wary-v2.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 83212,
+    "sha256": "e043b33fd5d2c887e8f281d77d47a6037083916e53caf9771249ca431d34431e",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/4d26648c-6683-4e5e-bf0e-08f23c7fa5d6.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero and re-shoots (desk wary re-shoot), key green"
+  },
+  {
     "path": "references/lillith-close-desk-wary.jpg",
     "kind": "reference",
     "width": 832,
@@ -408,6 +447,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/d41d8a7a-630c-4136-984b-8f9728843c7b.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
+  },
+  {
+    "path": "references/lillith-close-hero-heroic.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 97090,
+    "sha256": "abdd4ae51d45e96528ad2a04eda954f690ff517ffb95291d8b97787eb8c9a10d",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/34a66df7-4cef-47f3-b11d-c5ddcbb08029.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero and re-shoots (hero heroic), key green"
   },
   {
     "path": "references/lillith-close-neutral.jpg",
@@ -602,6 +654,19 @@
     "notes": "chroma green source for the keyer, batch close desk 1, key green"
   },
   {
+    "path": "references/shinon-close-desk-wary-v2.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 81594,
+    "sha256": "46a24e3213678b5d79a152d158d325c5f08763029866e5a9a3940d8df8624fd0",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/f3591893-e83e-439a-8f0f-607af5f1d08d.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero and re-shoots (desk wary re-shoot), key green"
+  },
+  {
     "path": "references/shinon-close-desk-wary.jpg",
     "kind": "reference",
     "width": 832,
@@ -626,6 +691,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/f31760fd-2503-4b3b-88bf-e1a798dda480.jpg",
     "status": "keep",
     "notes": "chroma red source for the keyer, batch close emotions 1, key red"
+  },
+  {
+    "path": "references/shinon-close-hero-heroic.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 94282,
+    "sha256": "a4f1640e775a3caf21ac58b12b3f8951bf487fabe70a43546e0332baf0f8f90e",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/42f3f954-7d7f-4f30-bad1-8199cd8fb6a2.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero and re-shoots (hero heroic), key green"
   },
   {
     "path": "references/shinon-close-neutral-red.jpg",
@@ -870,6 +948,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/vannon-close-desk-focused-v2.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 101291,
+    "sha256": "4ea0704260fe49fbb0727512b2037928611d40bb0c66d9f943e941baa0106bfc",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/60a33149-cd01-421e-be7b-b21814b5e47e.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero and re-shoots (desk focused re-shoot), key green"
+  },
+  {
     "path": "references/vannon-close-desk-focused.jpg",
     "kind": "reference",
     "width": 832,
@@ -920,6 +1011,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/9aa04772-75f9-4482-a444-dfd73d01b5e7.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
+  },
+  {
+    "path": "references/vannon-close-hero-heroic.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 108213,
+    "sha256": "f5f6e946edcd3455d286ff5b90847218731b4517ced870aa4bce28225733bfa7",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/b827e1b1-5882-4ca2-a1d1-8aa5302e3c82.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero and re-shoots (hero heroic), key green"
   },
   {
     "path": "references/vannon-close-neutral.jpg",
