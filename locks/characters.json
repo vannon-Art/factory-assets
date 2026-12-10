@@ -51,6 +51,24 @@
         "key": "#e879f9",
         "fill": "#02070d"
       }
+    },
+    "vex": {
+      "id": "vex",
+      "name": "Vex",
+      "role": "antagonist",
+      "identity": "tall man, 40s",
+      "hair": "silver-grey undercut",
+      "eyes": "cold grey",
+      "outfit": "long charcoal coat with dark red lining, black gloves, polished shoes"
+    },
+    "morrow": {
+      "id": "morrow",
+      "name": "Morrow",
+      "role": "antagonist",
+      "identity": "broad man",
+      "hair": "shaved head",
+      "face": "scar across one brow",
+      "outfit": "dark tactical vest over a grey shirt, heavy boots, taped knuckles"
     }
   }
 }

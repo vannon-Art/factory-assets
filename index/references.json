@@ -1,5 +1,31 @@
 [
   {
+    "path": "references/animal-crow-perched.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 62807,
+    "sha256": "2610e33ff880087557f7ca96ec95e353e38cb0c5af8e71d0366340ff2f6d93e4",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/98f38aa3-bded-4571-b0ed-e4e014106b7a.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
+    "path": "references/animal-dog-stray.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 115922,
+    "sha256": "e9ff8416b384a2e172fbc05d7164cadb8882202b7975271523a0aa6bf648f336",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/09209752-389e-4c59-a742-c6f7aacfb859.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
     "path": "references/chapter01-contact-sheet.jpg",
     "kind": "reference",
     "width": 994,
@@ -127,6 +153,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lhytaria-hero-heroic.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 71932,
+    "sha256": "9b2308cda0a43545ed25750cf865e0453c89f0e9b5db058ca22faeba07342c9b",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/a4c5e11b-2899-4d6e-8d89-882a57678573.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
     "path": "references/lhytaria-portrait.jpg",
     "kind": "reference",
     "width": 880,
@@ -215,6 +254,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lillith-hero-heroic.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 75929,
+    "sha256": "ef0419974a7ef5436c3a0d5f4423e69cb3130d87a6e07e0061a03d5a6832dd03",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/c05856de-213f-422b-a4f9-e7771c98479a.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
     "path": "references/lillith-lean-smirk-raw.jpg",
     "kind": "reference",
     "width": 880,
@@ -291,6 +343,19 @@
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-shocked.png."
   },
   {
+    "path": "references/morrow-stand-tense.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 73476,
+    "sha256": "ebe3c32cd06e151bcd22e94e3a394132c2d6b46cab1746bef26692001a729e2c",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/080830c1-3b27-42e7-a09a-2bd37ddcc9bf.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
     "path": "references/shinon-close-concerned-raw.jpg",
     "kind": "reference",
     "width": 880,
@@ -313,6 +378,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/shinon-command.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/shinon-command.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/shinon-hero-heroic.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 72116,
+    "sha256": "7bcab808f2076addd9b892be7e251396f6216692d646af25c39acf629e63ea1e",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/311b743a-f021-4712-bf68-9a78e71a2c3c.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
   },
   {
     "path": "references/shinon-portrait.jpg",
@@ -427,6 +505,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/vannon-hero-heroic.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 73927,
+    "sha256": "17a914e1034fb5a13ad1916c4916c4eca0c2de32b6f7bda5dea8e62ab09a89ae",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/4924f8ff-06f8-473a-88a3-e05d8df0b3e3.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
     "path": "references/vannon-portrait.jpg",
     "kind": "reference",
     "width": 880,
@@ -501,5 +592,18 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/vannon-stand-wary.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/vannon-stand-wary.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/vex-stand-cold.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 52025,
+    "sha256": "7fc88a0fd86df930622da6080d9161a6d3c77880018ee7d25f1654ec823c18fd",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/101d211c-c21e-4191-b445-2e48affdad78.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
   }
 ]

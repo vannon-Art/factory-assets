@@ -1,5 +1,47 @@
 [
   {
+    "path": "extras/animal-crow-perched.png",
+    "kind": "extra",
+    "width": 710,
+    "height": 869,
+    "canvas": "own",
+    "bytes": 387052,
+    "sha256": "a9e553c8ce3e3b7806fe0d46dc894289f0a4eb97c27cd6d75693ac4706673a3b",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "black crow, perched, coverage 41.60%, soft edge 3522 px, bbox 88,218 702x861, none; side profile, not front",
+    "role": "black crow, perched",
+    "view": "profile",
+    "hasText": false,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 360339,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "extras/animal-dog-stray.png",
+    "kind": "extra",
+    "width": 671,
+    "height": 1082,
+    "canvas": "own",
+    "bytes": 783820,
+    "sha256": "8da280a8ca5d44c3031a855b3f25b80d1196280b1b4bad993a9554691e5f3fb5",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "wet stray dog, coverage 42.88%, soft edge 6635 px, bbox 102,114 663x1074, faint green-tinted fur edge pixels attached to the silhouette, no floating debris; side profile, not front",
+    "role": "wet stray dog",
+    "view": "profile",
+    "hasText": false,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 414675,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "extras/extra-cat-stray.png",
     "kind": "extra",
     "width": 744,

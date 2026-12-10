@@ -78,6 +78,39 @@ export const SOURCES = [
   { name: 'shinon-stand-embarrassed', family: 'cutouts', character: 'shinon', emotion: 'embarrassed', gaze: 'left' },
   { name: 'lhytaria-stand-embarrassed', family: 'cutouts', character: 'lhytaria', emotion: 'embarrassed', gaze: 'left' },
   { name: 'lillith-stand-embarrassed', family: 'cutouts', character: 'lillith', emotion: 'embarrassed', gaze: 'left' },
+  // Batch hero/antagonist/animal 1. The four leads in the hero pose, two new
+  // antagonists, two animals. `inventory` overrides the default stand/neutral
+  // cell for the rows where the shot proves something else.
+  {
+    name: 'vannon-hero-heroic',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { pose: 'hero', emotion: 'heroic' },
+  },
+  {
+    name: 'shinon-hero-heroic',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { pose: 'hero', emotion: 'heroic' },
+  },
+  {
+    name: 'lhytaria-hero-heroic',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { pose: 'hero', emotion: 'heroic' },
+  },
+  {
+    name: 'lillith-hero-heroic',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { pose: 'hero', emotion: 'heroic' },
+  },
+  // `cold` and `tense` are not matrix emotions, so the emotion stays unknown and
+  // counts as a gap. The pose is the plain stand the shot shows.
+  { name: 'vex-stand-cold', family: 'cutouts', character: 'vex', inventory: { pose: 'stand' } },
+  { name: 'morrow-stand-tense', family: 'cutouts', character: 'morrow', inventory: { pose: 'stand' } },
+  { name: 'animal-crow-perched', family: 'extras', role: 'black crow, perched' },
+  { name: 'animal-dog-stray', family: 'extras', role: 'wet stray dog' },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.
@@ -214,16 +247,28 @@ function entryCommand(row) {
   if (row.family === 'extras') {
     return `${base} --role "${row.role}" --view front --has-text false`;
   }
-  return `${base} --character ${row.character} --pose ${row.pose} --emotion ${row.emotion} --angle ${row.angle} --framing ${row.framing} --gaze ${row.gaze} --has-text false --empty-background true`;
+  // A row may carry its inventory flat (`pose`, `emotion`, `gaze`) or as one
+  // `inventory` object. Both win over the stand/neutral default, so a row only
+  // states what its shot proves.
+  const inventory = { ...CAST_INVENTORY, ...(row.inventory ?? {}) };
+  for (const key of ['pose', 'emotion', 'angle', 'framing', 'gaze']) {
+    if (row[key]) inventory[key] = row[key];
+  }
+  return `${base} --character ${row.character} --pose ${inventory.pose} --emotion ${inventory.emotion} --angle ${inventory.angle} --framing ${inventory.framing} --gaze ${inventory.gaze} --has-text false --empty-background true`;
 }
 
 async function main() {
   const root = resolve(process.argv[2] ?? process.cwd());
   const inDir = resolve(root, flag('in', 'references'));
   const margin = Number(flag('margin', String(MARGIN)));
+  // `--only a,b` keys just those rows, so adding a batch never rewrites the
+  // committed cut-outs of an earlier batch.
+  const only = flag('only', null);
+  const wanted = only ? new Set(only.split(',').map((name) => name.trim())) : null;
 
   const rows = [];
   for (const source of SOURCES) {
+    if (wanted && !wanted.has(source.name)) continue;
     const input = join(inDir, `${source.name}.jpg`);
     let raw;
     try {

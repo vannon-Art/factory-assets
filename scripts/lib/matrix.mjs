@@ -8,7 +8,7 @@ import { basename } from 'node:path';
 
 export const UNKNOWN = 'unknown';
 
-export const CHARACTERS = ['vannon', 'lillith', 'shinon', 'lhytaria'];
+export const CHARACTERS = ['vannon', 'lillith', 'shinon', 'lhytaria', 'vex', 'morrow'];
 export const POSES = ['stand', 'desk', 'lean', 'walk', 'arms-crossed', 'command', 'sit', 'guard', 'hero'];
 export const EMOTIONS = [
   'neutral',
@@ -23,6 +23,7 @@ export const EMOTIONS = [
   'defensive',
   'shocked',
   'embarrassed',
+  'heroic',
 ];
 export const ANGLES = ['front', 'three-quarter', 'profile', 'back', UNKNOWN];
 export const FRAMINGS = ['close', 'full'];
@@ -70,6 +71,7 @@ export const POSE_USAGE = {
   walk: 5,
   sit: 4,
   guard: 3,
+  hero: 8,
 };
 
 export const EMOTION_PRIORITY = {
@@ -85,6 +87,7 @@ export const EMOTION_PRIORITY = {
   afraid: 3,
   shocked: 6,
   embarrassed: 4,
+  heroic: 7,
 };
 
 export const ANGLE_PRIORITY = {

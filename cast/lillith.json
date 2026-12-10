@@ -26,7 +26,8 @@
       "afraid",
       "defensive",
       "shocked",
-      "embarrassed"
+      "embarrassed",
+      "heroic"
     ],
     "angles": [
       "front",
@@ -39,14 +40,14 @@
       "close",
       "full"
     ],
-    "cellsPerFraming": 108,
-    "slotsPerFraming": 540
+    "cellsPerFraming": 117,
+    "slotsPerFraming": 585
   },
   "cells": {
     "close": {
       "filledCells": 0,
-      "emptyCells": 108,
-      "totalCells": 108,
+      "emptyCells": 117,
+      "totalCells": 117,
       "grid": {
         "stand": {
           "neutral": {
@@ -94,6 +95,10 @@
             "angles": []
           },
           "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
             "filled": false,
             "angles": []
           }
@@ -146,6 +151,10 @@
           "embarrassed": {
             "filled": false,
             "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
           }
         },
         "lean": {
@@ -194,6 +203,10 @@
             "angles": []
           },
           "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
             "filled": false,
             "angles": []
           }
@@ -246,6 +259,10 @@
           "embarrassed": {
             "filled": false,
             "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
           }
         },
         "arms-crossed": {
@@ -294,6 +311,10 @@
             "angles": []
           },
           "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
             "filled": false,
             "angles": []
           }
@@ -346,6 +367,10 @@
           "embarrassed": {
             "filled": false,
             "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
           }
         },
         "sit": {
@@ -394,6 +419,10 @@
             "angles": []
           },
           "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
             "filled": false,
             "angles": []
           }
@@ -446,6 +475,10 @@
           "embarrassed": {
             "filled": false,
             "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
           }
         },
         "hero": {
@@ -496,14 +529,18 @@
           "embarrassed": {
             "filled": false,
             "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
           }
         }
       }
     },
     "full": {
-      "filledCells": 4,
-      "emptyCells": 104,
-      "totalCells": 108,
+      "filledCells": 5,
+      "emptyCells": 112,
+      "totalCells": 117,
       "grid": {
         "stand": {
           "neutral": {
@@ -577,6 +614,10 @@
                 "nameAngle": null
               }
             ]
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
           }
         },
         "desk": {
@@ -625,6 +666,10 @@
             "angles": []
           },
           "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
             "filled": false,
             "angles": []
           }
@@ -677,6 +722,10 @@
           "embarrassed": {
             "filled": false,
             "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
           }
         },
         "walk": {
@@ -725,6 +774,10 @@
             "angles": []
           },
           "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
             "filled": false,
             "angles": []
           }
@@ -777,6 +830,10 @@
           "embarrassed": {
             "filled": false,
             "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
           }
         },
         "command": {
@@ -825,6 +882,10 @@
             "angles": []
           },
           "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
             "filled": false,
             "angles": []
           }
@@ -877,6 +938,10 @@
           "embarrassed": {
             "filled": false,
             "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
           }
         },
         "guard": {
@@ -925,6 +990,10 @@
             "angles": []
           },
           "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
             "filled": false,
             "angles": []
           }
@@ -977,6 +1046,16 @@
           "embarrassed": {
             "filled": false,
             "angles": []
+          },
+          "heroic": {
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lillith-hero-heroic.png",
+                "nameAngle": null
+              }
+            ]
           }
         }
       }
@@ -1113,7 +1192,7 @@
         "unknown": 0
       },
       "hero": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1130,141 +1209,141 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 55,
+    "assets": 56,
     "unfiled": 51,
-    "filledCells": 4,
-    "emptyCells": 212,
-    "totalCombinations": 216,
-    "filledSlots": 4,
-    "emptySlots": 1076,
-    "totalSlots": 1080
+    "filledCells": 5,
+    "emptyCells": 229,
+    "totalCombinations": 234,
+    "filledSlots": 5,
+    "emptySlots": 1165,
+    "totalSlots": 1170
   },
   "gaps": [
     {
       "framing": "close",
       "pose": "stand",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 1200
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 1300
     },
     {
       "framing": "close",
       "pose": "desk",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 1080
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 1170
     },
     {
       "framing": "close",
       "pose": "hero",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 960
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 1040
     },
     {
       "framing": "full",
       "pose": "desk",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 864
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 936
     },
     {
       "framing": "close",
       "pose": "lean",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 840
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 910
     },
     {
       "framing": "close",
       "pose": "arms-crossed",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 840
-    },
-    {
-      "framing": "full",
-      "pose": "hero",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 768
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 910
     },
     {
       "framing": "close",
       "pose": "command",
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 780
+    },
+    {
+      "framing": "full",
+      "pose": "hero",
       "missingCells": 12,
-      "totalCells": 12,
-      "score": 720
+      "totalCells": 13,
+      "score": 768
     },
     {
       "framing": "full",
       "pose": "lean",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 672
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 728
     },
     {
       "framing": "full",
       "pose": "arms-crossed",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 672
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 728
     },
     {
       "framing": "full",
       "pose": "stand",
-      "missingCells": 8,
-      "totalCells": 12,
-      "score": 640
+      "missingCells": 9,
+      "totalCells": 13,
+      "score": 720
     },
     {
       "framing": "close",
       "pose": "walk",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 600
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 650
     },
     {
       "framing": "full",
       "pose": "command",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 576
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 624
     },
     {
       "framing": "close",
       "pose": "sit",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 480
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 520
     },
     {
       "framing": "full",
       "pose": "walk",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 480
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 520
     },
     {
       "framing": "full",
       "pose": "sit",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 384
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 416
     },
     {
       "framing": "close",
       "pose": "guard",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 360
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 390
     },
     {
       "framing": "full",
       "pose": "guard",
-      "missingCells": 12,
-      "totalCells": 12,
-      "score": 288
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 312
     }
   ],
   "wanted": [

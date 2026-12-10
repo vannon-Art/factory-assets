@@ -78,6 +78,32 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lhytaria-hero-heroic.png",
+    "kind": "cutout",
+    "width": 529,
+    "height": 1164,
+    "canvas": "own",
+    "bytes": 446168,
+    "sha256": "9fa06881192633351f825d50b6392740b2e7b70f5501a7cdd5884cbbde464c15",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria hero heroic, coverage 41.61%, soft edge 3907 px, bbox 157,60 521x1156, none",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "hero",
+    "emotion": "heroic",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 359537,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lhytaria-stand-afraid.png",
     "kind": "cutout",
     "width": 496,
@@ -234,6 +260,32 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lillith-hero-heroic.png",
+    "kind": "cutout",
+    "width": 687,
+    "height": 1192,
+    "canvas": "own",
+    "bytes": 575028,
+    "sha256": "5502bdcd34dfa6c4b3091621ae61d03836b8342db471d75fd715ac045bd610db",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith hero heroic, coverage 42.25%, soft edge 3415 px, bbox 89,37 679x1184, none",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "hero",
+    "emotion": "heroic",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 472892,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lillith-lean-smirk.png",
     "kind": "cutout",
     "width": 408,
@@ -364,6 +416,32 @@
     }
   },
   {
+    "path": "cutouts/morrow-stand-tense.png",
+    "kind": "cutout",
+    "width": 478,
+    "height": 1159,
+    "canvas": "own",
+    "bytes": 451810,
+    "sha256": "bfc33b63094c239332d7beff62e008bac43d56c9a0c4d91c2e207034ac32fe24",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "morrow stand, coverage 56.14%, soft edge 3888 px, bbox 182,52 470x1151, none. Name says tense, the matrix has no such emotion, so emotion is unknown",
+    "hasText": false,
+    "character": "morrow",
+    "pose": "stand",
+    "emotion": "unknown",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 242985,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/shinon-close-concerned.png",
     "kind": "cutout",
     "width": 846,
@@ -414,6 +492,32 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
+  },
+  {
+    "path": "cutouts/shinon-hero-heroic.png",
+    "kind": "cutout",
+    "width": 671,
+    "height": 1208,
+    "canvas": "own",
+    "bytes": 449266,
+    "sha256": "b70bf828823a1d9bf209bc901ebb40c2019d9af7de69cd0b70008b3564bdd77d",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon hero heroic, coverage 36.28%, soft edge 4058 px, bbox 90,27 663x1200, none; the cyan suit trim reads as green in a raw pixel count, the edge itself is clean",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "hero",
+    "emotion": "heroic",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 516459,
+      "cornersTransparent": true
+    }
   },
   {
     "path": "cutouts/shinon-stand-afraid.png",
@@ -598,6 +702,32 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/vannon-hero-heroic.png",
+    "kind": "cutout",
+    "width": 596,
+    "height": 1190,
+    "canvas": "own",
+    "bytes": 531820,
+    "sha256": "514e7a92e72ddb5e5ef55a80de125f6407a8962963851ee743b4818a94ae4961",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon hero heroic, coverage 45.52%, soft edge 2717 px, bbox 112,40 588x1182, none",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "hero",
+    "emotion": "heroic",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 386374,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/vannon-stand-afraid.png",
     "kind": "cutout",
     "width": 501,
@@ -726,6 +856,32 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
+  },
+  {
+    "path": "cutouts/vex-stand-cold.png",
+    "kind": "cutout",
+    "width": 393,
+    "height": 1155,
+    "canvas": "own",
+    "bytes": 301255,
+    "sha256": "301b1fe90f4bd1dece2fbbd957f9e9ed928bcd1e6a7ec9dc8c98dee786ef964d",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "vex stand, coverage 53.12%, soft edge 3505 px, bbox 240,58 385x1147, regenerate: three detached specks of 43-59 px float beside the shoes (ground shadow fragments), silhouette otherwise clean. Name says cold, the matrix has no such emotion, so emotion is unknown",
+    "hasText": false,
+    "character": "vex",
+    "pose": "stand",
+    "emotion": "unknown",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 212818,
+      "cornersTransparent": true
+    }
   },
   {
     "path": "cutouts/tpl-lhytaria-critical-standard-close-a.png",
