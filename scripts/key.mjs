@@ -298,6 +298,33 @@ export const SOURCES = [
     character: 'lillith',
     inventory: { framing: 'close', pose: 'stand', emotion: 'focused' },
   },
+  // Batch close desk 1: the close/desk/neutral cell for all four leads. Waist-up,
+  // seated at a desk edge, one hand on the desk. All four on green; green was
+  // never Shinon's problem and is the shortest path.
+  {
+    name: 'vannon-close-desk-neutral',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'neutral' },
+  },
+  {
+    name: 'shinon-close-desk-neutral',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'neutral' },
+  },
+  {
+    name: 'lhytaria-close-desk-neutral',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'neutral' },
+  },
+  {
+    name: 'lillith-close-desk-neutral',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'neutral' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.

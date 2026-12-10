@@ -129,6 +129,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lhytaria-close-desk-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 88074,
+    "sha256": "8e3d757d57c8b7c3bc894580c039a33b2ad10edab8a5b4846a877782c6c500eb",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/07420202-c9e5-4b8e-893a-b8ff1488983a.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close desk 1, key green"
+  },
+  {
     "path": "references/lhytaria-close-focused.jpg",
     "kind": "reference",
     "width": 832,
@@ -319,6 +332,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lillith-close-desk-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 95754,
+    "sha256": "817a7cb7ffd8819494142ca49ee184d5498e21ea40bc7423a8003104f691b9c2",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/bb2c442b-b862-479e-b4f4-36f8ffb30037.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close desk 1, key green"
+  },
+  {
     "path": "references/lillith-close-focused.jpg",
     "kind": "reference",
     "width": 832,
@@ -496,6 +522,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/shinon-close-concerned.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/shinon-close-concerned.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/shinon-close-desk-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 74513,
+    "sha256": "096e831ec667909912cf9b1c0d10debfffeae455d02066242d0d5b7e84a110b3",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/2f873c8f-62af-4d8a-9fb9-9ed670965596.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close desk 1, key green"
   },
   {
     "path": "references/shinon-close-focused-red.jpg",
@@ -751,6 +790,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/vannon-close-defensive.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/vannon-close-defensive.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/vannon-close-desk-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 105823,
+    "sha256": "e68e2c9450a7777bd36f91654d188b76404de8989f83ef3539622309c71aeb76",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/53f7e082-cc6a-4d6c-a6c9-937933aab409.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close desk 1, key green"
   },
   {
     "path": "references/vannon-close-focused.jpg",
