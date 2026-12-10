@@ -35,7 +35,11 @@ import { writePng } from './lib/png.mjs';
 export const KEYS = {
   green: { hue: 120, hueSpan: 55, minValue: 0.25, despillFrom: 0.12, despill: 'green' },
   orange: { hue: 28.7, hueSpan: 20, minValue: 0.3, despillFrom: 0.35, despill: 'red' },
-  red: { hue: 0, hueSpan: 20, minValue: 0.3, despillFrom: 0.35, despill: 'red' },
+  // Red carries a hard dark floor. A jaw shadow is a dark warm red-brown, and
+  // without the floor the alpha ramp reached into it and left a mottled
+  // translucent band on Shinon's neck. No pixel darker than 0.55 value may score
+  // as backdrop; the #e00000 plate sits at 0.878, so it still clears.
+  red: { hue: 0, hueSpan: 20, minValue: 0.3, darkFloor: 0.55, despillFrom: 0.35, despill: 'red' },
   // The Shinon re-shoots use a lighter orange plate: #ff9a2a, hue 32, sat 0.835.
   // Keyed with the `orange` numbers a backdrop pixel only scores 0.70, a thin
   // margin over `clear`, so JPEG noise in the plate leaks a translucent haze
@@ -318,6 +322,9 @@ export function hsv(r, g, b) {
 // bright background even when its hue is close.
 export function keyScore(r, g, b, key = CHROMA) {
   const { hue, saturation, value } = hsv(r, g, b);
+  // A key may refuse to key anything darker than a floor. Green, orange and
+  // orange-bright have no floor, so their output stays byte-identical.
+  if (key.darkFloor && value < key.darkFloor) return 0;
   const distance = Math.abs(hue - key.hue);
   const circular = Math.min(distance, 360 - distance);
   const hueWeight = Math.max(0, 1 - circular / key.hueSpan);
@@ -347,6 +354,12 @@ export function keyPixels(input, width, height, { margin = MARGIN, key = CHROMA 
       const b = input[i + 2];
       const score = keyScore(r, g, b, key);
       const alpha = alphaFor(score);
+      // Despill asks a different question than alpha: is this pixel wearing the
+      // backdrop's colour, even if it is too dark to key? The dark floor zeroes
+      // the alpha score on a jaw shadow, and that shadow is still red-bounced, so
+      // the despill test uses the score without the floor. Keys with no floor get
+      // the same number either way, so their output does not move.
+      const spill = key.darkFloor ? keyScore(r, g, b, { ...key, darkFloor: 0 }) : score;
 
       let red = r;
       let green = g;
@@ -358,7 +371,7 @@ export function keyPixels(input, width, height, { margin = MARGIN, key = CHROMA 
         green = 0;
         blue = 0;
       } else {
-        if (score > key.despillFrom) {
+        if (spill > key.despillFrom) {
           if (key.despill === 'red') {
             const cap = Math.max(green, blue);
             if (red > cap) red = cap;
