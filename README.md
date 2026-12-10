@@ -40,9 +40,25 @@ Consistency. An asset is allowed here when `assets:check` passes for it. The che
 
 The family standard is measured, never chosen: it is the most common `width x height` among the files of that family. A family whose files all differ has no standard yet, and the size rule is skipped for it until a canvas is agreed.
 
+## backgrounds
+
+9 file(s) in `backgrounds/`. Family standard: `880x1184`.
+
+| Image | Path | Kind | Size | Status |
+| --- | --- | --- | --- | --- |
+| <img src="backgrounds/backstreet-night.jpg" width="240"> | `backgrounds/backstreet-night.jpg` | background | 880x1184 | keep |
+| <img src="backgrounds/city-street-night.jpg" width="240"> | `backgrounds/city-street-night.jpg` | background | 880x1184 | keep |
+| <img src="backgrounds/delivery-robot-rain.jpg" width="240"> | `backgrounds/delivery-robot-rain.jpg` | background | 880x1184 | keep |
+| <img src="backgrounds/server-room-rack.jpg" width="240"> | `backgrounds/server-room-rack.jpg` | background | 880x1184 | keep |
+| <img src="backgrounds/service-door-night.jpg" width="240"> | `backgrounds/service-door-night.jpg` | background | 880x1184 | keep |
+| <img src="backgrounds/stairwell-night.jpg" width="240"> | `backgrounds/stairwell-night.jpg` | background | 880x1184 | regenerate |
+| <img src="backgrounds/vannon-desk-night.jpg" width="240"> | `backgrounds/vannon-desk-night.jpg` | background | 880x1184 | regenerate |
+| <img src="backgrounds/vannon-street-night.jpg" width="240"> | `backgrounds/vannon-street-night.jpg` | background | 880x1184 | regenerate |
+| <img src="backgrounds/workshop-desk-close.jpg" width="240"> | `backgrounds/workshop-desk-close.jpg` | background | 880x1184 | keep |
+
 ## cutouts
 
-12 file(s) in `cutouts/`. Family standard: none yet, all sizes differ.
+204 file(s) in `cutouts/`. Family standard: none yet, all sizes differ.
 
 | Image | Path | Kind | Size | Status |
 | --- | --- | --- | --- | --- |
@@ -58,7 +74,452 @@ The family standard is measured, never chosen: it is the most common `width x he
 | <img src="cutouts/vannon-close-defensive.png" width="240"> | `cutouts/vannon-close-defensive.png` | cutout | 890x1148 | keep |
 | <img src="cutouts/vannon-desk-guarded.png" width="240"> | `cutouts/vannon-desk-guarded.png` | cutout | 588x1163 | keep |
 | <img src="cutouts/vannon-stand-wary.png" width="240"> | `cutouts/vannon-stand-wary.png` | cutout | 400x1182 | keep |
+| <img src="cutouts/tpl-lhytaria-critical-standard-close-a.png" width="240"> | `cutouts/tpl-lhytaria-critical-standard-close-a.png` | reference | 106x400 | keep |
+| <img src="cutouts/tpl-lhytaria-critical-standard-close-b.png" width="240"> | `cutouts/tpl-lhytaria-critical-standard-close-b.png` | reference | 106x400 | keep |
+| <img src="cutouts/tpl-lhytaria-critical-standard-full-a.png" width="240"> | `cutouts/tpl-lhytaria-critical-standard-full-a.png` | reference | 205x640 | keep |
+| <img src="cutouts/tpl-lhytaria-critical-standard-full-b.png" width="240"> | `cutouts/tpl-lhytaria-critical-standard-full-b.png` | reference | 205x640 | keep |
+| <img src="cutouts/tpl-lhytaria-critical-strong-close-a.png" width="240"> | `cutouts/tpl-lhytaria-critical-strong-close-a.png` | reference | 106x400 | keep |
+| <img src="cutouts/tpl-lhytaria-critical-strong-close-b.png" width="240"> | `cutouts/tpl-lhytaria-critical-strong-close-b.png` | reference | 106x400 | keep |
+| <img src="cutouts/tpl-lhytaria-critical-strong-full-a.png" width="240"> | `cutouts/tpl-lhytaria-critical-strong-full-a.png` | reference | 205x640 | keep |
+| <img src="cutouts/tpl-lhytaria-critical-strong-full-b.png" width="240"> | `cutouts/tpl-lhytaria-critical-strong-full-b.png` | reference | 205x640 | keep |
+| <img src="cutouts/tpl-lhytaria-critical-subtle-close-a.png" width="240"> | `cutouts/tpl-lhytaria-critical-subtle-close-a.png` | reference | 106x400 | keep |
+| <img src="cutouts/tpl-lhytaria-critical-subtle-close-b.png" width="240"> | `cutouts/tpl-lhytaria-critical-subtle-close-b.png` | reference | 106x400 | keep |
+| <img src="cutouts/tpl-lhytaria-critical-subtle-full-a.png" width="240"> | `cutouts/tpl-lhytaria-critical-subtle-full-a.png` | reference | 205x640 | keep |
+| <img src="cutouts/tpl-lhytaria-critical-subtle-full-b.png" width="240"> | `cutouts/tpl-lhytaria-critical-subtle-full-b.png` | reference | 205x640 | keep |
+| <img src="cutouts/tpl-lhytaria-focused-standard-close-a.png" width="240"> | `cutouts/tpl-lhytaria-focused-standard-close-a.png` | reference | 159x400 | keep |
+| <img src="cutouts/tpl-lhytaria-focused-standard-close-b.png" width="240"> | `cutouts/tpl-lhytaria-focused-standard-close-b.png` | reference | 159x400 | keep |
+| <img src="cutouts/tpl-lhytaria-focused-standard-full-a.png" width="240"> | `cutouts/tpl-lhytaria-focused-standard-full-a.png` | reference | 310x640 | keep |
+| <img src="cutouts/tpl-lhytaria-focused-standard-full-b.png" width="240"> | `cutouts/tpl-lhytaria-focused-standard-full-b.png` | reference | 310x640 | keep |
+| <img src="cutouts/tpl-lhytaria-focused-strong-close-a.png" width="240"> | `cutouts/tpl-lhytaria-focused-strong-close-a.png` | reference | 159x400 | keep |
+| <img src="cutouts/tpl-lhytaria-focused-strong-close-b.png" width="240"> | `cutouts/tpl-lhytaria-focused-strong-close-b.png` | reference | 159x400 | keep |
+| <img src="cutouts/tpl-lhytaria-focused-strong-full-a.png" width="240"> | `cutouts/tpl-lhytaria-focused-strong-full-a.png` | reference | 310x640 | keep |
+| <img src="cutouts/tpl-lhytaria-focused-strong-full-b.png" width="240"> | `cutouts/tpl-lhytaria-focused-strong-full-b.png` | reference | 310x640 | keep |
+| <img src="cutouts/tpl-lhytaria-focused-subtle-close-a.png" width="240"> | `cutouts/tpl-lhytaria-focused-subtle-close-a.png` | reference | 159x400 | keep |
+| <img src="cutouts/tpl-lhytaria-focused-subtle-close-b.png" width="240"> | `cutouts/tpl-lhytaria-focused-subtle-close-b.png` | reference | 159x400 | keep |
+| <img src="cutouts/tpl-lhytaria-focused-subtle-full-a.png" width="240"> | `cutouts/tpl-lhytaria-focused-subtle-full-a.png` | reference | 310x640 | keep |
+| <img src="cutouts/tpl-lhytaria-focused-subtle-full-b.png" width="240"> | `cutouts/tpl-lhytaria-focused-subtle-full-b.png` | reference | 310x640 | keep |
+| <img src="cutouts/tpl-lhytaria-neutral-derived-standard-close-a.png" width="240"> | `cutouts/tpl-lhytaria-neutral-derived-standard-close-a.png` | reference | 106x400 | keep |
+| <img src="cutouts/tpl-lhytaria-neutral-derived-standard-close-b.png" width="240"> | `cutouts/tpl-lhytaria-neutral-derived-standard-close-b.png` | reference | 106x400 | keep |
+| <img src="cutouts/tpl-lhytaria-neutral-derived-standard-full-a.png" width="240"> | `cutouts/tpl-lhytaria-neutral-derived-standard-full-a.png` | reference | 205x640 | keep |
+| <img src="cutouts/tpl-lhytaria-neutral-derived-standard-full-b.png" width="240"> | `cutouts/tpl-lhytaria-neutral-derived-standard-full-b.png` | reference | 205x640 | keep |
+| <img src="cutouts/tpl-lhytaria-neutral-derived-strong-close-a.png" width="240"> | `cutouts/tpl-lhytaria-neutral-derived-strong-close-a.png` | reference | 106x400 | keep |
+| <img src="cutouts/tpl-lhytaria-neutral-derived-strong-close-b.png" width="240"> | `cutouts/tpl-lhytaria-neutral-derived-strong-close-b.png` | reference | 106x400 | keep |
+| <img src="cutouts/tpl-lhytaria-neutral-derived-strong-full-a.png" width="240"> | `cutouts/tpl-lhytaria-neutral-derived-strong-full-a.png` | reference | 205x640 | keep |
+| <img src="cutouts/tpl-lhytaria-neutral-derived-strong-full-b.png" width="240"> | `cutouts/tpl-lhytaria-neutral-derived-strong-full-b.png` | reference | 205x640 | keep |
+| <img src="cutouts/tpl-lhytaria-neutral-derived-subtle-close-a.png" width="240"> | `cutouts/tpl-lhytaria-neutral-derived-subtle-close-a.png` | reference | 106x400 | keep |
+| <img src="cutouts/tpl-lhytaria-neutral-derived-subtle-close-b.png" width="240"> | `cutouts/tpl-lhytaria-neutral-derived-subtle-close-b.png` | reference | 106x400 | keep |
+| <img src="cutouts/tpl-lhytaria-neutral-derived-subtle-full-a.png" width="240"> | `cutouts/tpl-lhytaria-neutral-derived-subtle-full-a.png` | reference | 205x640 | keep |
+| <img src="cutouts/tpl-lhytaria-neutral-derived-subtle-full-b.png" width="240"> | `cutouts/tpl-lhytaria-neutral-derived-subtle-full-b.png` | reference | 205x640 | keep |
+| <img src="cutouts/tpl-lhytaria-skeptical-standard-close-a.png" width="240"> | `cutouts/tpl-lhytaria-skeptical-standard-close-a.png` | reference | 251x400 | keep |
+| <img src="cutouts/tpl-lhytaria-skeptical-standard-close-b.png" width="240"> | `cutouts/tpl-lhytaria-skeptical-standard-close-b.png` | reference | 251x400 | keep |
+| <img src="cutouts/tpl-lhytaria-skeptical-standard-full-a.png" width="240"> | `cutouts/tpl-lhytaria-skeptical-standard-full-a.png` | reference | 489x640 | keep |
+| <img src="cutouts/tpl-lhytaria-skeptical-standard-full-b.png" width="240"> | `cutouts/tpl-lhytaria-skeptical-standard-full-b.png` | reference | 489x640 | keep |
+| <img src="cutouts/tpl-lhytaria-skeptical-strong-close-a.png" width="240"> | `cutouts/tpl-lhytaria-skeptical-strong-close-a.png` | reference | 251x400 | keep |
+| <img src="cutouts/tpl-lhytaria-skeptical-strong-close-b.png" width="240"> | `cutouts/tpl-lhytaria-skeptical-strong-close-b.png` | reference | 251x400 | keep |
+| <img src="cutouts/tpl-lhytaria-skeptical-strong-full-a.png" width="240"> | `cutouts/tpl-lhytaria-skeptical-strong-full-a.png` | reference | 489x640 | keep |
+| <img src="cutouts/tpl-lhytaria-skeptical-strong-full-b.png" width="240"> | `cutouts/tpl-lhytaria-skeptical-strong-full-b.png` | reference | 489x640 | keep |
+| <img src="cutouts/tpl-lhytaria-skeptical-subtle-close-a.png" width="240"> | `cutouts/tpl-lhytaria-skeptical-subtle-close-a.png` | reference | 251x400 | keep |
+| <img src="cutouts/tpl-lhytaria-skeptical-subtle-close-b.png" width="240"> | `cutouts/tpl-lhytaria-skeptical-subtle-close-b.png` | reference | 251x400 | keep |
+| <img src="cutouts/tpl-lhytaria-skeptical-subtle-full-a.png" width="240"> | `cutouts/tpl-lhytaria-skeptical-subtle-full-a.png` | reference | 489x640 | keep |
+| <img src="cutouts/tpl-lhytaria-skeptical-subtle-full-b.png" width="240"> | `cutouts/tpl-lhytaria-skeptical-subtle-full-b.png` | reference | 489x640 | keep |
+| <img src="cutouts/tpl-lillith-aggressive-standard-close-a.png" width="240"> | `cutouts/tpl-lillith-aggressive-standard-close-a.png` | reference | 196x400 | keep |
+| <img src="cutouts/tpl-lillith-aggressive-standard-close-b.png" width="240"> | `cutouts/tpl-lillith-aggressive-standard-close-b.png` | reference | 196x400 | keep |
+| <img src="cutouts/tpl-lillith-aggressive-standard-full-a.png" width="240"> | `cutouts/tpl-lillith-aggressive-standard-full-a.png` | reference | 382x640 | keep |
+| <img src="cutouts/tpl-lillith-aggressive-standard-full-b.png" width="240"> | `cutouts/tpl-lillith-aggressive-standard-full-b.png` | reference | 382x640 | keep |
+| <img src="cutouts/tpl-lillith-aggressive-strong-close-a.png" width="240"> | `cutouts/tpl-lillith-aggressive-strong-close-a.png` | reference | 196x400 | keep |
+| <img src="cutouts/tpl-lillith-aggressive-strong-close-b.png" width="240"> | `cutouts/tpl-lillith-aggressive-strong-close-b.png` | reference | 196x400 | keep |
+| <img src="cutouts/tpl-lillith-aggressive-strong-full-a.png" width="240"> | `cutouts/tpl-lillith-aggressive-strong-full-a.png` | reference | 382x640 | keep |
+| <img src="cutouts/tpl-lillith-aggressive-strong-full-b.png" width="240"> | `cutouts/tpl-lillith-aggressive-strong-full-b.png` | reference | 382x640 | keep |
+| <img src="cutouts/tpl-lillith-aggressive-subtle-close-a.png" width="240"> | `cutouts/tpl-lillith-aggressive-subtle-close-a.png` | reference | 196x400 | keep |
+| <img src="cutouts/tpl-lillith-aggressive-subtle-close-b.png" width="240"> | `cutouts/tpl-lillith-aggressive-subtle-close-b.png` | reference | 196x400 | keep |
+| <img src="cutouts/tpl-lillith-aggressive-subtle-full-a.png" width="240"> | `cutouts/tpl-lillith-aggressive-subtle-full-a.png` | reference | 382x640 | keep |
+| <img src="cutouts/tpl-lillith-aggressive-subtle-full-b.png" width="240"> | `cutouts/tpl-lillith-aggressive-subtle-full-b.png` | reference | 382x640 | keep |
+| <img src="cutouts/tpl-lillith-amused-standard-close-a.png" width="240"> | `cutouts/tpl-lillith-amused-standard-close-a.png` | reference | 238x400 | keep |
+| <img src="cutouts/tpl-lillith-amused-standard-close-b.png" width="240"> | `cutouts/tpl-lillith-amused-standard-close-b.png` | reference | 238x400 | keep |
+| <img src="cutouts/tpl-lillith-amused-standard-full-a.png" width="240"> | `cutouts/tpl-lillith-amused-standard-full-a.png` | reference | 465x640 | keep |
+| <img src="cutouts/tpl-lillith-amused-standard-full-b.png" width="240"> | `cutouts/tpl-lillith-amused-standard-full-b.png` | reference | 465x640 | keep |
+| <img src="cutouts/tpl-lillith-amused-strong-close-a.png" width="240"> | `cutouts/tpl-lillith-amused-strong-close-a.png` | reference | 238x400 | keep |
+| <img src="cutouts/tpl-lillith-amused-strong-close-b.png" width="240"> | `cutouts/tpl-lillith-amused-strong-close-b.png` | reference | 238x400 | keep |
+| <img src="cutouts/tpl-lillith-amused-strong-full-a.png" width="240"> | `cutouts/tpl-lillith-amused-strong-full-a.png` | reference | 465x640 | keep |
+| <img src="cutouts/tpl-lillith-amused-strong-full-b.png" width="240"> | `cutouts/tpl-lillith-amused-strong-full-b.png` | reference | 465x640 | keep |
+| <img src="cutouts/tpl-lillith-amused-subtle-close-a.png" width="240"> | `cutouts/tpl-lillith-amused-subtle-close-a.png` | reference | 238x400 | keep |
+| <img src="cutouts/tpl-lillith-amused-subtle-close-b.png" width="240"> | `cutouts/tpl-lillith-amused-subtle-close-b.png` | reference | 238x400 | keep |
+| <img src="cutouts/tpl-lillith-amused-subtle-full-a.png" width="240"> | `cutouts/tpl-lillith-amused-subtle-full-a.png` | reference | 465x640 | keep |
+| <img src="cutouts/tpl-lillith-amused-subtle-full-b.png" width="240"> | `cutouts/tpl-lillith-amused-subtle-full-b.png` | reference | 465x640 | keep |
+| <img src="cutouts/tpl-lillith-mocking-derived-standard-close-a.png" width="240"> | `cutouts/tpl-lillith-mocking-derived-standard-close-a.png` | reference | 196x400 | keep |
+| <img src="cutouts/tpl-lillith-mocking-derived-standard-close-b.png" width="240"> | `cutouts/tpl-lillith-mocking-derived-standard-close-b.png` | reference | 196x400 | keep |
+| <img src="cutouts/tpl-lillith-mocking-derived-standard-full-a.png" width="240"> | `cutouts/tpl-lillith-mocking-derived-standard-full-a.png` | reference | 382x640 | keep |
+| <img src="cutouts/tpl-lillith-mocking-derived-standard-full-b.png" width="240"> | `cutouts/tpl-lillith-mocking-derived-standard-full-b.png` | reference | 382x640 | keep |
+| <img src="cutouts/tpl-lillith-mocking-derived-strong-close-a.png" width="240"> | `cutouts/tpl-lillith-mocking-derived-strong-close-a.png` | reference | 196x400 | keep |
+| <img src="cutouts/tpl-lillith-mocking-derived-strong-close-b.png" width="240"> | `cutouts/tpl-lillith-mocking-derived-strong-close-b.png` | reference | 196x400 | keep |
+| <img src="cutouts/tpl-lillith-mocking-derived-strong-full-a.png" width="240"> | `cutouts/tpl-lillith-mocking-derived-strong-full-a.png` | reference | 382x640 | keep |
+| <img src="cutouts/tpl-lillith-mocking-derived-strong-full-b.png" width="240"> | `cutouts/tpl-lillith-mocking-derived-strong-full-b.png` | reference | 382x640 | keep |
+| <img src="cutouts/tpl-lillith-mocking-derived-subtle-close-a.png" width="240"> | `cutouts/tpl-lillith-mocking-derived-subtle-close-a.png` | reference | 196x400 | keep |
+| <img src="cutouts/tpl-lillith-mocking-derived-subtle-close-b.png" width="240"> | `cutouts/tpl-lillith-mocking-derived-subtle-close-b.png` | reference | 196x400 | keep |
+| <img src="cutouts/tpl-lillith-mocking-derived-subtle-full-a.png" width="240"> | `cutouts/tpl-lillith-mocking-derived-subtle-full-a.png` | reference | 382x640 | keep |
+| <img src="cutouts/tpl-lillith-mocking-derived-subtle-full-b.png" width="240"> | `cutouts/tpl-lillith-mocking-derived-subtle-full-b.png` | reference | 382x640 | keep |
+| <img src="cutouts/tpl-lillith-smug-standard-close-a.png" width="240"> | `cutouts/tpl-lillith-smug-standard-close-a.png` | reference | 115x400 | keep |
+| <img src="cutouts/tpl-lillith-smug-standard-close-b.png" width="240"> | `cutouts/tpl-lillith-smug-standard-close-b.png` | reference | 115x400 | keep |
+| <img src="cutouts/tpl-lillith-smug-standard-full-a.png" width="240"> | `cutouts/tpl-lillith-smug-standard-full-a.png` | reference | 224x640 | keep |
+| <img src="cutouts/tpl-lillith-smug-standard-full-b.png" width="240"> | `cutouts/tpl-lillith-smug-standard-full-b.png` | reference | 224x640 | keep |
+| <img src="cutouts/tpl-lillith-smug-strong-close-a.png" width="240"> | `cutouts/tpl-lillith-smug-strong-close-a.png` | reference | 115x400 | keep |
+| <img src="cutouts/tpl-lillith-smug-strong-close-b.png" width="240"> | `cutouts/tpl-lillith-smug-strong-close-b.png` | reference | 115x400 | keep |
+| <img src="cutouts/tpl-lillith-smug-strong-full-a.png" width="240"> | `cutouts/tpl-lillith-smug-strong-full-a.png` | reference | 224x640 | keep |
+| <img src="cutouts/tpl-lillith-smug-strong-full-b.png" width="240"> | `cutouts/tpl-lillith-smug-strong-full-b.png` | reference | 224x640 | keep |
+| <img src="cutouts/tpl-lillith-smug-subtle-close-a.png" width="240"> | `cutouts/tpl-lillith-smug-subtle-close-a.png` | reference | 115x400 | keep |
+| <img src="cutouts/tpl-lillith-smug-subtle-close-b.png" width="240"> | `cutouts/tpl-lillith-smug-subtle-close-b.png` | reference | 115x400 | keep |
+| <img src="cutouts/tpl-lillith-smug-subtle-full-a.png" width="240"> | `cutouts/tpl-lillith-smug-subtle-full-a.png` | reference | 224x640 | keep |
+| <img src="cutouts/tpl-lillith-smug-subtle-full-b.png" width="240"> | `cutouts/tpl-lillith-smug-subtle-full-b.png` | reference | 224x640 | keep |
+| <img src="cutouts/tpl-shinon-alert-derived-standard-close-a.png" width="240"> | `cutouts/tpl-shinon-alert-derived-standard-close-a.png` | reference | 120x400 | keep |
+| <img src="cutouts/tpl-shinon-alert-derived-standard-close-b.png" width="240"> | `cutouts/tpl-shinon-alert-derived-standard-close-b.png` | reference | 120x400 | keep |
+| <img src="cutouts/tpl-shinon-alert-derived-standard-full-a.png" width="240"> | `cutouts/tpl-shinon-alert-derived-standard-full-a.png` | reference | 233x640 | keep |
+| <img src="cutouts/tpl-shinon-alert-derived-standard-full-b.png" width="240"> | `cutouts/tpl-shinon-alert-derived-standard-full-b.png` | reference | 233x640 | keep |
+| <img src="cutouts/tpl-shinon-alert-derived-strong-close-a.png" width="240"> | `cutouts/tpl-shinon-alert-derived-strong-close-a.png` | reference | 120x400 | keep |
+| <img src="cutouts/tpl-shinon-alert-derived-strong-close-b.png" width="240"> | `cutouts/tpl-shinon-alert-derived-strong-close-b.png` | reference | 120x400 | keep |
+| <img src="cutouts/tpl-shinon-alert-derived-strong-full-a.png" width="240"> | `cutouts/tpl-shinon-alert-derived-strong-full-a.png` | reference | 233x640 | keep |
+| <img src="cutouts/tpl-shinon-alert-derived-strong-full-b.png" width="240"> | `cutouts/tpl-shinon-alert-derived-strong-full-b.png` | reference | 233x640 | keep |
+| <img src="cutouts/tpl-shinon-alert-derived-subtle-close-a.png" width="240"> | `cutouts/tpl-shinon-alert-derived-subtle-close-a.png` | reference | 120x400 | keep |
+| <img src="cutouts/tpl-shinon-alert-derived-subtle-close-b.png" width="240"> | `cutouts/tpl-shinon-alert-derived-subtle-close-b.png` | reference | 120x400 | keep |
+| <img src="cutouts/tpl-shinon-alert-derived-subtle-full-a.png" width="240"> | `cutouts/tpl-shinon-alert-derived-subtle-full-a.png` | reference | 233x640 | keep |
+| <img src="cutouts/tpl-shinon-alert-derived-subtle-full-b.png" width="240"> | `cutouts/tpl-shinon-alert-derived-subtle-full-b.png` | reference | 233x640 | keep |
+| <img src="cutouts/tpl-shinon-calm-standard-close-a.png" width="240"> | `cutouts/tpl-shinon-calm-standard-close-a.png` | reference | 83x400 | keep |
+| <img src="cutouts/tpl-shinon-calm-standard-close-b.png" width="240"> | `cutouts/tpl-shinon-calm-standard-close-b.png` | reference | 83x400 | keep |
+| <img src="cutouts/tpl-shinon-calm-standard-full-a.png" width="240"> | `cutouts/tpl-shinon-calm-standard-full-a.png` | reference | 161x640 | keep |
+| <img src="cutouts/tpl-shinon-calm-standard-full-b.png" width="240"> | `cutouts/tpl-shinon-calm-standard-full-b.png` | reference | 161x640 | keep |
+| <img src="cutouts/tpl-shinon-calm-strong-close-a.png" width="240"> | `cutouts/tpl-shinon-calm-strong-close-a.png` | reference | 83x400 | keep |
+| <img src="cutouts/tpl-shinon-calm-strong-close-b.png" width="240"> | `cutouts/tpl-shinon-calm-strong-close-b.png` | reference | 83x400 | keep |
+| <img src="cutouts/tpl-shinon-calm-strong-full-a.png" width="240"> | `cutouts/tpl-shinon-calm-strong-full-a.png` | reference | 161x640 | keep |
+| <img src="cutouts/tpl-shinon-calm-strong-full-b.png" width="240"> | `cutouts/tpl-shinon-calm-strong-full-b.png` | reference | 161x640 | keep |
+| <img src="cutouts/tpl-shinon-calm-subtle-close-a.png" width="240"> | `cutouts/tpl-shinon-calm-subtle-close-a.png` | reference | 83x400 | keep |
+| <img src="cutouts/tpl-shinon-calm-subtle-close-b.png" width="240"> | `cutouts/tpl-shinon-calm-subtle-close-b.png` | reference | 83x400 | keep |
+| <img src="cutouts/tpl-shinon-calm-subtle-full-a.png" width="240"> | `cutouts/tpl-shinon-calm-subtle-full-a.png` | reference | 161x640 | keep |
+| <img src="cutouts/tpl-shinon-calm-subtle-full-b.png" width="240"> | `cutouts/tpl-shinon-calm-subtle-full-b.png` | reference | 161x640 | keep |
+| <img src="cutouts/tpl-shinon-commanding-standard-close-a.png" width="240"> | `cutouts/tpl-shinon-commanding-standard-close-a.png` | reference | 120x400 | keep |
+| <img src="cutouts/tpl-shinon-commanding-standard-close-b.png" width="240"> | `cutouts/tpl-shinon-commanding-standard-close-b.png` | reference | 120x400 | keep |
+| <img src="cutouts/tpl-shinon-commanding-standard-full-a.png" width="240"> | `cutouts/tpl-shinon-commanding-standard-full-a.png` | reference | 233x640 | keep |
+| <img src="cutouts/tpl-shinon-commanding-standard-full-b.png" width="240"> | `cutouts/tpl-shinon-commanding-standard-full-b.png` | reference | 233x640 | keep |
+| <img src="cutouts/tpl-shinon-commanding-strong-close-a.png" width="240"> | `cutouts/tpl-shinon-commanding-strong-close-a.png` | reference | 120x400 | keep |
+| <img src="cutouts/tpl-shinon-commanding-strong-close-b.png" width="240"> | `cutouts/tpl-shinon-commanding-strong-close-b.png` | reference | 120x400 | keep |
+| <img src="cutouts/tpl-shinon-commanding-strong-full-a.png" width="240"> | `cutouts/tpl-shinon-commanding-strong-full-a.png` | reference | 233x640 | keep |
+| <img src="cutouts/tpl-shinon-commanding-strong-full-b.png" width="240"> | `cutouts/tpl-shinon-commanding-strong-full-b.png` | reference | 233x640 | keep |
+| <img src="cutouts/tpl-shinon-commanding-subtle-close-a.png" width="240"> | `cutouts/tpl-shinon-commanding-subtle-close-a.png` | reference | 120x400 | keep |
+| <img src="cutouts/tpl-shinon-commanding-subtle-close-b.png" width="240"> | `cutouts/tpl-shinon-commanding-subtle-close-b.png` | reference | 120x400 | keep |
+| <img src="cutouts/tpl-shinon-commanding-subtle-full-a.png" width="240"> | `cutouts/tpl-shinon-commanding-subtle-full-a.png` | reference | 233x640 | keep |
+| <img src="cutouts/tpl-shinon-commanding-subtle-full-b.png" width="240"> | `cutouts/tpl-shinon-commanding-subtle-full-b.png` | reference | 233x640 | keep |
+| <img src="cutouts/tpl-shinon-concerned-standard-close-a.png" width="240"> | `cutouts/tpl-shinon-concerned-standard-close-a.png` | reference | 234x400 | keep |
+| <img src="cutouts/tpl-shinon-concerned-standard-close-b.png" width="240"> | `cutouts/tpl-shinon-concerned-standard-close-b.png` | reference | 234x400 | keep |
+| <img src="cutouts/tpl-shinon-concerned-standard-full-a.png" width="240"> | `cutouts/tpl-shinon-concerned-standard-full-a.png` | reference | 455x640 | keep |
+| <img src="cutouts/tpl-shinon-concerned-standard-full-b.png" width="240"> | `cutouts/tpl-shinon-concerned-standard-full-b.png` | reference | 455x640 | keep |
+| <img src="cutouts/tpl-shinon-concerned-strong-close-a.png" width="240"> | `cutouts/tpl-shinon-concerned-strong-close-a.png` | reference | 234x400 | keep |
+| <img src="cutouts/tpl-shinon-concerned-strong-close-b.png" width="240"> | `cutouts/tpl-shinon-concerned-strong-close-b.png` | reference | 234x400 | keep |
+| <img src="cutouts/tpl-shinon-concerned-strong-full-a.png" width="240"> | `cutouts/tpl-shinon-concerned-strong-full-a.png` | reference | 455x640 | keep |
+| <img src="cutouts/tpl-shinon-concerned-strong-full-b.png" width="240"> | `cutouts/tpl-shinon-concerned-strong-full-b.png` | reference | 455x640 | keep |
+| <img src="cutouts/tpl-shinon-concerned-subtle-close-a.png" width="240"> | `cutouts/tpl-shinon-concerned-subtle-close-a.png` | reference | 234x400 | keep |
+| <img src="cutouts/tpl-shinon-concerned-subtle-close-b.png" width="240"> | `cutouts/tpl-shinon-concerned-subtle-close-b.png` | reference | 234x400 | keep |
+| <img src="cutouts/tpl-shinon-concerned-subtle-full-a.png" width="240"> | `cutouts/tpl-shinon-concerned-subtle-full-a.png` | reference | 455x640 | keep |
+| <img src="cutouts/tpl-shinon-concerned-subtle-full-b.png" width="240"> | `cutouts/tpl-shinon-concerned-subtle-full-b.png` | reference | 455x640 | keep |
+| <img src="cutouts/tpl-vannon-calm-derived-standard-close-a.png" width="240"> | `cutouts/tpl-vannon-calm-derived-standard-close-a.png` | reference | 112x400 | keep |
+| <img src="cutouts/tpl-vannon-calm-derived-standard-close-b.png" width="240"> | `cutouts/tpl-vannon-calm-derived-standard-close-b.png` | reference | 112x400 | keep |
+| <img src="cutouts/tpl-vannon-calm-derived-standard-full-a.png" width="240"> | `cutouts/tpl-vannon-calm-derived-standard-full-a.png` | reference | 217x640 | keep |
+| <img src="cutouts/tpl-vannon-calm-derived-standard-full-b.png" width="240"> | `cutouts/tpl-vannon-calm-derived-standard-full-b.png` | reference | 217x640 | keep |
+| <img src="cutouts/tpl-vannon-calm-derived-strong-close-a.png" width="240"> | `cutouts/tpl-vannon-calm-derived-strong-close-a.png` | reference | 112x400 | keep |
+| <img src="cutouts/tpl-vannon-calm-derived-strong-close-b.png" width="240"> | `cutouts/tpl-vannon-calm-derived-strong-close-b.png` | reference | 112x400 | keep |
+| <img src="cutouts/tpl-vannon-calm-derived-strong-full-a.png" width="240"> | `cutouts/tpl-vannon-calm-derived-strong-full-a.png` | reference | 217x640 | keep |
+| <img src="cutouts/tpl-vannon-calm-derived-strong-full-b.png" width="240"> | `cutouts/tpl-vannon-calm-derived-strong-full-b.png` | reference | 217x640 | keep |
+| <img src="cutouts/tpl-vannon-calm-derived-subtle-close-a.png" width="240"> | `cutouts/tpl-vannon-calm-derived-subtle-close-a.png` | reference | 112x400 | keep |
+| <img src="cutouts/tpl-vannon-calm-derived-subtle-close-b.png" width="240"> | `cutouts/tpl-vannon-calm-derived-subtle-close-b.png` | reference | 112x400 | keep |
+| <img src="cutouts/tpl-vannon-calm-derived-subtle-full-a.png" width="240"> | `cutouts/tpl-vannon-calm-derived-subtle-full-a.png` | reference | 217x640 | keep |
+| <img src="cutouts/tpl-vannon-calm-derived-subtle-full-b.png" width="240"> | `cutouts/tpl-vannon-calm-derived-subtle-full-b.png` | reference | 217x640 | keep |
+| <img src="cutouts/tpl-vannon-defensive-standard-close-a.png" width="240"> | `cutouts/tpl-vannon-defensive-standard-close-a.png` | reference | 254x400 | keep |
+| <img src="cutouts/tpl-vannon-defensive-standard-close-b.png" width="240"> | `cutouts/tpl-vannon-defensive-standard-close-b.png` | reference | 254x400 | keep |
+| <img src="cutouts/tpl-vannon-defensive-standard-full-a.png" width="240"> | `cutouts/tpl-vannon-defensive-standard-full-a.png` | reference | 496x640 | keep |
+| <img src="cutouts/tpl-vannon-defensive-standard-full-b.png" width="240"> | `cutouts/tpl-vannon-defensive-standard-full-b.png` | reference | 496x640 | keep |
+| <img src="cutouts/tpl-vannon-defensive-strong-close-a.png" width="240"> | `cutouts/tpl-vannon-defensive-strong-close-a.png` | reference | 254x400 | keep |
+| <img src="cutouts/tpl-vannon-defensive-strong-close-b.png" width="240"> | `cutouts/tpl-vannon-defensive-strong-close-b.png` | reference | 254x400 | keep |
+| <img src="cutouts/tpl-vannon-defensive-strong-full-a.png" width="240"> | `cutouts/tpl-vannon-defensive-strong-full-a.png` | reference | 496x640 | keep |
+| <img src="cutouts/tpl-vannon-defensive-strong-full-b.png" width="240"> | `cutouts/tpl-vannon-defensive-strong-full-b.png` | reference | 496x640 | keep |
+| <img src="cutouts/tpl-vannon-defensive-subtle-close-a.png" width="240"> | `cutouts/tpl-vannon-defensive-subtle-close-a.png` | reference | 254x400 | keep |
+| <img src="cutouts/tpl-vannon-defensive-subtle-close-b.png" width="240"> | `cutouts/tpl-vannon-defensive-subtle-close-b.png` | reference | 254x400 | keep |
+| <img src="cutouts/tpl-vannon-defensive-subtle-full-a.png" width="240"> | `cutouts/tpl-vannon-defensive-subtle-full-a.png` | reference | 496x640 | keep |
+| <img src="cutouts/tpl-vannon-defensive-subtle-full-b.png" width="240"> | `cutouts/tpl-vannon-defensive-subtle-full-b.png` | reference | 496x640 | keep |
+| <img src="cutouts/tpl-vannon-tired-guarded-standard-close-a.png" width="240"> | `cutouts/tpl-vannon-tired-guarded-standard-close-a.png` | reference | 167x400 | keep |
+| <img src="cutouts/tpl-vannon-tired-guarded-standard-close-b.png" width="240"> | `cutouts/tpl-vannon-tired-guarded-standard-close-b.png` | reference | 167x400 | keep |
+| <img src="cutouts/tpl-vannon-tired-guarded-standard-full-a.png" width="240"> | `cutouts/tpl-vannon-tired-guarded-standard-full-a.png` | reference | 324x640 | keep |
+| <img src="cutouts/tpl-vannon-tired-guarded-standard-full-b.png" width="240"> | `cutouts/tpl-vannon-tired-guarded-standard-full-b.png` | reference | 324x640 | keep |
+| <img src="cutouts/tpl-vannon-tired-guarded-strong-close-a.png" width="240"> | `cutouts/tpl-vannon-tired-guarded-strong-close-a.png` | reference | 167x400 | keep |
+| <img src="cutouts/tpl-vannon-tired-guarded-strong-close-b.png" width="240"> | `cutouts/tpl-vannon-tired-guarded-strong-close-b.png` | reference | 167x400 | keep |
+| <img src="cutouts/tpl-vannon-tired-guarded-strong-full-a.png" width="240"> | `cutouts/tpl-vannon-tired-guarded-strong-full-a.png` | reference | 324x640 | keep |
+| <img src="cutouts/tpl-vannon-tired-guarded-strong-full-b.png" width="240"> | `cutouts/tpl-vannon-tired-guarded-strong-full-b.png` | reference | 324x640 | keep |
+| <img src="cutouts/tpl-vannon-tired-guarded-subtle-close-a.png" width="240"> | `cutouts/tpl-vannon-tired-guarded-subtle-close-a.png` | reference | 167x400 | keep |
+| <img src="cutouts/tpl-vannon-tired-guarded-subtle-close-b.png" width="240"> | `cutouts/tpl-vannon-tired-guarded-subtle-close-b.png` | reference | 167x400 | keep |
+| <img src="cutouts/tpl-vannon-tired-guarded-subtle-full-a.png" width="240"> | `cutouts/tpl-vannon-tired-guarded-subtle-full-a.png` | reference | 324x640 | keep |
+| <img src="cutouts/tpl-vannon-tired-guarded-subtle-full-b.png" width="240"> | `cutouts/tpl-vannon-tired-guarded-subtle-full-b.png` | reference | 324x640 | keep |
+| <img src="cutouts/tpl-vannon-wary-standard-close-a.png" width="240"> | `cutouts/tpl-vannon-wary-standard-close-a.png` | reference | 112x400 | keep |
+| <img src="cutouts/tpl-vannon-wary-standard-close-b.png" width="240"> | `cutouts/tpl-vannon-wary-standard-close-b.png` | reference | 112x400 | keep |
+| <img src="cutouts/tpl-vannon-wary-standard-full-a.png" width="240"> | `cutouts/tpl-vannon-wary-standard-full-a.png` | reference | 217x640 | keep |
+| <img src="cutouts/tpl-vannon-wary-standard-full-b.png" width="240"> | `cutouts/tpl-vannon-wary-standard-full-b.png` | reference | 217x640 | keep |
+| <img src="cutouts/tpl-vannon-wary-strong-close-a.png" width="240"> | `cutouts/tpl-vannon-wary-strong-close-a.png` | reference | 112x400 | keep |
+| <img src="cutouts/tpl-vannon-wary-strong-close-b.png" width="240"> | `cutouts/tpl-vannon-wary-strong-close-b.png` | reference | 112x400 | keep |
+| <img src="cutouts/tpl-vannon-wary-strong-full-a.png" width="240"> | `cutouts/tpl-vannon-wary-strong-full-a.png` | reference | 217x640 | keep |
+| <img src="cutouts/tpl-vannon-wary-strong-full-b.png" width="240"> | `cutouts/tpl-vannon-wary-strong-full-b.png` | reference | 217x640 | keep |
+| <img src="cutouts/tpl-vannon-wary-subtle-close-a.png" width="240"> | `cutouts/tpl-vannon-wary-subtle-close-a.png` | reference | 112x400 | keep |
+| <img src="cutouts/tpl-vannon-wary-subtle-close-b.png" width="240"> | `cutouts/tpl-vannon-wary-subtle-close-b.png` | reference | 112x400 | keep |
+| <img src="cutouts/tpl-vannon-wary-subtle-full-a.png" width="240"> | `cutouts/tpl-vannon-wary-subtle-full-a.png` | reference | 217x640 | keep |
+| <img src="cutouts/tpl-vannon-wary-subtle-full-b.png" width="240"> | `cutouts/tpl-vannon-wary-subtle-full-b.png` | reference | 217x640 | keep |
+
+## fonts
+
+8 file(s) in `fonts/`. Family standard: none yet, all sizes differ.
+
+| Image | Path | Kind | Size | Status |
+| --- | --- | --- | --- | --- |
+| <img src="fonts/bangers-regular.ttf" width="240"> | `fonts/bangers-regular.ttf` | font | unknown | keep |
+| <img src="fonts/barlow-condensed-extrabold.ttf" width="240"> | `fonts/barlow-condensed-extrabold.ttf` | font | unknown | keep |
+| <img src="fonts/barlow-italic.ttf" width="240"> | `fonts/barlow-italic.ttf` | font | unknown | keep |
+| <img src="fonts/barlow-medium.ttf" width="240"> | `fonts/barlow-medium.ttf` | font | unknown | keep |
+| <img src="fonts/barlow-regular.ttf" width="240"> | `fonts/barlow-regular.ttf` | font | unknown | keep |
+| <img src="fonts/barlow-semibold.ttf" width="240"> | `fonts/barlow-semibold.ttf` | font | unknown | keep |
+| <img src="fonts/courier-prime.ttf" width="240"> | `fonts/courier-prime.ttf` | font | unknown | keep |
+| <img src="fonts/libre-baskerville.ttf" width="240"> | `fonts/libre-baskerville.ttf` | font | unknown | keep |
+
+## fx
+
+4 file(s) in `fx/`. Family standard: `550x740`.
+
+| Image | Path | Kind | Size | Status |
+| --- | --- | --- | --- | --- |
+| <img src="fx/fx-fog.png" width="240"> | `fx/fx-fog.png` | fx | 550x740 | keep |
+| <img src="fx/fx-glow-door.png" width="240"> | `fx/fx-glow-door.png` | fx | 550x740 | keep |
+| <img src="fx/fx-rain.png" width="240"> | `fx/fx-rain.png` | fx | 550x740 | keep |
+| <img src="fx/fx-sparks.png" width="240"> | `fx/fx-sparks.png` | fx | 550x740 | keep |
+
+## palettes
+
+1 file(s) in `palettes/`. Family standard: none yet, all sizes differ.
+
+| Image | Path | Kind | Size | Status |
+| --- | --- | --- | --- | --- |
+| <img src="palettes/chapter01-pov.json" width="240"> | `palettes/chapter01-pov.json` | palette | unknown | keep |
+
+## references
+
+18 file(s) in `references/`. Family standard: `880x1184`.
+
+| Image | Path | Kind | Size | Status |
+| --- | --- | --- | --- | --- |
+| <img src="references/chapter01-contact-sheet.jpg" width="240"> | `references/chapter01-contact-sheet.jpg` | reference | 994x1608 | keep |
+| <img src="references/lhytaria-arms-crossed-raw.jpg" width="240"> | `references/lhytaria-arms-crossed-raw.jpg` | reference | 880x1184 | keep |
+| <img src="references/lhytaria-close-skeptical-raw.jpg" width="240"> | `references/lhytaria-close-skeptical-raw.jpg` | reference | 880x1184 | keep |
+| <img src="references/lhytaria-edit-focused-raw.jpg" width="240"> | `references/lhytaria-edit-focused-raw.jpg` | reference | 880x1184 | keep |
+| <img src="references/lhytaria-portrait.jpg" width="240"> | `references/lhytaria-portrait.jpg` | reference | 880x1184 | keep |
+| <img src="references/lillith-challenge-raw.jpg" width="240"> | `references/lillith-challenge-raw.jpg` | reference | 880x1184 | keep |
+| <img src="references/lillith-close-amused-raw.jpg" width="240"> | `references/lillith-close-amused-raw.jpg` | reference | 880x1184 | keep |
+| <img src="references/lillith-lean-smirk-raw.jpg" width="240"> | `references/lillith-lean-smirk-raw.jpg` | reference | 880x1184 | keep |
+| <img src="references/lillith-portrait.jpg" width="240"> | `references/lillith-portrait.jpg` | reference | 880x1184 | keep |
+| <img src="references/shinon-close-concerned-raw.jpg" width="240"> | `references/shinon-close-concerned-raw.jpg` | reference | 880x1184 | keep |
+| <img src="references/shinon-command-raw.jpg" width="240"> | `references/shinon-command-raw.jpg` | reference | 880x1184 | keep |
+| <img src="references/shinon-portrait.jpg" width="240"> | `references/shinon-portrait.jpg` | reference | 880x1184 | keep |
+| <img src="references/shinon-terminal-neutral-raw.jpg" width="240"> | `references/shinon-terminal-neutral-raw.jpg` | reference | 880x1184 | keep |
+| <img src="references/sources.json" width="240"> | `references/sources.json` | reference | unknown | keep |
+| <img src="references/vannon-close-defensive-raw.jpg" width="240"> | `references/vannon-close-defensive-raw.jpg` | reference | 880x1184 | keep |
+| <img src="references/vannon-desk-guarded-raw.jpg" width="240"> | `references/vannon-desk-guarded-raw.jpg` | reference | 880x1184 | keep |
+| <img src="references/vannon-portrait.jpg" width="240"> | `references/vannon-portrait.jpg` | reference | 880x1184 | keep |
+| <img src="references/vannon-stand-wary-raw.jpg" width="240"> | `references/vannon-stand-wary-raw.jpg` | reference | 880x1184 | keep |
+
+## Cast
+
+The cast matrix is 8 poses × 10 emotions × 5 angles × 2 framings: 80 pose × emotion cells per framing, 400 pose × emotion × angle slots per character per framing. A slot is filled only when a cutout exists with exactly that pose, emotion and angle. 204 cutout entr(ies) are counted here, 2 of 3200 slots are filled.
+
+A name proves only what it says. `unknown` is therefore a value, and it is a gap: an asset in the `unknown` column does not fill `front`.
+
+Order of the wanted lists: weight = pose usage × emotion priority × angle priority × framing priority, all fixed ranks in `scripts/lib/matrix.mjs`. A common pose with no `front` view beats an exotic combination, and `front` beats `three-quarter` beats `profile` beats `back`.
+
+### vannon
+
+`close` — 1 of 80 pose × emotion cells filled, 79 empty (2 asset(s) have no framing and sit in no table).
+
+| Pose | front | three-quarter | profile | back | unknown | all |
+| --- | --- | --- | --- | --- | --- | --- |
+| stand | 0 | 0 | 0 | 0 | 6 | 6 |
+| desk | 0 | 0 | 0 | 0 | 6 | 6 |
+| lean | 0 | 0 | 0 | 0 | 0 | 0 |
+| walk | 0 | 0 | 0 | 0 | 0 | 0 |
+| arms-crossed | 0 | 0 | 0 | 0 | 0 | 0 |
+| command | 0 | 0 | 0 | 0 | 0 | 0 |
+| sit | 0 | 0 | 0 | 0 | 0 | 0 |
+| guard | 0 | 0 | 0 | 0 | 0 | 0 |
+| unknown | 0 | 0 | 0 | 0 | 13 | 13 |
+| **total** | **0** | **0** | **0** | **0** | **25** | **25** |
+
+`full` — 1 of 80 pose × emotion cells filled, 79 empty (2 asset(s) have no framing and sit in no table).
+
+| Pose | front | three-quarter | profile | back | unknown | all |
+| --- | --- | --- | --- | --- | --- | --- |
+| stand | 0 | 0 | 0 | 0 | 6 | 6 |
+| desk | 0 | 0 | 0 | 0 | 6 | 6 |
+| lean | 0 | 0 | 0 | 0 | 0 | 0 |
+| walk | 0 | 0 | 0 | 0 | 0 | 0 |
+| arms-crossed | 0 | 0 | 0 | 0 | 0 | 0 |
+| command | 0 | 0 | 0 | 0 | 0 | 0 |
+| sit | 0 | 0 | 0 | 0 | 0 | 0 |
+| guard | 0 | 0 | 0 | 0 | 0 | 0 |
+| unknown | 0 | 0 | 0 | 0 | 12 | 12 |
+| **total** | **0** | **0** | **0** | **0** | **24** | **24** |
+
+Ten most wanted, in order:
+
+1. `close` / `stand` / `neutral` / `front` — weight 10000
+2. `close` / `stand` / `focused` / `front` — weight 9000
+3. `close` / `desk` / `neutral` / `front` — weight 9000
+4. `close` / `desk` / `wary` / `front` — weight 8100
+5. `close` / `desk` / `focused` / `front` — weight 8100
+6. `close` / `stand` / `skeptical` / `front` — weight 8000
+7. `close` / `stand` / `challenged` / `front` — weight 8000
+8. `full` / `stand` / `neutral` / `front` — weight 8000
+9. `close` / `desk` / `skeptical` / `front` — weight 7200
+10. `close` / `desk` / `challenged` / `front` — weight 7200
+
+### lillith
+
+`close` — 0 of 80 pose × emotion cells filled, 80 empty (2 asset(s) have no framing and sit in no table).
+
+| Pose | front | three-quarter | profile | back | unknown | all |
+| --- | --- | --- | --- | --- | --- | --- |
+| stand | 0 | 0 | 0 | 0 | 0 | 0 |
+| desk | 0 | 0 | 0 | 0 | 0 | 0 |
+| lean | 0 | 0 | 0 | 0 | 6 | 6 |
+| walk | 0 | 0 | 0 | 0 | 0 | 0 |
+| arms-crossed | 0 | 0 | 0 | 0 | 0 | 0 |
+| command | 0 | 0 | 0 | 0 | 0 | 0 |
+| sit | 0 | 0 | 0 | 0 | 0 | 0 |
+| guard | 0 | 0 | 0 | 0 | 0 | 0 |
+| unknown | 0 | 0 | 0 | 0 | 19 | 19 |
+| **total** | **0** | **0** | **0** | **0** | **25** | **25** |
+
+`full` — 0 of 80 pose × emotion cells filled, 80 empty (2 asset(s) have no framing and sit in no table).
+
+| Pose | front | three-quarter | profile | back | unknown | all |
+| --- | --- | --- | --- | --- | --- | --- |
+| stand | 0 | 0 | 0 | 0 | 0 | 0 |
+| desk | 0 | 0 | 0 | 0 | 0 | 0 |
+| lean | 0 | 0 | 0 | 0 | 6 | 6 |
+| walk | 0 | 0 | 0 | 0 | 0 | 0 |
+| arms-crossed | 0 | 0 | 0 | 0 | 0 | 0 |
+| command | 0 | 0 | 0 | 0 | 0 | 0 |
+| sit | 0 | 0 | 0 | 0 | 0 | 0 |
+| guard | 0 | 0 | 0 | 0 | 0 | 0 |
+| unknown | 0 | 0 | 0 | 0 | 18 | 18 |
+| **total** | **0** | **0** | **0** | **0** | **24** | **24** |
+
+Ten most wanted, in order:
+
+1. `close` / `stand` / `neutral` / `front` — weight 10000
+2. `close` / `stand` / `wary` / `front` — weight 9000
+3. `close` / `stand` / `focused` / `front` — weight 9000
+4. `close` / `desk` / `neutral` / `front` — weight 9000
+5. `close` / `desk` / `wary` / `front` — weight 8100
+6. `close` / `desk` / `focused` / `front` — weight 8100
+7. `close` / `stand` / `skeptical` / `front` — weight 8000
+8. `close` / `stand` / `challenged` / `front` — weight 8000
+9. `full` / `stand` / `neutral` / `front` — weight 8000
+10. `close` / `desk` / `skeptical` / `front` — weight 7200
+
+### shinon
+
+`close` — 0 of 80 pose × emotion cells filled, 80 empty (2 asset(s) have no framing and sit in no table).
+
+| Pose | front | three-quarter | profile | back | unknown | all |
+| --- | --- | --- | --- | --- | --- | --- |
+| stand | 0 | 0 | 0 | 0 | 0 | 0 |
+| desk | 0 | 0 | 0 | 0 | 0 | 0 |
+| lean | 0 | 0 | 0 | 0 | 0 | 0 |
+| walk | 0 | 0 | 0 | 0 | 0 | 0 |
+| arms-crossed | 0 | 0 | 0 | 0 | 0 | 0 |
+| command | 0 | 0 | 0 | 0 | 6 | 6 |
+| sit | 0 | 0 | 0 | 0 | 0 | 0 |
+| guard | 0 | 0 | 0 | 0 | 0 | 0 |
+| unknown | 0 | 0 | 0 | 0 | 19 | 19 |
+| **total** | **0** | **0** | **0** | **0** | **25** | **25** |
+
+`full` — 0 of 80 pose × emotion cells filled, 80 empty (2 asset(s) have no framing and sit in no table).
+
+| Pose | front | three-quarter | profile | back | unknown | all |
+| --- | --- | --- | --- | --- | --- | --- |
+| stand | 0 | 0 | 0 | 0 | 0 | 0 |
+| desk | 0 | 0 | 0 | 0 | 0 | 0 |
+| lean | 0 | 0 | 0 | 0 | 0 | 0 |
+| walk | 0 | 0 | 0 | 0 | 0 | 0 |
+| arms-crossed | 0 | 0 | 0 | 0 | 0 | 0 |
+| command | 0 | 0 | 0 | 0 | 6 | 6 |
+| sit | 0 | 0 | 0 | 0 | 0 | 0 |
+| guard | 0 | 0 | 0 | 0 | 0 | 0 |
+| unknown | 0 | 0 | 0 | 0 | 18 | 18 |
+| **total** | **0** | **0** | **0** | **0** | **24** | **24** |
+
+Ten most wanted, in order:
+
+1. `close` / `stand` / `neutral` / `front` — weight 10000
+2. `close` / `stand` / `wary` / `front` — weight 9000
+3. `close` / `stand` / `focused` / `front` — weight 9000
+4. `close` / `desk` / `neutral` / `front` — weight 9000
+5. `close` / `desk` / `wary` / `front` — weight 8100
+6. `close` / `desk` / `focused` / `front` — weight 8100
+7. `close` / `stand` / `skeptical` / `front` — weight 8000
+8. `close` / `stand` / `challenged` / `front` — weight 8000
+9. `full` / `stand` / `neutral` / `front` — weight 8000
+10. `close` / `desk` / `skeptical` / `front` — weight 7200
+
+### lhytaria
+
+`close` — 0 of 80 pose × emotion cells filled, 80 empty (2 asset(s) have no framing and sit in no table).
+
+| Pose | front | three-quarter | profile | back | unknown | all |
+| --- | --- | --- | --- | --- | --- | --- |
+| stand | 0 | 0 | 0 | 0 | 0 | 0 |
+| desk | 0 | 0 | 0 | 0 | 0 | 0 |
+| lean | 0 | 0 | 0 | 0 | 0 | 0 |
+| walk | 0 | 0 | 0 | 0 | 0 | 0 |
+| arms-crossed | 0 | 0 | 0 | 0 | 6 | 6 |
+| command | 0 | 0 | 0 | 0 | 0 | 0 |
+| sit | 0 | 0 | 0 | 0 | 0 | 0 |
+| guard | 0 | 0 | 0 | 0 | 0 | 0 |
+| unknown | 0 | 0 | 0 | 0 | 19 | 19 |
+| **total** | **0** | **0** | **0** | **0** | **25** | **25** |
+
+`full` — 0 of 80 pose × emotion cells filled, 80 empty (2 asset(s) have no framing and sit in no table).
+
+| Pose | front | three-quarter | profile | back | unknown | all |
+| --- | --- | --- | --- | --- | --- | --- |
+| stand | 0 | 0 | 0 | 0 | 0 | 0 |
+| desk | 0 | 0 | 0 | 0 | 0 | 0 |
+| lean | 0 | 0 | 0 | 0 | 0 | 0 |
+| walk | 0 | 0 | 0 | 0 | 0 | 0 |
+| arms-crossed | 0 | 0 | 0 | 0 | 6 | 6 |
+| command | 0 | 0 | 0 | 0 | 0 | 0 |
+| sit | 0 | 0 | 0 | 0 | 0 | 0 |
+| guard | 0 | 0 | 0 | 0 | 0 | 0 |
+| unknown | 0 | 0 | 0 | 0 | 18 | 18 |
+| **total** | **0** | **0** | **0** | **0** | **24** | **24** |
+
+Ten most wanted, in order:
+
+1. `close` / `stand` / `neutral` / `front` — weight 10000
+2. `close` / `stand` / `wary` / `front` — weight 9000
+3. `close` / `stand` / `focused` / `front` — weight 9000
+4. `close` / `desk` / `neutral` / `front` — weight 9000
+5. `close` / `desk` / `wary` / `front` — weight 8100
+6. `close` / `desk` / `focused` / `front` — weight 8100
+7. `close` / `stand` / `skeptical` / `front` — weight 8000
+8. `close` / `stand` / `challenged` / `front` — weight 8000
+9. `full` / `stand` / `neutral` / `front` — weight 8000
+10. `close` / `desk` / `skeptical` / `front` — weight 7200
 
 ## Regenerate
 
-Nothing to regenerate. `npm run assets:check` is clean.
+3 file(s) to regenerate. This is the work list for the next image generation.
+
+| Path | Reason | Standard |
+| --- | --- | --- |
+| `backgrounds/stairwell-night.jpg` | marked regenerate in the family index | see family standard |
+| `backgrounds/vannon-desk-night.jpg` | marked regenerate in the family index | see family standard |
+| `backgrounds/vannon-street-night.jpg` | marked regenerate in the family index | see family standard |

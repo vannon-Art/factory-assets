@@ -1,0 +1,1393 @@
+{
+  "character": "shinon",
+  "generatedBy": "npm run assets:cast",
+  "source": "index/cutouts.json",
+  "matrix": {
+    "poses": [
+      "stand",
+      "desk",
+      "lean",
+      "walk",
+      "arms-crossed",
+      "command",
+      "sit",
+      "guard"
+    ],
+    "emotions": [
+      "neutral",
+      "wary",
+      "focused",
+      "skeptical",
+      "amused",
+      "challenged",
+      "concerned",
+      "angry",
+      "afraid",
+      "defensive"
+    ],
+    "angles": [
+      "front",
+      "three-quarter",
+      "profile",
+      "back",
+      "unknown"
+    ],
+    "framings": [
+      "close",
+      "full"
+    ],
+    "cellsPerFraming": 80,
+    "slotsPerFraming": 400
+  },
+  "cells": {
+    "close": {
+      "filledCells": 0,
+      "emptyCells": 80,
+      "totalCells": 80,
+      "grid": {
+        "stand": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "desk": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "lean": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "walk": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "arms-crossed": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "command": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "sit": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "guard": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        }
+      }
+    },
+    "full": {
+      "filledCells": 0,
+      "emptyCells": 80,
+      "totalCells": 80,
+      "grid": {
+        "stand": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "desk": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "lean": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "walk": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "arms-crossed": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "command": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "sit": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "guard": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          }
+        }
+      }
+    }
+  },
+  "byPoseAngle": {
+    "close": {
+      "stand": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "desk": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "lean": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "walk": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "arms-crossed": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "command": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 6
+      },
+      "sit": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "guard": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "unknown": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 19
+      }
+    },
+    "full": {
+      "stand": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "desk": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "lean": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "walk": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "arms-crossed": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "command": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 6
+      },
+      "sit": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "guard": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
+      "unknown": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 18
+      }
+    }
+  },
+  "counts": {
+    "unframed": 2,
+    "assets": 51,
+    "unfiled": 51,
+    "filledCells": 0,
+    "emptyCells": 160,
+    "totalCombinations": 160,
+    "filledSlots": 0,
+    "emptySlots": 800,
+    "totalSlots": 800
+  },
+  "gaps": [
+    {
+      "framing": "close",
+      "pose": "stand",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 1000
+    },
+    {
+      "framing": "close",
+      "pose": "desk",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 900
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 800
+    },
+    {
+      "framing": "full",
+      "pose": "desk",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 720
+    },
+    {
+      "framing": "close",
+      "pose": "lean",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 700
+    },
+    {
+      "framing": "close",
+      "pose": "arms-crossed",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 700
+    },
+    {
+      "framing": "close",
+      "pose": "command",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 600
+    },
+    {
+      "framing": "full",
+      "pose": "lean",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 560
+    },
+    {
+      "framing": "full",
+      "pose": "arms-crossed",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 560
+    },
+    {
+      "framing": "close",
+      "pose": "walk",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 500
+    },
+    {
+      "framing": "full",
+      "pose": "command",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 480
+    },
+    {
+      "framing": "close",
+      "pose": "sit",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 400
+    },
+    {
+      "framing": "full",
+      "pose": "walk",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 400
+    },
+    {
+      "framing": "full",
+      "pose": "sit",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 320
+    },
+    {
+      "framing": "close",
+      "pose": "guard",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 300
+    },
+    {
+      "framing": "full",
+      "pose": "guard",
+      "missingCells": 10,
+      "totalCells": 10,
+      "score": 240
+    }
+  ],
+  "wanted": [
+    {
+      "framing": "close",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "front",
+      "score": 10000
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "emotion": "wary",
+      "angle": "front",
+      "score": 9000
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "emotion": "focused",
+      "angle": "front",
+      "score": 9000
+    },
+    {
+      "framing": "close",
+      "pose": "desk",
+      "emotion": "neutral",
+      "angle": "front",
+      "score": 9000
+    },
+    {
+      "framing": "close",
+      "pose": "desk",
+      "emotion": "wary",
+      "angle": "front",
+      "score": 8100
+    },
+    {
+      "framing": "close",
+      "pose": "desk",
+      "emotion": "focused",
+      "angle": "front",
+      "score": 8100
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "emotion": "skeptical",
+      "angle": "front",
+      "score": 8000
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "emotion": "challenged",
+      "angle": "front",
+      "score": 8000
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "front",
+      "score": 8000
+    },
+    {
+      "framing": "close",
+      "pose": "desk",
+      "emotion": "skeptical",
+      "angle": "front",
+      "score": 7200
+    }
+  ],
+  "unfiled": [
+    {
+      "path": "cutouts/shinon-close-concerned.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/shinon-command.png",
+      "reasons": [
+        "framing unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/shinon-terminal-neutral.png",
+      "reasons": [
+        "framing unknown",
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-alert-derived-standard-close-a.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-alert-derived-standard-close-b.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-alert-derived-standard-full-a.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-alert-derived-standard-full-b.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-alert-derived-strong-close-a.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-alert-derived-strong-close-b.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-alert-derived-strong-full-a.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-alert-derived-strong-full-b.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-alert-derived-subtle-close-a.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-alert-derived-subtle-close-b.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-alert-derived-subtle-full-a.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-alert-derived-subtle-full-b.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-calm-standard-close-a.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-calm-standard-close-b.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-calm-standard-full-a.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-calm-standard-full-b.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-calm-strong-close-a.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-calm-strong-close-b.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-calm-strong-full-a.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-calm-strong-full-b.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-calm-subtle-close-a.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-calm-subtle-close-b.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-calm-subtle-full-a.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-calm-subtle-full-b.png",
+      "reasons": [
+        "pose unknown",
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-commanding-standard-close-a.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-commanding-standard-close-b.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-commanding-standard-full-a.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-commanding-standard-full-b.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-commanding-strong-close-a.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-commanding-strong-close-b.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-commanding-strong-full-a.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-commanding-strong-full-b.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-commanding-subtle-close-a.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-commanding-subtle-close-b.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-commanding-subtle-full-a.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-commanding-subtle-full-b.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-concerned-standard-close-a.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-concerned-standard-close-b.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-concerned-standard-full-a.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-concerned-standard-full-b.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-concerned-strong-close-a.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-concerned-strong-close-b.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-concerned-strong-full-a.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-concerned-strong-full-b.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-concerned-subtle-close-a.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-concerned-subtle-close-b.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-concerned-subtle-full-a.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    },
+    {
+      "path": "cutouts/tpl-shinon-concerned-subtle-full-b.png",
+      "reasons": [
+        "pose unknown"
+      ]
+    }
+  ]
+}

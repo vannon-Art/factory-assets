@@ -9,11 +9,13 @@ import { basename, join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { inspectFile } from './lib/image.mjs';
 import { alphaCoverage, parsePng } from './lib/png.mjs';
+import { CUTOUT_FAMILY, inventoryViolations } from './lib/matrix.mjs';
 
 export const NAME_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*(\.[a-z0-9]+)$/;
 
-// Folders that are not asset families.
-export const NOT_A_FAMILY = new Set(['index', 'licenses', 'inbox', 'scripts', 'node_modules']);
+// Folders that are not asset families. `cast/` holds generated character packs
+// built from index/cutouts.json, not assets, so it is not a family.
+export const NOT_A_FAMILY = new Set(['index', 'licenses', 'inbox', 'scripts', 'node_modules', 'cast']);
 
 const DEFAULT_KIND = {
   cutouts: 'cutout',
@@ -213,6 +215,12 @@ export function audit(root) {
         } else if (!info.alpha.cornersTransparent) {
           add(rel, 'cutout corners are not transparent');
         }
+      }
+      if (family.name === CUTOUT_FAMILY) {
+        // Additive rule: a cutout entry must carry the cast inventory, and every
+        // inventory value must come from the matrix lists. `unknown` is allowed
+        // there and is a gap, not a violation.
+        for (const reason of inventoryViolations(entry)) add(rel, reason);
       }
       if (entryKind === 'background' && info.format === 'svg' && (info.width === null || info.height === null)) {
         add(rel, 'background SVG has no width/height on the root tag');
