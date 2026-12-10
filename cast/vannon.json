@@ -575,8 +575,8 @@
       }
     },
     "full": {
-      "filledCells": 7,
-      "emptyCells": 110,
+      "filledCells": 8,
+      "emptyCells": 109,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -652,8 +652,14 @@
             "angles": []
           },
           "angry": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-stand-angry.png",
+                "nameAngle": null
+              }
+            ]
           },
           "afraid": {
             "filled": true,
@@ -1210,7 +1216,7 @@
     },
     "full": {
       "stand": {
-        "front": 5,
+        "front": 6,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1283,13 +1289,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 58,
+    "assets": 59,
     "unfiled": 39,
-    "filledCells": 9,
-    "emptyCells": 225,
+    "filledCells": 10,
+    "emptyCells": 224,
     "totalCombinations": 234,
-    "filledSlots": 9,
-    "emptySlots": 1161,
+    "filledSlots": 10,
+    "emptySlots": 1160,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1378,13 +1384,6 @@
       "score": 624
     },
     {
-      "framing": "full",
-      "pose": "stand",
-      "missingCells": 7,
-      "totalCells": 13,
-      "score": 560
-    },
-    {
       "framing": "close",
       "pose": "sit",
       "missingCells": 13,
@@ -1397,6 +1396,13 @@
       "missingCells": 13,
       "totalCells": 13,
       "score": 520
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
+      "missingCells": 6,
+      "totalCells": 13,
+      "score": 480
     },
     {
       "framing": "full",

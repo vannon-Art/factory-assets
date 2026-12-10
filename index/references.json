@@ -204,6 +204,19 @@
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-afraid.png."
   },
   {
+    "path": "references/lhytaria-stand-angry.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 61969,
+    "sha256": "0134af8f4124f208316e232ca7c973ca2a69b89f7886ffcdb135d069bf5c48be",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/3cf5d63f-3ca4-462e-85e7-d82db6853bd0.jpg",
+    "status": "keep",
+    "notes": "chroma green #00ff00 (green key) source for the keyer, batch cast emotions 2 (lhytaria-stand-angry)"
+  },
+  {
     "path": "references/lhytaria-stand-challenged.jpg",
     "kind": "reference",
     "width": 832,
@@ -343,6 +356,19 @@
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-afraid.png."
   },
   {
+    "path": "references/lillith-stand-angry.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 70102,
+    "sha256": "e17f93fb88b0dae8f43e56056eecc4b796d87935d456067bde1e8eaa07868083",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/d6eab723-68da-4a0e-8ba2-f52a72e5a0e0.jpg",
+    "status": "keep",
+    "notes": "chroma green #00ff00 (green key) source for the keyer, batch cast emotions 2 (lillith-stand-angry)"
+  },
+  {
     "path": "references/lillith-stand-challenged.jpg",
     "kind": "reference",
     "width": 832,
@@ -470,6 +496,19 @@
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
   },
   {
+    "path": "references/shinon-stand-afraid-orange.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 56113,
+    "sha256": "71f901ca5b54c4ee70fb523be5078386481ebce1543a84cdf40364d806fb5e3a",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/e1f522d5-ddbc-4cb7-b59e-f8e7759d18dc.jpg",
+    "status": "keep",
+    "notes": "chroma orange #ff9a2a (orange-bright key) source for the keyer, batch cast emotions 2 (shinon-stand-afraid-orange)"
+  },
+  {
     "path": "references/shinon-stand-afraid.jpg",
     "kind": "reference",
     "width": 832,
@@ -481,6 +520,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/e7abc9eb-3727-4eaa-ac4c-824b13adc704.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/shinon-stand-afraid.png."
+  },
+  {
+    "path": "references/shinon-stand-angry-orange.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 59665,
+    "sha256": "c78acd3230de7248cdbfe273686e762ee0c13ed0387eb5b1ba686f2f8b2336ce",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/26feba11-5977-4cd9-8624-f7897cf51d59.jpg",
+    "status": "keep",
+    "notes": "chroma orange #ff9a2a (orange-bright key) source for the keyer, batch cast emotions 2 (shinon-stand-angry-orange)"
   },
   {
     "path": "references/shinon-stand-challenged-orange.jpg",
@@ -509,6 +561,19 @@
     "notes": "chroma red source for the keyer, batch close 1, key red"
   },
   {
+    "path": "references/shinon-stand-embarrassed-orange.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 64230,
+    "sha256": "5071ea33d176f78a2a0047358bc61ae3de27495d51ab4324112199e5886bd362",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/6d6b05fd-fda2-45fd-ac88-e1fd79ee483e.jpg",
+    "status": "keep",
+    "notes": "chroma orange #ff9a2a (orange-bright key) source for the keyer, batch cast emotions 2 (shinon-stand-embarrassed-orange)"
+  },
+  {
     "path": "references/shinon-stand-embarrassed.jpg",
     "kind": "reference",
     "width": 832,
@@ -522,6 +587,19 @@
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/shinon-stand-embarrassed.png."
   },
   {
+    "path": "references/shinon-stand-neutral-orange.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 62159,
+    "sha256": "ce7504cd33335a423aa49ff668bf22ee4b474a80f21ff5535b7da1ef4d7c0adc",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/d660f54a-d075-450e-9250-8c169a6cb575.jpg",
+    "status": "keep",
+    "notes": "chroma orange #ff9a2a (orange-bright key) source for the keyer, batch cast emotions 2 (shinon-stand-neutral-orange)"
+  },
+  {
     "path": "references/shinon-stand-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -533,6 +611,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/d7034549-1681-4a92-855c-2389f9992a4e.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/shinon-stand-neutral.png."
+  },
+  {
+    "path": "references/shinon-stand-shocked-orange.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 60163,
+    "sha256": "e981c7d74e2f2ac19e3a91ffb4ae1b64b9254069df7a158297f8efe54948e906",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/a15422f5-b5cd-4a86-8d55-320be15afdb8.jpg",
+    "status": "keep",
+    "notes": "chroma orange #ff9a2a (orange-bright key) source for the keyer, batch cast emotions 2 (shinon-stand-shocked-orange)"
   },
   {
     "path": "references/shinon-stand-shocked.jpg",
@@ -645,6 +736,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/199a10ac-c060-4952-a769-0d30d7805aaf.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/vannon-stand-afraid.png."
+  },
+  {
+    "path": "references/vannon-stand-angry.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 59790,
+    "sha256": "b6755110728834330475afb9dd2c0b6df83881fccb621c6e02eaf4fe66e92f89",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/58d557ee-e0bc-4bdf-ba2b-53328fddab15.jpg",
+    "status": "keep",
+    "notes": "chroma green #00ff00 (green key) source for the keyer, batch cast emotions 2 (vannon-stand-angry)"
   },
   {
     "path": "references/vannon-stand-challenged.jpg",
