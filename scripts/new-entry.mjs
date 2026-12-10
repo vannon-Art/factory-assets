@@ -67,6 +67,13 @@ function main() {
   if (hasText !== null) entry.hasText = hasText === 'true';
   const canvas = flag('canvas', null);
   if (canvas) entry.canvas = canvas;
+  // Cast inventory (scripts/lib/matrix.mjs): written only when given.
+  for (const key of ['character', 'pose', 'emotion', 'angle', 'framing', 'gaze']) {
+    const value = flag(key, null);
+    if (value) entry[key] = value;
+  }
+  const emptyBackground = flag('empty-background', null);
+  if (emptyBackground !== null) entry.emptyBackground = emptyBackground === 'true';
   if (info.alpha && info.alpha.hasAlphaChannel) {
     entry.alpha = {
       hasAlpha: info.alpha.hasAlphaChannel,
