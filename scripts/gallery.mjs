@@ -18,10 +18,10 @@ function familySection(family, standard) {
   const lines = [];
   const entries = [...family.entries];
   lines.push(`## ${family.name}`, '');
-  lines.push(
-    `${entries.length} file(s) in \`${family.name}/\`. Family standard: ${standardText(standard)}.`,
-    '',
-  );
+  const canvasLine = family.canvases
+    ? `Declared canvases: ${family.canvases.map((canvas) => `\`${canvas}\``).join(', ')}.`
+    : `Family standard: ${standardText(standard)}.`;
+  lines.push(`${entries.length} file(s) in \`${family.name}/\`. ${canvasLine}`, '');
   if (!entries.length) {
     lines.push('No entries in this family yet.', '');
     return lines.join('\n');

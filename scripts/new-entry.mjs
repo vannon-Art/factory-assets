@@ -45,6 +45,9 @@ function main() {
     kind: flag('kind', path.split('/')[0].replace(/s$/, '')),
     width: info.width,
     height: info.height,
+    // Measured from the file, never typed. The check compares it with the size
+    // on disk and with the family canvas list.
+    canvas: Number.isFinite(info.width) && Number.isFinite(info.height) ? `${info.width}x${info.height}` : null,
     bytes: info.bytes,
     sha256: info.sha256,
     license: flag('license', 'internal'),

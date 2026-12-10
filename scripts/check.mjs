@@ -117,16 +117,23 @@ export function loadFamilies(root) {
     const indexFile = join(indexDir, `${name}.json`);
     const hasIndex = existsSync(indexFile);
     let entries = [];
+    // A family may declare more than one canvas, e.g. a second plate size that
+    // real working files use. The list replaces the measured standard for that
+    // family; every entry then carries its own `canvas`.
+    let canvases = null;
     if (hasIndex) {
       const parsed = JSON.parse(readFileSync(indexFile, 'utf8'));
       entries = Array.isArray(parsed) ? parsed : Array.isArray(parsed.entries) ? parsed.entries : [];
+      if (!Array.isArray(parsed) && Array.isArray(parsed.canvases) && parsed.canvases.length) {
+        canvases = parsed.canvases.map(String);
+      }
     }
     const files = existsSync(dir)
       ? readdirSync(dir)
           .filter((file) => statSync(join(dir, file)).isFile())
           .sort()
       : [];
-    families.push({ name, dir, indexFile, hasIndex, entries, files });
+    families.push({ name, dir, indexFile, hasIndex, entries, files, canvases });
   }
   return families;
 }
@@ -188,6 +195,9 @@ export function audit(root) {
       // canvas by nature, e.g. a contact sheet that montages sheets of that canvas.
       // The reason goes in the entry notes; the size rule skips that file only.
       const ownCanvas = entryPaths.get(rel)?.canvas === 'own';
+      // A declared canvas list replaces the measured standard: the entry loop
+      // below compares every entry with its own declared canvas instead.
+      if (family.canvases) continue;
       if (standard && measurable && !ownCanvas && !superseded.has(rel) && (info.width !== standard.width || info.height !== standard.height)) {
         add(rel, `size ${pretty(info)} differs from the family standard ${standard.key}`, standard.key);
       }
@@ -206,6 +216,17 @@ export function audit(root) {
       }
       const info = measured.get(file);
       if (!info) continue;
+      if (family.canvases) {
+        const canvas = typeof entry.canvas === 'string' ? entry.canvas : '';
+        const declared = `the canvas list of index/${family.name}.json (${family.canvases.join(', ')})`;
+        if (!canvas) {
+          add(rel, `entry has no canvas; the family declares ${family.canvases.join(', ')}`);
+        } else if (canvas === 'own' || !family.canvases.includes(canvas)) {
+          add(rel, `canvas "${canvas}" is not in ${declared}`);
+        } else if (Number.isFinite(info.width) && Number.isFinite(info.height) && `${info.width}x${info.height}` !== canvas) {
+          add(rel, `measured size ${pretty(info)} does not match its declared canvas ${canvas}`);
+        }
+      }
       const entryKind = entry.kind ?? kind;
       if (entryKind === 'cutout') {
         if (info.format !== 'png') {
