@@ -42,5 +42,27 @@
       "transparentPixels": 136319,
       "cornersTransparent": true
     }
+  },
+  {
+    "path": "props/door-handle.png",
+    "kind": "prop",
+    "width": 595,
+    "height": 668,
+    "canvas": "own",
+    "bytes": 224016,
+    "sha256": "ea4ce24f9f15752ee1c55d5124920dd74587ed5e52c007fe0adadce49f2838ca",
+    "license": "internal",
+    "origin": "Freebuff image model, 1024x1024, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "prop door handle, object on chroma green, key green, coverage 59.60%, soft edge 1134 px, bbox 213,182 587x660. A lever handle on its round backplate, brushed steel, no door and no wall behind it. No text, one opaque part.",
+    "hasText": false,
+    "angle": "front",
+    "framing": "object",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 160579,
+      "cornersTransparent": true
+    }
   }
 ]

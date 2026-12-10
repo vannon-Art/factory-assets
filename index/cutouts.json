@@ -8148,5 +8148,31 @@
       "cornersTransparent": true
     },
     "framing": "full"
+  },
+  {
+    "path": "cutouts/lhytaria-close-defensive-tq.png",
+    "kind": "cutout",
+    "width": 778,
+    "height": 1230,
+    "canvas": "own",
+    "bytes": 808128,
+    "sha256": "c502fec379e3bb82060adfef0a24e69b7a640495b6e38fbce9f7b7e04ee778b2",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria close stand defensive three-quarter, key green, coverage 77.05%, soft edge 2852 px, bbox 58,22 774x1226. Head turned three-quarter, brows down, chin tucked, mouth flat: reads guarded, closer to annoyed than afraid, which is what a defensive beat needs. One opaque part, coat and tie clean, hair continuous.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "defensive",
+    "angle": "three-quarter",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 219648,
+      "cornersTransparent": true
+    },
+    "framing": "close"
   }
 ]
