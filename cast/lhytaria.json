@@ -11,7 +11,8 @@
       "arms-crossed",
       "command",
       "sit",
-      "guard"
+      "guard",
+      "hero"
     ],
     "emotions": [
       "neutral",
@@ -23,7 +24,9 @@
       "concerned",
       "angry",
       "afraid",
-      "defensive"
+      "defensive",
+      "shocked",
+      "embarrassed"
     ],
     "angles": [
       "front",
@@ -36,14 +39,14 @@
       "close",
       "full"
     ],
-    "cellsPerFraming": 80,
-    "slotsPerFraming": 400
+    "cellsPerFraming": 108,
+    "slotsPerFraming": 540
   },
   "cells": {
     "close": {
       "filledCells": 0,
-      "emptyCells": 80,
-      "totalCells": 80,
+      "emptyCells": 108,
+      "totalCells": 108,
       "grid": {
         "stand": {
           "neutral": {
@@ -83,6 +86,14 @@
             "angles": []
           },
           "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
             "filled": false,
             "angles": []
           }
@@ -127,6 +138,14 @@
           "defensive": {
             "filled": false,
             "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
           }
         },
         "lean": {
@@ -167,6 +186,14 @@
             "angles": []
           },
           "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
             "filled": false,
             "angles": []
           }
@@ -211,6 +238,14 @@
           "defensive": {
             "filled": false,
             "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
           }
         },
         "arms-crossed": {
@@ -251,6 +286,14 @@
             "angles": []
           },
           "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
             "filled": false,
             "angles": []
           }
@@ -295,6 +338,14 @@
           "defensive": {
             "filled": false,
             "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
           }
         },
         "sit": {
@@ -335,6 +386,14 @@
             "angles": []
           },
           "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
             "filled": false,
             "angles": []
           }
@@ -379,14 +438,72 @@
           "defensive": {
             "filled": false,
             "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "hero": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
           }
         }
       }
     },
     "full": {
-      "filledCells": 1,
-      "emptyCells": 79,
-      "totalCells": 80,
+      "filledCells": 4,
+      "emptyCells": 104,
+      "totalCells": 108,
       "grid": {
         "stand": {
           "neutral": {
@@ -428,12 +545,38 @@
             "angles": []
           },
           "afraid": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-stand-afraid.png",
+                "nameAngle": null
+              }
+            ]
           },
           "defensive": {
             "filled": false,
             "angles": []
+          },
+          "shocked": {
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-stand-shocked.png",
+                "nameAngle": null
+              }
+            ]
+          },
+          "embarrassed": {
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-stand-embarrassed.png",
+                "nameAngle": null
+              }
+            ]
           }
         },
         "desk": {
@@ -474,6 +617,14 @@
             "angles": []
           },
           "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
             "filled": false,
             "angles": []
           }
@@ -518,6 +669,14 @@
           "defensive": {
             "filled": false,
             "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
           }
         },
         "walk": {
@@ -558,6 +717,14 @@
             "angles": []
           },
           "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
             "filled": false,
             "angles": []
           }
@@ -602,6 +769,14 @@
           "defensive": {
             "filled": false,
             "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
           }
         },
         "command": {
@@ -642,6 +817,14 @@
             "angles": []
           },
           "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
             "filled": false,
             "angles": []
           }
@@ -686,6 +869,14 @@
           "defensive": {
             "filled": false,
             "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
           }
         },
         "guard": {
@@ -726,6 +917,64 @@
             "angles": []
           },
           "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
+          }
+        },
+        "hero": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
             "filled": false,
             "angles": []
           }
@@ -791,6 +1040,13 @@
         "back": 0,
         "unknown": 0
       },
+      "hero": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
       "unknown": {
         "front": 0,
         "three-quarter": 0,
@@ -801,7 +1057,7 @@
     },
     "full": {
       "stand": {
-        "front": 1,
+        "front": 4,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -856,6 +1112,13 @@
         "back": 0,
         "unknown": 0
       },
+      "hero": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
       "unknown": {
         "front": 0,
         "three-quarter": 0,
@@ -867,127 +1130,141 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 52,
+    "assets": 55,
     "unfiled": 51,
-    "filledCells": 1,
-    "emptyCells": 159,
-    "totalCombinations": 160,
-    "filledSlots": 1,
-    "emptySlots": 799,
-    "totalSlots": 800
+    "filledCells": 4,
+    "emptyCells": 212,
+    "totalCombinations": 216,
+    "filledSlots": 4,
+    "emptySlots": 1076,
+    "totalSlots": 1080
   },
   "gaps": [
     {
       "framing": "close",
       "pose": "stand",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 1000
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 1200
     },
     {
       "framing": "close",
       "pose": "desk",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 900
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 1080
+    },
+    {
+      "framing": "close",
+      "pose": "hero",
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 960
+    },
+    {
+      "framing": "full",
+      "pose": "desk",
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 864
+    },
+    {
+      "framing": "close",
+      "pose": "lean",
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 840
+    },
+    {
+      "framing": "close",
+      "pose": "arms-crossed",
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 840
+    },
+    {
+      "framing": "full",
+      "pose": "hero",
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 768
+    },
+    {
+      "framing": "close",
+      "pose": "command",
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 720
+    },
+    {
+      "framing": "full",
+      "pose": "lean",
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 672
+    },
+    {
+      "framing": "full",
+      "pose": "arms-crossed",
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 672
     },
     {
       "framing": "full",
       "pose": "stand",
-      "missingCells": 9,
-      "totalCells": 10,
-      "score": 720
-    },
-    {
-      "framing": "full",
-      "pose": "desk",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 720
+      "missingCells": 8,
+      "totalCells": 12,
+      "score": 640
     },
     {
       "framing": "close",
-      "pose": "lean",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 700
-    },
-    {
-      "framing": "close",
-      "pose": "arms-crossed",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 700
-    },
-    {
-      "framing": "close",
-      "pose": "command",
-      "missingCells": 10,
-      "totalCells": 10,
+      "pose": "walk",
+      "missingCells": 12,
+      "totalCells": 12,
       "score": 600
     },
     {
       "framing": "full",
-      "pose": "lean",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 560
-    },
-    {
-      "framing": "full",
-      "pose": "arms-crossed",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 560
+      "pose": "command",
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 576
     },
     {
       "framing": "close",
-      "pose": "walk",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 500
-    },
-    {
-      "framing": "full",
-      "pose": "command",
-      "missingCells": 10,
-      "totalCells": 10,
+      "pose": "sit",
+      "missingCells": 12,
+      "totalCells": 12,
       "score": 480
     },
     {
-      "framing": "close",
-      "pose": "sit",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 400
-    },
-    {
       "framing": "full",
       "pose": "walk",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 400
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 480
     },
     {
       "framing": "full",
       "pose": "sit",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 320
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 384
     },
     {
       "framing": "close",
       "pose": "guard",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 300
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 360
     },
     {
       "framing": "full",
       "pose": "guard",
-      "missingCells": 10,
-      "totalCells": 10,
-      "score": 240
+      "missingCells": 12,
+      "totalCells": 12,
+      "score": 288
     }
   ],
   "wanted": [
@@ -1049,15 +1326,15 @@
     },
     {
       "framing": "close",
-      "pose": "desk",
-      "emotion": "skeptical",
+      "pose": "hero",
+      "emotion": "neutral",
       "angle": "front",
-      "score": 7200
+      "score": 8000
     },
     {
       "framing": "close",
       "pose": "desk",
-      "emotion": "challenged",
+      "emotion": "skeptical",
       "angle": "front",
       "score": 7200
     }
