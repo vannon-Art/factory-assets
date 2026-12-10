@@ -3,8 +3,8 @@
   "script": "docs/chapter-01.json",
   "pages": 30,
   "panels": 90,
-  "composedPages": 3,
-  "failedPages": 27,
+  "composedPages": 4,
+  "failedPages": 26,
   "gaps": [
     {
       "page": 1,
@@ -15,11 +15,6 @@
       "page": 2,
       "panel": 23,
       "gap": "prop props/data-drive.png (the store has no props family)"
-    },
-    {
-      "page": 3,
-      "panel": 33,
-      "gap": "cutout shinon/stand/close/skeptical/front"
     },
     {
       "page": 4,
