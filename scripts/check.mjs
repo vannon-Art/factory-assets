@@ -183,8 +183,16 @@ export function audit(root) {
       if (!family.hasIndex) add(rel, `no index entry: index/${family.name}.json does not exist`);
     }
 
-    const standard = familyStandard([...measured.values()]);
     const entryPaths = new Map(family.entries.map((entry) => [entry.path, entry]));
+    // The family standard is measured from the files that must share a canvas.
+    // An entry with `canvas: "own"` is exempt from the size rule by its notes, so
+    // it must not set the standard for the others either: otherwise a family of
+    // own-canvas sources (references/raws, contact sheets) would fail every file
+    // that still uses the old family canvas the moment the newcomers outnumber it.
+    const standardSizes = [...measured.entries()]
+      .filter(([file]) => entryPaths.get(`${family.name}/${file}`)?.canvas !== 'own')
+      .map(([, info]) => info);
+    const standard = familyStandard(standardSizes);
     // An entry with `supersededBy` is history: the file stays and the gallery
     // still shows it, but the replacement carries the family rules. Without this
     // a family that changed its canvas could never hold an old generation.

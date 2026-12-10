@@ -9,7 +9,7 @@ import { basename } from 'node:path';
 export const UNKNOWN = 'unknown';
 
 export const CHARACTERS = ['vannon', 'lillith', 'shinon', 'lhytaria'];
-export const POSES = ['stand', 'desk', 'lean', 'walk', 'arms-crossed', 'command', 'sit', 'guard'];
+export const POSES = ['stand', 'desk', 'lean', 'walk', 'arms-crossed', 'command', 'sit', 'guard', 'hero'];
 export const EMOTIONS = [
   'neutral',
   'wary',
@@ -21,6 +21,8 @@ export const EMOTIONS = [
   'angry',
   'afraid',
   'defensive',
+  'shocked',
+  'embarrassed',
 ];
 export const ANGLES = ['front', 'three-quarter', 'profile', 'back', UNKNOWN];
 export const FRAMINGS = ['close', 'full'];
@@ -60,6 +62,7 @@ export const LISTS = {
 // one, a front view more than a back view, a close shot more than a full shot.
 export const POSE_USAGE = {
   stand: 10,
+  hero: 8,
   desk: 9,
   lean: 7,
   'arms-crossed': 7,
@@ -80,6 +83,8 @@ export const EMOTION_PRIORITY = {
   amused: 5,
   angry: 4,
   afraid: 3,
+  shocked: 6,
+  embarrassed: 4,
 };
 
 export const ANGLE_PRIORITY = {

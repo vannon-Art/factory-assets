@@ -78,6 +78,58 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lhytaria-stand-afraid.png",
+    "kind": "cutout",
+    "width": 496,
+    "height": 1170,
+    "canvas": "own",
+    "bytes": 368163,
+    "sha256": "9312bffd99fa03d8fdc1a48d1dfdd1f9525e94f25be0584ab5f8782fce0833a0",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria stand afraid, coverage 39.70%, soft edge 3226 px, bbox 174,52 488x1162, none",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "afraid",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 349920,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lhytaria-stand-embarrassed.png",
+    "kind": "cutout",
+    "width": 431,
+    "height": 1216,
+    "canvas": "own",
+    "bytes": 456907,
+    "sha256": "7e9b909d8bd5611efaab8af23a2d3c412cb1e3470b89fbd9460355356034519f",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria stand embarrassed, coverage 56.49%, soft edge 4536 px, bbox 227,36 423x1212, none",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "embarrassed",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "left",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 228058,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lhytaria-stand-neutral.png",
     "kind": "cutout",
     "width": 327,
@@ -100,6 +152,32 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 161304,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lhytaria-stand-shocked.png",
+    "kind": "cutout",
+    "width": 391,
+    "height": 1168,
+    "canvas": "own",
+    "bytes": 381879,
+    "sha256": "2648534c9f8d9019eb8304625d42602f1b05bc50673c53e21ffaeeb76b3a9d4b",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria stand shocked, coverage 49.08%, soft edge 2732 px, bbox 231,54 383x1160, none",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "shocked",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 232551,
       "cornersTransparent": true
     }
   },
@@ -182,6 +260,58 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lillith-stand-afraid.png",
+    "kind": "cutout",
+    "width": 482,
+    "height": 1186,
+    "canvas": "own",
+    "bytes": 457136,
+    "sha256": "c22ea87dffb8adb69dc66e80590cfe8f7d9b6262bc595e4b2d5d6723bbcdce75",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith stand afraid, coverage 45.73%, soft edge 2715 px, bbox 179,46 474x1178, none",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "afraid",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 310257,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lillith-stand-embarrassed.png",
+    "kind": "cutout",
+    "width": 453,
+    "height": 1185,
+    "canvas": "own",
+    "bytes": 474334,
+    "sha256": "5e88b119c1f53ea71ec1e6d98a9cd28f21c0a554c86d717a4e501be6f58fd242",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith stand embarrassed, coverage 65.09%, soft edge 1736 px, bbox 197,67 445x1181, none",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "embarrassed",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "left",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 187419,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lillith-stand-neutral.png",
     "kind": "cutout",
     "width": 387,
@@ -204,6 +334,32 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 194229,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lillith-stand-shocked.png",
+    "kind": "cutout",
+    "width": 476,
+    "height": 1161,
+    "canvas": "own",
+    "bytes": 516071,
+    "sha256": "15a9f6e1570c35987de377e254e7a38142e03d386bd9699a614c88515aed5b87",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith stand shocked, coverage 47.79%, soft edge 2394 px, bbox 187,60 468x1153, none",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "shocked",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 288553,
       "cornersTransparent": true
     }
   },
@@ -260,6 +416,58 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/shinon-stand-afraid.png",
+    "kind": "cutout",
+    "width": 515,
+    "height": 1172,
+    "canvas": "own",
+    "bytes": 368007,
+    "sha256": "bc006a501943e0b092cb166f81eb2585630cdeddb232dad0867f62d7f3ff8963",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "shinon stand afraid, coverage 35.44%, soft edge 3166 px, bbox 164,43 507x1164, green survives along the hair and suit edges",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "afraid",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 389650,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/shinon-stand-embarrassed.png",
+    "kind": "cutout",
+    "width": 403,
+    "height": 1213,
+    "canvas": "own",
+    "bytes": 437930,
+    "sha256": "981231ca5008b9279c67f9a7dd2a84ec4808b9b72b4724e6b7a48215b4eca88c",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "shinon stand embarrassed, coverage 58.43%, soft edge 5905 px, bbox 224,39 395x1209, green survives along the hair and suit edges",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "embarrassed",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "left",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 203226,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/shinon-stand-neutral.png",
     "kind": "cutout",
     "width": 317,
@@ -282,6 +490,32 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 175587,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/shinon-stand-shocked.png",
+    "kind": "cutout",
+    "width": 379,
+    "height": 1189,
+    "canvas": "own",
+    "bytes": 354047,
+    "sha256": "37b3a0747ab18d5a221e8866154e4bb8abce59df07aff421cfe105912c37795f",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "shinon stand shocked, coverage 47.04%, soft edge 3732 px, bbox 238,44 371x1181, green survives along the hair and suit edges",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "shocked",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 238674,
       "cornersTransparent": true
     }
   },
@@ -364,6 +598,58 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/vannon-stand-afraid.png",
+    "kind": "cutout",
+    "width": 501,
+    "height": 1195,
+    "canvas": "own",
+    "bytes": 462871,
+    "sha256": "95f61db3093c21c11fc1c986e38e3b010dff28120af83ed008ef1967d87c7e9b",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon stand afraid, coverage 43.13%, soft edge 6759 px, bbox 173,31 493x1187, none",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "afraid",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 340474,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/vannon-stand-embarrassed.png",
+    "kind": "cutout",
+    "width": 383,
+    "height": 1198,
+    "canvas": "own",
+    "bytes": 415485,
+    "sha256": "d2e5611d513260a8c541d56b8bfb73a96de2b3c69de00771895e99996cac8878",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon stand embarrassed, coverage 55.63%, soft edge 2591 px, bbox 228,36 375x1190, none",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "embarrassed",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "left",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 203576,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/vannon-stand-neutral.png",
     "kind": "cutout",
     "width": 359,
@@ -386,6 +672,32 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 187198,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/vannon-stand-shocked.png",
+    "kind": "cutout",
+    "width": 368,
+    "height": 1172,
+    "canvas": "own",
+    "bytes": 396578,
+    "sha256": "3e62b4ad68335a0f46e1918934148eaa798e6e9788113ccdccf5a0a9e685871f",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon stand shocked, coverage 52.65%, soft edge 3317 px, bbox 246,50 360x1164, none",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "shocked",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 204209,
       "cornersTransparent": true
     }
   },

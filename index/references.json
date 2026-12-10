@@ -139,6 +139,32 @@
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
   },
   {
+    "path": "references/lhytaria-stand-afraid.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 61647,
+    "sha256": "a62b2eba090f3b51adaefb43b0946ccbb5b7e44f6aec1f47a0231bf6070315eb",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/62145819-e3ca-4739-a907-301334fb3b81.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-afraid.png."
+  },
+  {
+    "path": "references/lhytaria-stand-embarrassed.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 64350,
+    "sha256": "a3fcfcb48e541f89f54faee5cdc8b61008cf4e80c8cc1804dd2074439606c06b",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/8db3fe08-e999-4e93-be9e-08e39364f91a.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-embarrassed.png."
+  },
+  {
     "path": "references/lhytaria-stand-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -150,6 +176,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/e1a445fc-2fd2-4ec4-b61c-2a7b02dcbc05.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/lhytaria-stand-neutral.png."
+  },
+  {
+    "path": "references/lhytaria-stand-shocked.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 61141,
+    "sha256": "779a24298014a1c9f68c286ba4c37d6e2e4ca8175f859882b843d8803f94e754",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/713e7201-f50c-46b1-8de7-5cf740d284e5.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-shocked.png."
   },
   {
     "path": "references/lillith-challenge-raw.jpg",
@@ -200,6 +239,32 @@
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
   },
   {
+    "path": "references/lillith-stand-afraid.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 66845,
+    "sha256": "efc8c0cbe92bc9d9649b3f73445c5761d6e300c1b3d50c96fafcd7195e0aa994",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/cdff376e-c1e0-4caf-be36-dcc2fbe865fa.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-afraid.png."
+  },
+  {
+    "path": "references/lillith-stand-embarrassed.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 63676,
+    "sha256": "0b22613af6be312b14001939c048dae698ad82bed05e9861409dbc78d1206481",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/6e84aef1-d3bb-4d2d-ad64-73125b9b7182.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-embarrassed.png."
+  },
+  {
     "path": "references/lillith-stand-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -211,6 +276,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/22960adb-8042-4380-ad9b-e4c26788b728.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/lillith-stand-neutral.png."
+  },
+  {
+    "path": "references/lillith-stand-shocked.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 69391,
+    "sha256": "2dd3b15fe365898c4bfbc45fa3fbf6a525786fa6b0d28c1aba4a8ffe611ac5d2",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/300d33f5-61ae-49fd-8876-639dbc6268c6.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-shocked.png."
   },
   {
     "path": "references/shinon-close-concerned-raw.jpg",
@@ -249,6 +327,32 @@
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
   },
   {
+    "path": "references/shinon-stand-afraid.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 64066,
+    "sha256": "361872829e96bce115dc154aa6c1e9a79d444311141ba3d186d40182aa2a5261",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/e7abc9eb-3727-4eaa-ac4c-824b13adc704.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/shinon-stand-afraid.png."
+  },
+  {
+    "path": "references/shinon-stand-embarrassed.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 66080,
+    "sha256": "cfebf0eb6bd888745d6a6e64207b3c40fae2d10f320f6d4d661e187398a761c8",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/34b62740-1782-4bc7-96a4-90af3145fa99.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/shinon-stand-embarrassed.png."
+  },
+  {
     "path": "references/shinon-stand-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -260,6 +364,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/d7034549-1681-4a92-855c-2389f9992a4e.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/shinon-stand-neutral.png."
+  },
+  {
+    "path": "references/shinon-stand-shocked.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 61532,
+    "sha256": "357f81a1087f4d5864a2ad4c130fa0f505762997c27054bedc106b908b30cc9b",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/b7edbba8-00a0-4e94-8f04-3c1f41f992ed.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/shinon-stand-shocked.png."
   },
   {
     "path": "references/shinon-terminal-neutral-raw.jpg",
@@ -322,6 +439,32 @@
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
   },
   {
+    "path": "references/vannon-stand-afraid.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 70708,
+    "sha256": "f5886667cc9a86496a4a8b95d6d7dc31304db4ca3f6df1688e150ea4825b5a1c",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/199a10ac-c060-4952-a769-0d30d7805aaf.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/vannon-stand-afraid.png."
+  },
+  {
+    "path": "references/vannon-stand-embarrassed.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 64226,
+    "sha256": "11a4553fc4150bde9e7d79a4fac662851187a6dd3f7054381dbf8874931957f3",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/121051c1-4756-496a-8f67-148db44d28f4.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/vannon-stand-embarrassed.png."
+  },
+  {
     "path": "references/vannon-stand-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -333,6 +476,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/0db5a956-0180-48fc-99c9-4d154fa57a1b.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/vannon-stand-neutral.png."
+  },
+  {
+    "path": "references/vannon-stand-shocked.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 63660,
+    "sha256": "de609b11d59c89f9c422afdb9f80547dae43eef0386f079286fe488cc73edbbf",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/bde2db93-ae23-4be5-97d0-0491d9377328.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/vannon-stand-shocked.png."
   },
   {
     "path": "references/vannon-stand-wary-raw.jpg",

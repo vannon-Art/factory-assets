@@ -38,7 +38,8 @@ export const MARGIN = 4;
 
 // The canon cast: same keyer, target cutouts/. The inventory is the part of the
 // shot that can be checked by looking: one figure, whole body, facing the
-// camera, eyes to the camera, no lettering, figure on the backdrop edges.
+// camera, no lettering, figure on the backdrop edges. Emotion and gaze differ per
+// shot, so each source carries its own; these two defaults apply when it does not.
 const CAST_INVENTORY = {
   pose: 'stand',
   emotion: 'neutral',
@@ -64,6 +65,19 @@ export const SOURCES = [
   { name: 'shinon-stand-neutral', family: 'cutouts', character: 'shinon' },
   { name: 'lhytaria-stand-neutral', family: 'cutouts', character: 'lhytaria' },
   { name: 'lillith-stand-neutral', family: 'cutouts', character: 'lillith' },
+  // Batch cast emotions 1: three emotions per character, same pose and framing.
+  { name: 'vannon-stand-shocked', family: 'cutouts', character: 'vannon', emotion: 'shocked', gaze: 'camera' },
+  { name: 'shinon-stand-shocked', family: 'cutouts', character: 'shinon', emotion: 'shocked', gaze: 'camera' },
+  { name: 'lhytaria-stand-shocked', family: 'cutouts', character: 'lhytaria', emotion: 'shocked', gaze: 'camera' },
+  { name: 'lillith-stand-shocked', family: 'cutouts', character: 'lillith', emotion: 'shocked', gaze: 'camera' },
+  { name: 'vannon-stand-afraid', family: 'cutouts', character: 'vannon', emotion: 'afraid', gaze: 'camera' },
+  { name: 'shinon-stand-afraid', family: 'cutouts', character: 'shinon', emotion: 'afraid', gaze: 'camera' },
+  { name: 'lhytaria-stand-afraid', family: 'cutouts', character: 'lhytaria', emotion: 'afraid', gaze: 'camera' },
+  { name: 'lillith-stand-afraid', family: 'cutouts', character: 'lillith', emotion: 'afraid', gaze: 'camera' },
+  { name: 'vannon-stand-embarrassed', family: 'cutouts', character: 'vannon', emotion: 'embarrassed', gaze: 'left' },
+  { name: 'shinon-stand-embarrassed', family: 'cutouts', character: 'shinon', emotion: 'embarrassed', gaze: 'left' },
+  { name: 'lhytaria-stand-embarrassed', family: 'cutouts', character: 'lhytaria', emotion: 'embarrassed', gaze: 'left' },
+  { name: 'lillith-stand-embarrassed', family: 'cutouts', character: 'lillith', emotion: 'embarrassed', gaze: 'left' },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.
@@ -200,7 +214,7 @@ function entryCommand(row) {
   if (row.family === 'extras') {
     return `${base} --role "${row.role}" --view front --has-text false`;
   }
-  return `${base} --character ${row.character} --pose ${CAST_INVENTORY.pose} --emotion ${CAST_INVENTORY.emotion} --angle ${CAST_INVENTORY.angle} --framing ${CAST_INVENTORY.framing} --gaze ${CAST_INVENTORY.gaze} --has-text false --empty-background true`;
+  return `${base} --character ${row.character} --pose ${row.pose} --emotion ${row.emotion} --angle ${row.angle} --framing ${row.framing} --gaze ${row.gaze} --has-text false --empty-background true`;
 }
 
 async function main() {
@@ -227,9 +241,16 @@ async function main() {
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, `${source.name}.png`), writePng(keyed.pixels, keyed.width, keyed.height));
     const box = `${keyed.box.x},${keyed.box.y} ${keyed.box.width}x${keyed.box.height}`;
-    const lead = source.family === 'extras' ? source.role : `${source.character} stand neutral`;
+    const pose = source.pose ?? CAST_INVENTORY.pose;
+    const emotion = source.emotion ?? CAST_INVENTORY.emotion;
+    const lead = source.family === 'extras' ? source.role : `${source.character} ${pose} ${emotion}`;
     rows.push({
       ...source,
+      pose,
+      emotion,
+      angle: source.angle ?? CAST_INVENTORY.angle,
+      framing: source.framing ?? CAST_INVENTORY.framing,
+      gaze: source.gaze ?? CAST_INVENTORY.gaze,
       width: keyed.width,
       height: keyed.height,
       coverage: keyed.coverage,
