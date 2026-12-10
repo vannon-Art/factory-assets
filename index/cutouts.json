@@ -349,6 +349,32 @@
     }
   },
   {
+    "path": "cutouts/lhytaria-sit-focused.png",
+    "kind": "cutout",
+    "width": 458,
+    "height": 1168,
+    "canvas": "own",
+    "bytes": 500040,
+    "sha256": "60220a60e1c452c80495777cd2d469e3b61dc5abb491fbbfbd7015183a52267e",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria sit focused, key green, coverage 60.01%, soft edge 3287 px, bbox 194,65 450x1160, none; one opaque part. Seated on a plain chair, hands folded in her lap, ankles crossed, watched face. The chair is part of the plate and is cut clean. All four corners transparent",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "sit",
+    "emotion": "focused",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 213936,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lhytaria-stand-afraid.png",
     "kind": "cutout",
     "width": 496,
@@ -1036,6 +1062,32 @@
     }
   },
   {
+    "path": "cutouts/lillith-walk-neutral.png",
+    "kind": "cutout",
+    "width": 392,
+    "height": 1167,
+    "canvas": "own",
+    "bytes": 430903,
+    "sha256": "8075531a8442cfa40c8c108d82343f4bb767001907697a00daaecb93b56ced5a",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith walk neutral, key green, coverage 54.27%, soft edge 2752 px, bbox 226,54 384x1159, none; one opaque part. One foot forward, long charcoal coat with purple lining, the coat swing sells the step. All four corners transparent",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "walk",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 209199,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/morrow-stand-tense.png",
     "kind": "cutout",
     "width": 478,
@@ -1387,6 +1439,32 @@
     }
   },
   {
+    "path": "cutouts/shinon-command-focused.png",
+    "kind": "cutout",
+    "width": 384,
+    "height": 1193,
+    "canvas": "own",
+    "bytes": 343673,
+    "sha256": "9ba186cd666457d72a29b9fc9062058854b95eb27a363fba6b54ac66b09e81a7",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon command focused, key green, coverage 45.12%, soft edge 3764 px, bbox 214,28 376x1185, none; one opaque part. Right arm raised open-handed beside her head, feet together. Reads as a signal more than a command, but it is one arm up and it works in a panel. The 190 green pixels are the cyan trim. All four corners transparent",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "command",
+    "emotion": "focused",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 251415,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/shinon-command.png",
     "kind": "cutout",
     "width": 426,
@@ -1411,6 +1489,32 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
+  },
+  {
+    "path": "cutouts/shinon-guard-wary.png",
+    "kind": "cutout",
+    "width": 342,
+    "height": 1181,
+    "canvas": "own",
+    "bytes": 338826,
+    "sha256": "5aca7a009b96cacd78b55f6415097372c60a06a6a390361448cd1a3cbdd363d0",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon guard wary, key green, coverage 51.57%, soft edge 5894 px, bbox 251,41 334x1173, none; one opaque part. Feet apart, knee pads, belt, jaw set. Honest note: the arms hang loose, so it reads as a ready stance rather than a fighting guard, and the hair wisps make this the busiest soft edge in the batch. The 463 green pixels are the cyan trim. All four corners transparent",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "guard",
+    "emotion": "wary",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 195612,
+      "cornersTransparent": true
+    }
   },
   {
     "path": "cutouts/shinon-hero-heroic.png",
@@ -1756,6 +1860,32 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/shinon-walk-neutral.png",
+    "kind": "cutout",
+    "width": 357,
+    "height": 1192,
+    "canvas": "own",
+    "bytes": 326508,
+    "sha256": "99ca5cbd7d280db6716e470184ff975d5a74d81e2a55b41aa1e6b390f9b208d2",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon walk neutral, key green, coverage 47.47%, soft edge 3735 px, bbox 243,30 349x1184, none; one opaque part. Front view, one foot forward, arms at her sides. Honest note: the stride is minimal and there is no arm swing, so it reads as a step rather than a walk. The 278 green pixels are the cyan trim. All four corners transparent",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "walk",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 223549,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/vannon-close-challenged.png",
     "kind": "cutout",
     "width": 832,
@@ -2053,6 +2183,32 @@
     }
   },
   {
+    "path": "cutouts/vannon-command-focused.png",
+    "kind": "cutout",
+    "width": 521,
+    "height": 1200,
+    "canvas": "own",
+    "bytes": 457331,
+    "sha256": "002938f20ddb5f7ed4f4f124505eb70392b489c075df0a12f642612be3159391",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon command focused, key green, coverage 42.07%, soft edge 3028 px, bbox 211,30 513x1192, none; one opaque part. Right arm raised, index finger out, feet planted, jaw set. Small defect: a pale line runs under the pointing finger where the outline thins. All four corners transparent",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "command",
+    "emotion": "focused",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 362156,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/vannon-desk-guarded.png",
     "kind": "cutout",
     "width": 588,
@@ -2285,6 +2441,32 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
+  },
+  {
+    "path": "cutouts/vannon-walk-neutral.png",
+    "kind": "cutout",
+    "width": 392,
+    "height": 1185,
+    "canvas": "own",
+    "bytes": 392218,
+    "sha256": "4c0f5a8fb30a89302abfef7ff3dc9e0472b42d0f2b91817273ef8ed9039867d4",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "vannon walk neutral, key green, coverage 51.56%, soft edge 4215 px, bbox 224,36 384x1177, FAIL: two opaque parts. A 21 px piece is detached at the shoe, 249,1084, and two stray specks sit by the left hand. The hand also clutches a dark object the prompt did not ask for, which reads as a weapon grip in a neutral walk. All four corners transparent",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "walk",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 225024,
+      "cornersTransparent": true
+    }
   },
   {
     "path": "cutouts/vex-close-amused.png",
@@ -2551,6 +2733,32 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 178740,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/vex-walk-wary.png",
+    "kind": "cutout",
+    "width": 451,
+    "height": 1185,
+    "canvas": "own",
+    "bytes": 456488,
+    "sha256": "8938a38b0e357adcc6fec906c2489911f743bf8429ba3a9c12f0fa652bfd7e12",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vex walk wary, key green, coverage 55.76%, soft edge 2592 px, bbox 201,39 443x1177, none; one opaque part. Charcoal long coat, dark red lining, dark red shirt, open collar, mid-stride, brows down. This is the outfit the busts were locked to and it holds here. All four corners transparent",
+    "hasText": false,
+    "character": "vex",
+    "pose": "walk",
+    "emotion": "wary",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 236431,
       "cornersTransparent": true
     }
   },

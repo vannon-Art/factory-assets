@@ -536,6 +536,56 @@ export const SOURCES = [
     character: 'vex',
     inventory: { framing: 'full', pose: 'stand', emotion: 'neutral' },
   },
+  // Batch movement poses: the block the chapter proof kept failing on. Full body,
+  // front, green. Vex's prompt now names his outfit so the walk matches his busts.
+  {
+    name: 'vannon-walk-neutral',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'full', pose: 'walk', emotion: 'neutral' },
+  },
+  {
+    name: 'shinon-walk-neutral',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'full', pose: 'walk', emotion: 'neutral' },
+  },
+  {
+    name: 'lillith-walk-neutral',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'full', pose: 'walk', emotion: 'neutral' },
+  },
+  {
+    name: 'vex-walk-wary',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'full', pose: 'walk', emotion: 'wary' },
+  },
+  {
+    name: 'vannon-command-focused',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'full', pose: 'command', emotion: 'focused' },
+  },
+  {
+    name: 'shinon-command-focused',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'full', pose: 'command', emotion: 'focused' },
+  },
+  {
+    name: 'shinon-guard-wary',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'full', pose: 'guard', emotion: 'wary' },
+  },
+  {
+    name: 'lhytaria-sit-focused',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'full', pose: 'sit', emotion: 'focused' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.
