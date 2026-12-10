@@ -1417,7 +1417,7 @@
     "sha256": "dd051f3e4b39b55a7f5d43405855b63b944762a4c33c8e19b4890be3b01a483a",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "regenerate",
+    "status": "keep",
     "notes": "shinon close stand concerned v2 (supersedes cutouts/shinon-close-concerned.png), key green, coverage 59.19%, soft edge 1854 px, bbox 0,41 832x1207. Brows raised in the middle, eyes open, mouth parted. Reads concerned. This is the first Shinon close-up where the default scowl did not come back, so the long-standing face problem is fixed here too. The 276 green pixels are the cyan piping on his jacket.",
     "hasText": false,
     "character": "shinon",
