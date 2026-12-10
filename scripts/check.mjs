@@ -8,6 +8,7 @@ import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from '
 import { basename, join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { inspectFile } from './lib/image.mjs';
+import { alphaCoverage, parsePng } from './lib/png.mjs';
 
 export const NAME_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*(\.[a-z0-9]+)$/;
 
@@ -26,6 +27,37 @@ const DEFAULT_KIND = {
 };
 
 export const STATUSES = new Set(['keep', 'regenerate']);
+
+// The fx family: overlays a compositor lays over a plate. Every overlay is a
+// 1024x1024 RGBA PNG on a transparent background, white only, and its coverage
+// (non-transparent pixels over all pixels) must land in its band. The band comes
+// from the job spec; the number in the index notes is measured by this check.
+export const FX_CANVAS = { width: 1024, height: 1024 };
+export const FX_COVERAGE = {
+  'rain-fine': [4, 16],
+  'rain-heavy': [4, 16],
+  'steam-plume': [8, 30],
+  'fog-vignette': [12, 40],
+  'speed-lines-radial': [5, 20],
+  'speed-lines-horizontal': [5, 20],
+  'halftone-dots': [10, 35],
+  scanlines: [8, 25],
+  'dust-motes': [0.5, 5],
+  'window-glare': [6, 25],
+  sparks: [1, 8],
+  'neon-bloom': [10, 45],
+};
+export const FX_COVERAGE_TOLERANCE = 0.02; // percentage points
+
+export function fxCoverageRange(name) {
+  return FX_COVERAGE[name] ?? null;
+}
+
+// "coverage 8.42%, tileable no, ..." -> 8.42
+export function parseCoverageNote(notes) {
+  const match = /coverage\s+(\d+(?:\.\d+)?)\s*%/i.exec(String(notes ?? ''));
+  return match ? Number(match[1]) : null;
+}
 
 export function kindForFamily(family) {
   return DEFAULT_KIND[family] ?? family.replace(/s$/, '');
@@ -137,6 +169,12 @@ export function audit(root) {
 
     const standard = familyStandard([...measured.values()]);
     const entryPaths = new Map(family.entries.map((entry) => [entry.path, entry]));
+    // An entry with `supersededBy` is history: the file stays and the gallery
+    // still shows it, but the replacement carries the family rules. Without this
+    // a family that changed its canvas could never hold an old generation.
+    const superseded = new Set(
+      family.entries.filter((entry) => typeof entry.supersededBy === 'string' && entry.supersededBy).map((entry) => entry.path),
+    );
 
     for (const [file, info] of measured) {
       const rel = `${family.name}/${file}`;
@@ -148,7 +186,7 @@ export function audit(root) {
       // canvas by nature, e.g. a contact sheet that montages sheets of that canvas.
       // The reason goes in the entry notes; the size rule skips that file only.
       const ownCanvas = entryPaths.get(rel)?.canvas === 'own';
-      if (standard && measurable && !ownCanvas && (info.width !== standard.width || info.height !== standard.height)) {
+      if (standard && measurable && !ownCanvas && !superseded.has(rel) && (info.width !== standard.width || info.height !== standard.height)) {
         add(rel, `size ${pretty(info)} differs from the family standard ${standard.key}`, standard.key);
       }
     }
@@ -178,6 +216,45 @@ export function audit(root) {
       }
       if (entryKind === 'background' && info.format === 'svg' && (info.width === null || info.height === null)) {
         add(rel, 'background SVG has no width/height on the root tag');
+      }
+      if (entryKind === 'fx' && !superseded.has(rel)) {
+        const name = file.replace(/\.[^.]+$/, '');
+        if (info.format !== 'png') {
+          add(rel, `fx overlay is a ${info.format}, not a PNG`);
+          continue;
+        }
+        let png;
+        try {
+          png = parsePng(readFileSync(join(family.dir, file)));
+        } catch (error) {
+          add(rel, `cannot decode fx PNG: ${error.message}`);
+          continue;
+        }
+        if (png.colorType !== 6) add(rel, `fx overlay is not RGBA (PNG colour type ${png.colorType})`);
+        if (png.width !== FX_CANVAS.width || png.height !== FX_CANVAS.height) {
+          add(rel, `fx overlay is ${pretty(png)}, not ${FX_CANVAS.width}x${FX_CANVAS.height}`);
+        }
+        if (entry.cornerRule !== 'vignette' && !info.alpha.cornersTransparent) {
+          add(rel, 'fx overlay corners are not transparent');
+        }
+        const range = fxCoverageRange(name);
+        const declared = parseCoverageNote(entry.notes);
+        if (!range) {
+          add(rel, `no coverage band is declared for fx/${name}`);
+        } else if (declared === null) {
+          add(rel, 'index notes do not declare coverage ("coverage N%")');
+        } else {
+          const measured = (alphaCoverage(png) ?? 0) * 100;
+          if (declared < range[0] || declared > range[1]) {
+            add(rel, `declared coverage ${declared}% is outside ${range[0]}-${range[1]}%`);
+          }
+          if (measured < range[0] || measured > range[1]) {
+            add(rel, `measured coverage ${measured.toFixed(2)}% is outside ${range[0]}-${range[1]}%`);
+          }
+          if (Math.abs(measured - declared) > FX_COVERAGE_TOLERANCE) {
+            add(rel, `measured coverage ${measured.toFixed(2)}% does not match the declared ${declared}%`);
+          }
+        }
       }
     }
   }

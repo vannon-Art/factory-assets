@@ -1,7 +1,7 @@
-// Minimal PNG reader with no dependencies: IHDR fields, IDAT inflate,
-// scanline unfilter, and per-pixel RGBA access for bit depth 8.
+// Minimal PNG reader and writer with no dependencies: IHDR fields, IDAT
+// inflate/deflate, scanline (un)filter, and per-pixel RGBA access for bit depth 8.
 
-import { inflateSync } from 'node:zlib';
+import { deflateSync, inflateSync } from 'node:zlib';
 
 export const PNG_SIGNATURE = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
 const CHANNELS = { 0: 1, 2: 3, 3: 1, 4: 2, 6: 4 };
@@ -153,6 +153,34 @@ export function cornerPixels(png) {
 }
 
 // Honest measurement of the alpha channel: does it exist, and is it used.
+// Share of pixels whose alpha is above zero, over all pixels. Null when the
+// image could not be decoded. This is the number the store calls coverage.
+export function alphaCoverage(png) {
+  if (!png.pixels) return null;
+  const total = png.width * png.height;
+  if (png.colorType === 6 || png.colorType === 4) {
+    const offset = png.colorType === 6 ? 3 : 1;
+    const step = png.channels;
+    let open = 0;
+    for (let y = 0; y < png.height; y += 1) {
+      const row = y * png.stride;
+      for (let x = 0; x < png.width; x += 1) {
+        if (png.pixels[row + x * step + offset] > 0) open += 1;
+      }
+    }
+    return open / total;
+  }
+  if (!png.hasAlpha) return 1;
+  let open = 0;
+  for (let y = 0; y < png.height; y += 1) {
+    for (let x = 0; x < png.width; x += 1) {
+      const px = pixelAt(png, x, y);
+      if (px && px[3] > 0) open += 1;
+    }
+  }
+  return open / total;
+}
+
 export function alphaStats(png) {
   const corners = cornerPixels(png);
   const cornerList = Object.values(corners);
@@ -181,4 +209,60 @@ export function alphaStats(png) {
   stats.translucentPixels = translucent;
   stats.minAlpha = min;
   return stats;
+}
+
+const CRC_TABLE = (() => {
+  const table = new Uint32Array(256);
+  for (let n = 0; n < 256; n += 1) {
+    let c = n;
+    for (let k = 0; k < 8; k += 1) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
+    table[n] = c >>> 0;
+  }
+  return table;
+})();
+
+export function crc32(buffer) {
+  let c = 0xffffffff;
+  for (const byte of buffer) c = CRC_TABLE[(c ^ byte) & 0xff] ^ (c >>> 8);
+  return (c ^ 0xffffffff) >>> 0;
+}
+
+function chunk(type, data) {
+  const length = Buffer.alloc(4);
+  length.writeUInt32BE(data.length);
+  const body = Buffer.concat([Buffer.from(type, 'ascii'), data]);
+  const crc = Buffer.alloc(4);
+  crc.writeUInt32BE(crc32(body));
+  return Buffer.concat([length, body, crc]);
+}
+
+// 8-bit RGBA PNG, filter 0 on every row, one IDAT. Nothing time dependent goes
+// into the file, so the same pixels always give the same bytes.
+export function writePng(pixels, width, height, { level = 9 } = {}) {
+  if (!(pixels instanceof Uint8Array) && !(pixels instanceof Uint8ClampedArray)) {
+    throw new TypeError('writePng needs a Uint8Array or Uint8ClampedArray of RGBA pixels');
+  }
+  const stride = width * 4;
+  if (pixels.length !== stride * height) {
+    throw new Error(`writePng: ${pixels.length} bytes is not ${width}x${height} RGBA (${stride * height})`);
+  }
+  const raw = Buffer.alloc((stride + 1) * height);
+  for (let y = 0; y < height; y += 1) {
+    raw[y * (stride + 1)] = 0;
+    Buffer.from(pixels.buffer, pixels.byteOffset + y * stride, stride).copy(raw, y * (stride + 1) + 1);
+  }
+  const ihdr = Buffer.alloc(13);
+  ihdr.writeUInt32BE(width, 0);
+  ihdr.writeUInt32BE(height, 4);
+  ihdr[8] = 8;
+  ihdr[9] = 6;
+  ihdr[10] = 0;
+  ihdr[11] = 0;
+  ihdr[12] = 0;
+  return Buffer.concat([
+    PNG_SIGNATURE,
+    chunk('IHDR', ihdr),
+    chunk('IDAT', deflateSync(raw, { level })),
+    chunk('IEND', Buffer.alloc(0)),
+  ]);
 }
