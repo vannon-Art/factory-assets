@@ -375,6 +375,57 @@ export const SOURCES = [
     character: 'lillith',
     inventory: { framing: 'close', pose: 'desk', emotion: 'focused' },
   },
+  // Batch hero + re-shoots. The four close/hero/heroic busts fill a hole that was
+  // empty for every character. The other four re-shoot files this store already
+  // rejected: one severed hair strand and three faces that read as angry, not wary.
+  {
+    name: 'vannon-close-hero-heroic',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'hero', emotion: 'heroic' },
+  },
+  {
+    name: 'shinon-close-hero-heroic',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'close', pose: 'hero', emotion: 'heroic' },
+  },
+  {
+    name: 'lhytaria-close-hero-heroic',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'hero', emotion: 'heroic' },
+  },
+  {
+    name: 'lillith-close-hero-heroic',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'close', pose: 'hero', emotion: 'heroic' },
+  },
+  {
+    name: 'vannon-close-desk-focused-v2',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'focused' },
+  },
+  {
+    name: 'shinon-close-desk-wary-v2',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'wary' },
+  },
+  {
+    name: 'lhytaria-close-desk-wary-v2',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'wary' },
+  },
+  {
+    name: 'lillith-close-desk-wary-v2',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'wary' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.

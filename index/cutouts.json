@@ -80,6 +80,33 @@
     }
   },
   {
+    "path": "cutouts/lhytaria-close-desk-wary-v2.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1165,
+    "canvas": "own",
+    "bytes": 723070,
+    "sha256": "8f780566340a95f6f2924a8d4c002bd54b8e895903afcb6612241d3c74ea531d",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria close desk wary v2, key green, coverage 62.60%, soft edge 2285 px, bbox 0,87 832x1161, none; a re-shoot of lhytaria-close-desk-wary: body angled away, eyes sideways to camera, lips thin. Honest note: the sideways glance is there, the uncertainty is not. She reads busy and cold at a keyboard, which is an improvement on the flat angry stare but not a full fix. Bust and desk run off the right and bottom edges by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "desk",
+    "emotion": "wary",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 362556,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/lhytaria-close-desk-wary.png",
     "kind": "cutout",
     "width": 832,
@@ -90,7 +117,7 @@
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
     "status": "keep",
-    "notes": "lhytaria close desk wary, key green, coverage 67.14%, soft edge 1934 px, bbox 0,97 832x1151, none; one hand flat on the desk, brows down, hard stare to camera. Reads cold and suspicious more than wary; the art is consistent with her other busts. Bust and desk run off the bottom edge by design",
+    "notes": "lhytaria close desk wary, key green, coverage 67.14%, soft edge 1934 px, bbox 0,97 832x1151, none; one hand flat on the desk, brows down, hard stare to camera. Reads cold and suspicious more than wary; the art is consistent with her other busts. Bust and desk run off the bottom edge by design SUPERSEDED by lhytaria-close-desk-wary-v2: reads as angry, not wary.",
     "cornerRule": "bleed",
     "hasText": false,
     "character": "lhytaria",
@@ -104,7 +131,8 @@
       "hasAlpha": true,
       "transparentPixels": 315754,
       "cornersTransparent": false
-    }
+    },
+    "supersededBy": "cutouts/lhytaria-close-desk-wary-v2.png"
   },
   {
     "path": "cutouts/lhytaria-close-focused.png",
@@ -130,6 +158,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 260565,
+      "cornersTransparent": false
+    }
+  },
+  {
+    "path": "cutouts/lhytaria-close-hero-heroic.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1210,
+    "canvas": "own",
+    "bytes": 928331,
+    "sha256": "85c0d4f58f0ccf2c20ace0a51f6ff7511a4764a7c2074fd3f51531805626e211",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria close hero heroic, key green, coverage 77.21%, soft edge 2151 px, bbox 0,42 832x1206, none; low angle, chin up, purple eyes down the lens, dark tie. Bust runs off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "hero",
+    "emotion": "heroic",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 229399,
       "cornersTransparent": false
     }
   },
@@ -528,6 +583,33 @@
     }
   },
   {
+    "path": "cutouts/lillith-close-desk-wary-v2.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1187,
+    "canvas": "own",
+    "bytes": 744564,
+    "sha256": "539e76efaf8922d428d65dfcdf5c85071e7ddf5aac96adac6bf24241450a0751",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith close desk wary v2, key green, coverage 61.63%, soft edge 2005 px, bbox 0,65 832x1183, none; a re-shoot of lillith-close-desk-wary: shoulders turned, eyes sideways to camera, lips pressed, one hand on the desk. Reads wary, not angry. Bust and desk run off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "desk",
+    "emotion": "wary",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 378971,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/lillith-close-desk-wary.png",
     "kind": "cutout",
     "width": 832,
@@ -538,7 +620,7 @@
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
     "status": "keep",
-    "notes": "lillith close desk wary, key green, coverage 67.49%, soft edge 1646 px, bbox 0,85 832x1163, none; one hand on the desk, chain necklace, narrowed eyes to camera. Same cold reading as lhytaria. Bust and desk run off the bottom edge by design",
+    "notes": "lillith close desk wary, key green, coverage 67.49%, soft edge 1646 px, bbox 0,85 832x1163, none; one hand on the desk, chain necklace, narrowed eyes to camera. Same cold reading as lhytaria. Bust and desk run off the bottom edge by design SUPERSEDED by lillith-close-desk-wary-v2: reads as angry, not wary.",
     "cornerRule": "bleed",
     "hasText": false,
     "character": "lillith",
@@ -552,7 +634,8 @@
       "hasAlpha": true,
       "transparentPixels": 315608,
       "cornersTransparent": false
-    }
+    },
+    "supersededBy": "cutouts/lillith-close-desk-wary-v2.png"
   },
   {
     "path": "cutouts/lillith-close-focused.png",
@@ -578,6 +661,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 239663,
+      "cornersTransparent": false
+    }
+  },
+  {
+    "path": "cutouts/lillith-close-hero-heroic.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1184,
+    "canvas": "own",
+    "bytes": 1020927,
+    "sha256": "cbbfc34c5ec883b1be5c10c72ca2c19825bfeb2ecfd076a8171fd8118202d6ee",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith close hero heroic, key green, coverage 73.79%, soft edge 1564 px, bbox 0,68 832x1180, none; low angle, chin up, magenta hair, chain necklace, level stare. Bust runs off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "hero",
+    "emotion": "heroic",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 258153,
       "cornersTransparent": false
     }
   },
@@ -950,6 +1060,33 @@
     }
   },
   {
+    "path": "cutouts/shinon-close-desk-wary-v2.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1132,
+    "canvas": "own",
+    "bytes": 664840,
+    "sha256": "19891d89ba9cb9e4685fa6819d7196c88b17ddb0d210e63949926b33372d584f",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon close desk wary v2, key green, coverage 60.32%, soft edge 3091 px, bbox 0,120 832x1128, none; the 1108 green pixels are the cyan piping. A re-shoot of shinon-close-desk-wary: shoulders turned away, head back over the shoulder, eyes sideways to camera, lips pressed. Reads wary, not angry. Bust and desk run off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "desk",
+    "emotion": "wary",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 373753,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/shinon-close-desk-wary.png",
     "kind": "cutout",
     "width": 832,
@@ -960,7 +1097,7 @@
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
     "status": "keep",
-    "notes": "shinon close desk wary, key green, coverage 62.17%, soft edge 2450 px, bbox 0,59 832x1189, none; the 2612 green pixels are the cyan chest piping and collar, not backdrop. Hands on the desk, narrowed eyes to camera; the look is closer to annoyed than wary, and that is the art. Bust and desk run off the bottom edge by design",
+    "notes": "shinon close desk wary, key green, coverage 62.17%, soft edge 2450 px, bbox 0,59 832x1189, none; the 2612 green pixels are the cyan chest piping and collar, not backdrop. Hands on the desk, narrowed eyes to camera; the look is closer to annoyed than wary, and that is the art. Bust and desk run off the bottom edge by design SUPERSEDED by shinon-close-desk-wary-v2: reads as angry, not wary.",
     "cornerRule": "bleed",
     "hasText": false,
     "character": "shinon",
@@ -974,7 +1111,8 @@
       "hasAlpha": true,
       "transparentPixels": 375445,
       "cornersTransparent": false
-    }
+    },
+    "supersededBy": "cutouts/shinon-close-desk-wary-v2.png"
   },
   {
     "path": "cutouts/shinon-close-focused-red.png",
@@ -1000,6 +1138,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 401085,
+      "cornersTransparent": false
+    }
+  },
+  {
+    "path": "cutouts/shinon-close-hero-heroic.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1228,
+    "canvas": "own",
+    "bytes": 783513,
+    "sha256": "2d6795037706a79400c7b048ece18a14cd44ad649bf3427557f0f45cda3a3f87",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon close hero heroic, key green, coverage 62.16%, soft edge 1817 px, bbox 0,24 832x1224, none; the 432 green pixels are the cyan collar, not backdrop. Low angle, chin up, white bun, determined stare. Bust runs off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "hero",
+    "emotion": "heroic",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 386586,
       "cornersTransparent": false
     }
   },
@@ -1453,6 +1618,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/vannon-close-desk-focused-v2.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1190,
+    "canvas": "own",
+    "bytes": 957647,
+    "sha256": "79f7deae5696246d38d6aa3318ace34b1dde45b25212a980d0d4b2090904f973",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon close desk focused v2, key green, coverage 72.34%, soft edge 2822 px, bbox 0,62 832x1186, none; a re-shoot of vannon-close-desk-focused with the hair drawn as one closed mass. One opaque part, no detached hair sliver. Hands clasped on the desk, level stare. Bust and desk run off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "desk",
+    "emotion": "focused",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 273864,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/vannon-close-desk-focused.png",
     "kind": "cutout",
     "width": 832,
@@ -1463,7 +1655,7 @@
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
     "status": "regenerate",
-    "notes": "vannon close desk focused, key green, coverage 73.29%, soft edge 2074 px, bbox 0,38 832x1210, FAIL: the keyer cut a thin hair strand above the head where a narrow green sliver ran between two hair edges, leaving one detached 27 px piece at 561,81. Hands on the desk, keyboard corner at the lower left is part of the plate. Re-shoot or re-key with a wider hair margin. Bust and desk run off the bottom edge by design",
+    "notes": "vannon close desk focused, key green, coverage 73.29%, soft edge 2074 px, bbox 0,38 832x1210, FAIL: the keyer cut a thin hair strand above the head where a narrow green sliver ran between two hair edges, leaving one detached 27 px piece at 561,81. Hands on the desk, keyboard corner at the lower left is part of the plate. Re-shoot or re-key with a wider hair margin. Bust and desk run off the bottom edge by design SUPERSEDED by vannon-close-desk-focused-v2: detached hair sliver above the head, 27 px piece at 561,81.",
     "cornerRule": "bleed",
     "hasText": false,
     "character": "vannon",
@@ -1477,7 +1669,8 @@
       "hasAlpha": true,
       "transparentPixels": 269757,
       "cornersTransparent": false
-    }
+    },
+    "supersededBy": "cutouts/vannon-close-desk-focused-v2.png"
   },
   {
     "path": "cutouts/vannon-close-desk-neutral.png",
@@ -1557,6 +1750,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 320584,
+      "cornersTransparent": false
+    }
+  },
+  {
+    "path": "cutouts/vannon-close-hero-heroic.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1204,
+    "canvas": "own",
+    "bytes": 1033243,
+    "sha256": "c398e12d8dd894e801fdc4d7fb03566791b45d22fa00ae3cdd6ff43be7449825",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon close hero heroic, key green, coverage 72.02%, soft edge 2370 px, bbox 0,48 832x1200, none; head and shoulders from a low angle, chin up, determined amber stare, headphones round the neck, hair a closed mass. Bust runs off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "hero",
+    "emotion": "heroic",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 280285,
       "cornersTransparent": false
     }
   },
