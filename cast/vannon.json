@@ -45,8 +45,8 @@
   },
   "cells": {
     "close": {
-      "filledCells": 10,
-      "emptyCells": 107,
+      "filledCells": 11,
+      "emptyCells": 106,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -145,8 +145,14 @@
             ]
           },
           "angry": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-close-angry.png",
+                "nameAngle": null
+              }
+            ]
           },
           "afraid": {
             "filled": false,
@@ -1220,7 +1226,7 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 6,
+        "front": 7,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1365,13 +1371,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 72,
+    "assets": 73,
     "unfiled": 39,
-    "filledCells": 21,
-    "emptyCells": 213,
+    "filledCells": 22,
+    "emptyCells": 212,
     "totalCombinations": 234,
-    "filledSlots": 22,
-    "emptySlots": 1148,
+    "filledSlots": 23,
+    "emptySlots": 1147,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1440,17 +1446,17 @@
     },
     {
       "framing": "close",
-      "pose": "stand",
-      "missingCells": 7,
-      "totalCells": 13,
-      "score": 700
-    },
-    {
-      "framing": "close",
       "pose": "walk",
       "missingCells": 13,
       "totalCells": 13,
       "score": 650
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "missingCells": 6,
+      "totalCells": 13,
+      "score": 600
     },
     {
       "framing": "full",

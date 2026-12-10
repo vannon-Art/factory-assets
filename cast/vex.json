@@ -580,8 +580,8 @@
       }
     },
     "full": {
-      "filledCells": 3,
-      "emptyCells": 114,
+      "filledCells": 4,
+      "emptyCells": 113,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -786,8 +786,14 @@
             "angles": []
           },
           "challenged": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "three-quarter",
+                "path": "cutouts/vex-walk-challenged.png",
+                "nameAngle": null
+              }
+            ]
           },
           "concerned": {
             "filled": false,
@@ -1188,7 +1194,7 @@
       },
       "walk": {
         "front": 1,
-        "three-quarter": 0,
+        "three-quarter": 1,
         "profile": 0,
         "back": 0,
         "unknown": 0
@@ -1239,13 +1245,13 @@
   },
   "counts": {
     "unframed": 0,
-    "assets": 12,
+    "assets": 13,
     "unfiled": 2,
-    "filledCells": 10,
-    "emptyCells": 224,
+    "filledCells": 11,
+    "emptyCells": 223,
     "totalCombinations": 234,
-    "filledSlots": 10,
-    "emptySlots": 1160,
+    "filledSlots": 11,
+    "emptySlots": 1159,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1350,9 +1356,9 @@
     {
       "framing": "full",
       "pose": "walk",
-      "missingCells": 12,
+      "missingCells": 11,
       "totalCells": 13,
-      "score": 480
+      "score": 440
     },
     {
       "framing": "full",

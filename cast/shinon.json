@@ -45,8 +45,8 @@
   },
   "cells": {
     "close": {
-      "filledCells": 10,
-      "emptyCells": 107,
+      "filledCells": 11,
+      "emptyCells": 106,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -110,8 +110,14 @@
             ]
           },
           "concerned": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-close-concerned-v2.png",
+                "nameAngle": null
+              }
+            ]
           },
           "angry": {
             "filled": false,
@@ -1195,7 +1201,7 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 6,
+        "front": 7,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1340,13 +1346,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 79,
+    "assets": 80,
     "unfiled": 51,
-    "filledCells": 21,
-    "emptyCells": 213,
+    "filledCells": 22,
+    "emptyCells": 212,
     "totalCombinations": 234,
-    "filledSlots": 21,
-    "emptySlots": 1149,
+    "filledSlots": 22,
+    "emptySlots": 1148,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1387,13 +1393,6 @@
     },
     {
       "framing": "close",
-      "pose": "stand",
-      "missingCells": 8,
-      "totalCells": 13,
-      "score": 800
-    },
-    {
-      "framing": "close",
       "pose": "command",
       "missingCells": 13,
       "totalCells": 13,
@@ -1419,6 +1418,13 @@
       "missingCells": 13,
       "totalCells": 13,
       "score": 728
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "missingCells": 7,
+      "totalCells": 13,
+      "score": 700
     },
     {
       "framing": "close",
@@ -1537,14 +1543,14 @@
     {
       "framing": "close",
       "pose": "stand",
-      "emotion": "concerned",
+      "emotion": "heroic",
       "angle": "front",
       "score": 7000
     },
     {
       "framing": "close",
-      "pose": "stand",
-      "emotion": "heroic",
+      "pose": "lean",
+      "emotion": "neutral",
       "angle": "front",
       "score": 7000
     }

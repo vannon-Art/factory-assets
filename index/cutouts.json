@@ -26,6 +26,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lhytaria-close-afraid.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1194,
+    "canvas": "own",
+    "bytes": 878314,
+    "sha256": "91cb6d5f63030f91253439c52d12d20c64bd3cb65b3f3caa45f769d2de42b389",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria close stand afraid, key green, coverage 74.56%, soft edge 1527 px, bbox 0,58 832x1190. Eyes wide with the pupils shrunk, brows up, mouth open on a small intake. Reads afraid, not angry. Hair and blazer clean, one opaque part, no fringe.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "afraid",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 252772,
+      "cornersTransparent": false
+    },
+    "framing": "close",
+    "cornerRule": "bleed"
+  },
+  {
     "path": "cutouts/lhytaria-close-challenged.png",
     "kind": "cutout",
     "width": 824,
@@ -51,6 +78,33 @@
       "transparentPixels": 258842,
       "cornersTransparent": false
     }
+  },
+  {
+    "path": "cutouts/lhytaria-close-concerned.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1181,
+    "canvas": "own",
+    "bytes": 895099,
+    "sha256": "14a0b3c888e7ee43e99ba347d586872c6d03b003fddebd761bc83867cc0ef4a8",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria close stand concerned, key green, coverage 75.00%, soft edge 1524 px, bbox 0,71 832x1177. Eyes open and still, mouth parted in a tense line, brows pinched under the bangs. Reads worried. My first glance said annoyed, the face crop says concerned: the lids are level, not narrowed.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "concerned",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 245653,
+      "cornersTransparent": false
+    },
+    "framing": "close",
+    "cornerRule": "bleed"
   },
   {
     "path": "cutouts/lhytaria-close-desk-focused.png",
@@ -241,6 +295,33 @@
       "transparentPixels": 254736,
       "cornersTransparent": false
     }
+  },
+  {
+    "path": "cutouts/lhytaria-close-shocked.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1183,
+    "canvas": "own",
+    "bytes": 1028163,
+    "sha256": "4de1fc4c6aad7876dcdaebda8e722fbee999e55d94a8cd1263f4bd0e3b496a0b",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria close stand shocked, key green, coverage 76.74%, soft edge 1757 px, bbox 0,69 832x1179. Eyes fully open, brows high, mouth wide. Reads shocked and is clearly different from afraid. The 1068 green pixels are the teal collar pins, not spill.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "shocked",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 228946,
+      "cornersTransparent": false
+    },
+    "framing": "close",
+    "cornerRule": "bleed"
   },
   {
     "path": "cutouts/lhytaria-close-skeptical.png",
@@ -583,6 +664,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lillith-close-angry.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1196,
+    "canvas": "own",
+    "bytes": 1030077,
+    "sha256": "218e5d390cb8f9744ab7bbf46445ab50d153bceeb350f17262de7389bd83884f",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith close stand angry, key green, coverage 75.12%, soft edge 1510 px, bbox 0,56 832x1192. Brows hard down over a level glare, mouth shut. Reads angry and beats the defensive file. Same coat and chain, so the pair matches.",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "angry",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 247580,
+      "cornersTransparent": false
+    },
+    "framing": "close",
+    "cornerRule": "bleed"
+  },
+  {
     "path": "cutouts/lillith-close-challenged.png",
     "kind": "cutout",
     "width": 832,
@@ -608,6 +716,33 @@
       "transparentPixels": 213467,
       "cornersTransparent": false
     }
+  },
+  {
+    "path": "cutouts/lillith-close-defensive.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1214,
+    "canvas": "own",
+    "bytes": 972135,
+    "sha256": "c976f4143a19e4ca0834b8f39f77fcba44b82af8fc9486c93759c7fd0a966d28",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith close stand defensive, key green, coverage 74.63%, soft edge 1281 px, bbox 0,38 832x1210. Brows knit, mouth flat, chin tucked, shoulders squared. Reads guarded. Costume holds: black coat, purple trim, chain necklace.",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "defensive",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 256291,
+      "cornersTransparent": false
+    },
+    "framing": "close",
+    "cornerRule": "bleed"
   },
   {
     "path": "cutouts/lillith-close-desk-focused.png",
@@ -1254,8 +1389,8 @@
     "sha256": "492e2b13729003beaaae54c6de59c88073daffa1afb066d83720ce1c33118c5e",
     "license": "internal",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/shinon-close-concerned.png (copied as-is on 2026-12-10). Cut there from cast/raw/shinon-close-concerned.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
-    "status": "keep",
-    "notes": "alpha measured: 363395 fully transparent px, 13456 semi px, min alpha 0, corners 4/4 transparent.",
+    "status": "regenerate",
+    "notes": "alpha measured: 363395 fully transparent px, 13456 semi px, min alpha 0, corners 4/4 transparent. Superseded 2026-12-10 by cutouts/shinon-close-concerned-v2.png: this file carries no cornerRule and its alpha comes from an older matte pass; the v2 key keeps the same slot in one opaque part with the bust declared as bleed.",
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 363395,
@@ -1269,7 +1404,35 @@
     "framing": "close",
     "gaze": "unknown",
     "hasText": "unknown",
-    "emptyBackground": true
+    "emptyBackground": true,
+    "supersededBy": "cutouts/shinon-close-concerned-v2.png"
+  },
+  {
+    "path": "cutouts/shinon-close-concerned-v2.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1211,
+    "canvas": "own",
+    "bytes": 662990,
+    "sha256": "dd051f3e4b39b55a7f5d43405855b63b944762a4c33c8e19b4890be3b01a483a",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "shinon close stand concerned v2 (supersedes cutouts/shinon-close-concerned.png), key green, coverage 59.19%, soft edge 1854 px, bbox 0,41 832x1207. Brows raised in the middle, eyes open, mouth parted. Reads concerned. This is the first Shinon close-up where the default scowl did not come back, so the long-standing face problem is fixed here too. The 276 green pixels are the cyan piping on his jacket.",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "concerned",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 411187,
+      "cornersTransparent": false
+    },
+    "framing": "close",
+    "cornerRule": "bleed"
   },
   {
     "path": "cutouts/shinon-close-desk-focused.png",
@@ -2015,6 +2178,33 @@
       "cornersTransparent": true
     },
     "framing": "full"
+  },
+  {
+    "path": "cutouts/vannon-close-angry.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1225,
+    "canvas": "own",
+    "bytes": 1005288,
+    "sha256": "822788599f29eb408183e2b81ce786071f1c0a9666832089195cf3445958e20b",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "vannon close stand angry, key green, coverage 69.23%, soft edge 2278 px, bbox 0,27 832x1221. The anger is right: brows down, jaw set, amber eyes narrowed. The face is not. There is drawn stubble hatched over the jaw, chin and upper lip, and no other Vannon file in the store has any. Two close-ups of the same man in one scene would show a clean chin in one panel and a beard in the next, so the file fails on identity drift, not on acting.",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "angry",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 313572,
+      "cornersTransparent": false
+    },
+    "framing": "close",
+    "cornerRule": "bleed"
   },
   {
     "path": "cutouts/vannon-close-challenged.png",
@@ -2945,6 +3135,32 @@
       "transparentPixels": 178740,
       "cornersTransparent": true
     }
+  },
+  {
+    "path": "cutouts/vex-walk-challenged.png",
+    "kind": "cutout",
+    "width": 657,
+    "height": 1176,
+    "canvas": "own",
+    "bytes": 435793,
+    "sha256": "885f189cc60f897afb3489cd791865f7ff27cc7ce6ab2a5e47736edfa63d220a",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vex full walk challenged, key green, coverage 39.77%, soft edge 3260 px, bbox 113,50 649x1168. Mid-stride, back leg lifted, coat swung open, one brow up and a smirk. Reads challenged and the outfit lock holds: grey coat, red shirt, dark jeans. Two opaque parts: a 28 px lace loop at 186,1013, detached from the shoe by a green line in the art. It sits where a lace end belongs and only shows at 4x zoom, so it does not float.",
+    "hasText": false,
+    "character": "vex",
+    "pose": "walk",
+    "emotion": "challenged",
+    "angle": "three-quarter",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 465386,
+      "cornersTransparent": true
+    },
+    "framing": "full"
   },
   {
     "path": "cutouts/vex-walk-wary.png",

@@ -45,8 +45,8 @@
   },
   "cells": {
     "close": {
-      "filledCells": 9,
-      "emptyCells": 108,
+      "filledCells": 12,
+      "emptyCells": 105,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -105,24 +105,42 @@
             ]
           },
           "concerned": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-close-concerned.png",
+                "nameAngle": null
+              }
+            ]
           },
           "angry": {
             "filled": false,
             "angles": []
           },
           "afraid": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-close-afraid.png",
+                "nameAngle": null
+              }
+            ]
           },
           "defensive": {
             "filled": false,
             "angles": []
           },
           "shocked": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-close-shocked.png",
+                "nameAngle": null
+              }
+            ]
           },
           "embarrassed": {
             "filled": false,
@@ -1141,7 +1159,7 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 5,
+        "front": 8,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1286,13 +1304,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 68,
+    "assets": 71,
     "unfiled": 50,
-    "filledCells": 17,
-    "emptyCells": 217,
+    "filledCells": 20,
+    "emptyCells": 214,
     "totalCombinations": 234,
-    "filledSlots": 17,
-    "emptySlots": 1153,
+    "filledSlots": 20,
+    "emptySlots": 1150,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1330,13 +1348,6 @@
       "missingCells": 10,
       "totalCells": 13,
       "score": 900
-    },
-    {
-      "framing": "close",
-      "pose": "stand",
-      "missingCells": 8,
-      "totalCells": 13,
-      "score": 800
     },
     {
       "framing": "close",
@@ -1400,6 +1411,13 @@
       "missingCells": 13,
       "totalCells": 13,
       "score": 520
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "missingCells": 5,
+      "totalCells": 13,
+      "score": 500
     },
     {
       "framing": "close",
@@ -1483,14 +1501,14 @@
     {
       "framing": "close",
       "pose": "stand",
-      "emotion": "concerned",
+      "emotion": "heroic",
       "angle": "front",
       "score": 7000
     },
     {
       "framing": "close",
-      "pose": "stand",
-      "emotion": "heroic",
+      "pose": "lean",
+      "emotion": "neutral",
       "angle": "front",
       "score": 7000
     }

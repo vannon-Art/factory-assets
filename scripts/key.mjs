@@ -636,6 +636,57 @@ export const SOURCES = [
     character: 'vannon',
     inventory: { framing: 'close', pose: 'stand', emotion: 'concerned' },
   },
+
+  // Batch close emotions 2: the close-range faces the chapter needs, plus Vex
+  // walking three-quarter.
+  {
+    name: 'lhytaria-close-afraid',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'afraid' },
+  },
+  {
+    name: 'lhytaria-close-concerned',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'concerned' },
+  },
+  {
+    name: 'lhytaria-close-shocked',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'shocked' },
+  },
+  {
+    name: 'shinon-close-concerned-v2',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'concerned' },
+  },
+  {
+    name: 'lillith-close-defensive',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'defensive' },
+  },
+  {
+    name: 'lillith-close-angry',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'angry' },
+  },
+  {
+    name: 'vannon-close-angry',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'angry' },
+  },
+  {
+    name: 'vex-walk-challenged',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'full', pose: 'walk', emotion: 'challenged', angle: 'three-quarter' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.
