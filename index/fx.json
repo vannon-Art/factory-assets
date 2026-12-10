@@ -35,6 +35,78 @@
     }
   },
   {
+    "path": "fx/fx-fog.png",
+    "kind": "fx",
+    "width": 550,
+    "height": 740,
+    "bytes": 162120,
+    "sha256": "5026d06f5c9ad48737b60f9ef9c157c499e087b24db6c9875ec4ee3bb908428b",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/templates/effects/fx-fog.png (copied as-is on 2026-12-10). Procedural effect \"fog\": procedural canvas, seeded mulberry32(1337).",
+    "status": "keep",
+    "notes": "Effect overlay, 550x740 with alpha. Programmatic source: fog. Superseded by fx/fog-vignette.png, which is the 1024x1024 overlay of the same job.",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 146099,
+      "cornersTransparent": false
+    },
+    "supersededBy": "fx/fog-vignette.png"
+  },
+  {
+    "path": "fx/fx-glow-door.png",
+    "kind": "fx",
+    "width": 550,
+    "height": 740,
+    "bytes": 88071,
+    "sha256": "7c7b27fce6fe520288dab21f3a209a0bd9bb683a8b93c2235f73622e9f5c22c5",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/templates/effects/fx-glow-door.png (copied as-is on 2026-12-10). Procedural effect \"glowDoor\": procedural canvas, seeded mulberry32(1337).",
+    "status": "keep",
+    "notes": "Effect overlay, 550x740 with alpha. Programmatic source: glowDoor. Superseded by fx/neon-bloom.png, which is the 1024x1024 overlay of the same job.",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 181122,
+      "cornersTransparent": true
+    },
+    "supersededBy": "fx/neon-bloom.png"
+  },
+  {
+    "path": "fx/fx-rain.png",
+    "kind": "fx",
+    "width": 550,
+    "height": 740,
+    "bytes": 101978,
+    "sha256": "5b31bde1ef07af997088d06d5fcb3f27a631df02e362d17e559e9ffd73f5a927",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/templates/effects/fx-rain.png (copied as-is on 2026-12-10). Procedural effect \"rain\": procedural canvas, seeded mulberry32(1337).",
+    "status": "keep",
+    "notes": "Effect overlay, 550x740 with alpha. Programmatic source: rain. Superseded by fx/rain-heavy.png, which is the 1024x1024 overlay of the same job.",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 320000,
+      "cornersTransparent": true
+    },
+    "supersededBy": "fx/rain-heavy.png"
+  },
+  {
+    "path": "fx/fx-sparks.png",
+    "kind": "fx",
+    "width": 550,
+    "height": 740,
+    "bytes": 8425,
+    "sha256": "7acbe16d2efb948e855b4087579ea656d158f75507d5750748b797ef4a27958f",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/templates/effects/fx-sparks.png (copied as-is on 2026-12-10). Procedural effect \"sparks\": procedural canvas, seeded mulberry32(1337).",
+    "status": "keep",
+    "notes": "Effect overlay, 550x740 with alpha. Programmatic source: sparks. Superseded by fx/sparks.png, which is the 1024x1024 overlay of the same job.",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 402691,
+      "cornersTransparent": true
+    },
+    "supersededBy": "fx/sparks.png"
+  },
+  {
     "path": "fx/halftone-dots.png",
     "kind": "fx",
     "width": 1024,

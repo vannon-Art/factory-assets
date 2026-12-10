@@ -1,0 +1,110 @@
+[
+  {
+    "path": "backgrounds/backstreet-night.jpg",
+    "kind": "background",
+    "width": 880,
+    "height": 1184,
+    "bytes": 216231,
+    "sha256": "eca2145a3297b7c735890ba590216cb257ce37c7ea1f4a3793d99aef86917546",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/backstreet.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
+    "status": "keep",
+    "notes": "Rainy neon backstreet with shuttered shopfronts and puddle reflections; no character. 880x1184 flat JPG: no alpha, one view, no mask. Master of Webkit-Factory amb-backstreet.png (550px working cut, not filed here)."
+  },
+  {
+    "path": "backgrounds/city-street-night.jpg",
+    "kind": "background",
+    "width": 880,
+    "height": 1184,
+    "bytes": 267378,
+    "sha256": "345cdeed0944f1762559d1a6595bd8b7a1058c56793106ff23a99c99f3b5bccb",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/city-normal.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
+    "status": "keep",
+    "notes": "Neon city avenue in rain, cars and billboards; no character. 880x1184 flat JPG: no alpha, one view, no mask. Master of Webkit-Factory amb-city-street.png."
+  },
+  {
+    "path": "backgrounds/delivery-robot-rain.jpg",
+    "kind": "background",
+    "width": 880,
+    "height": 1184,
+    "bytes": 206757,
+    "sha256": "7fb1ec7f6b2258da740ee35881302c29b20db8a54ecf13ab0cacf64e81a2d21b",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/robot-rain.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
+    "status": "keep",
+    "notes": "Delivery robot on a wet sidewalk in front of a rolling shutter. The robot is painted into the plate, so it is not a reusable prop. Flat JPG, one view, no mask. Master of amb-robot-rain.png."
+  },
+  {
+    "path": "backgrounds/server-room-rack.jpg",
+    "kind": "background",
+    "width": 880,
+    "height": 1184,
+    "bytes": 170309,
+    "sha256": "2130cd0b5472b213e04650b34cec9153b32e4fb938fa22b43760060ed40ad767",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/server-room.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
+    "status": "keep",
+    "notes": "One server rack under a fluorescent tube in a concrete room. Flat JPG, one view, no mask. Master of amb-server-room.png."
+  },
+  {
+    "path": "backgrounds/service-door-night.jpg",
+    "kind": "background",
+    "width": 880,
+    "height": 1184,
+    "bytes": 143333,
+    "sha256": "0db21611c33a085528b3be2ec27356c4f3daebfc98832d6d10652ce404618861",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/door.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
+    "status": "keep",
+    "notes": "Steel double service door under a red neon sign; a blank sheet of paper is taped to it as a placeholder. Flat JPG, one view, no mask. Master of amb-door.png."
+  },
+  {
+    "path": "backgrounds/stairwell-night.jpg",
+    "kind": "background",
+    "width": 880,
+    "height": 1184,
+    "bytes": 182733,
+    "sha256": "be219153c87ecbef8d16a4f1a0d0dc9979dbc0f021f6dd174debf44367a411fb",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/stairwell.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
+    "status": "regenerate",
+    "notes": "Regenerate: backstairs with one bulb and littered steps, used as the 1600x2200 cover plate at 1.93x (chapter01/layout-baseline.json, accepted debt to 2026-12-31). The cover needs a taller master than 880x1184. Flat JPG, one view, no mask. Master of amb-stairwell.png."
+  },
+  {
+    "path": "backgrounds/vannon-desk-night.jpg",
+    "kind": "background",
+    "width": 880,
+    "height": 1184,
+    "bytes": 162691,
+    "sha256": "3b57107ff61f68fd26b499d1620d32a9dc273d2154ef17322e2a912f558a1ed7",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/vannon-desk-2.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
+    "status": "regenerate",
+    "notes": "Regenerate: Vannon sits at a three-monitor desk and the character is painted into the plate, so it cannot sit behind other cast. Also the source of the vannon-desk-guarded cutout (cast.json)."
+  },
+  {
+    "path": "backgrounds/vannon-street-night.jpg",
+    "kind": "background",
+    "width": 880,
+    "height": 1184,
+    "bytes": 165108,
+    "sha256": "95c2181ad7c74b610c0a2457bc2d6330a80870cd65ffbdd475349035fe3c6057",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/vannon-street-2.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
+    "status": "regenerate",
+    "notes": "Regenerate: Vannon with a tablet in a rainy neon street, character painted into the plate. Not referenced by any file on Webkit-Factory main. Flat JPG, one view, no mask."
+  },
+  {
+    "path": "backgrounds/workshop-desk-close.jpg",
+    "kind": "background",
+    "width": 880,
+    "height": 1184,
+    "bytes": 173789,
+    "sha256": "fccaa1981265de8a299145090d887bfcc7b7f7a9944a30833493ae458e540da4",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/workshop-vertical.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
+    "status": "keep",
+    "notes": "Workshop desk from close: stacked monitors, cable runs, rainy window. Flat JPG, one view, no mask. Master of amb-workshop.png. The wide view of the same room (workshop-wide.jpg, 1392x752) is held in inbox/: it is a second canvas, and filing it here makes assets:check fail the size rule."
+  }
+]

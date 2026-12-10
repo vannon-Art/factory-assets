@@ -169,11 +169,24 @@ export function audit(root) {
 
     const standard = familyStandard([...measured.values()]);
     const entryPaths = new Map(family.entries.map((entry) => [entry.path, entry]));
+    // An entry with `supersededBy` is history: the file stays and the gallery
+    // still shows it, but the replacement carries the family rules. Without this
+    // a family that changed its canvas could never hold an old generation.
+    const superseded = new Set(
+      family.entries.filter((entry) => typeof entry.supersededBy === 'string' && entry.supersededBy).map((entry) => entry.path),
+    );
 
     for (const [file, info] of measured) {
       const rel = `${family.name}/${file}`;
       if (family.hasIndex && !entryPaths.has(rel)) add(rel, 'file has no entry in its family index');
-      if (standard && (info.width !== standard.width || info.height !== standard.height)) {
+      // A file with no measurable pixel size (a font, or a JSON provenance copy
+      // kept in its family) has no canvas to compare with the family standard.
+      const measurable = Number.isFinite(info.width) && Number.isFinite(info.height);
+      // An entry may carry `canvas: "own"` when its file cannot share the family
+      // canvas by nature, e.g. a contact sheet that montages sheets of that canvas.
+      // The reason goes in the entry notes; the size rule skips that file only.
+      const ownCanvas = entryPaths.get(rel)?.canvas === 'own';
+      if (standard && measurable && !ownCanvas && !superseded.has(rel) && (info.width !== standard.width || info.height !== standard.height)) {
         add(rel, `size ${pretty(info)} differs from the family standard ${standard.key}`, standard.key);
       }
     }
@@ -204,7 +217,7 @@ export function audit(root) {
       if (entryKind === 'background' && info.format === 'svg' && (info.width === null || info.height === null)) {
         add(rel, 'background SVG has no width/height on the root tag');
       }
-      if (entryKind === 'fx') {
+      if (entryKind === 'fx' && !superseded.has(rel)) {
         const name = file.replace(/\.[^.]+$/, '');
         if (info.format !== 'png') {
           add(rel, `fx overlay is a ${info.format}, not a PNG`);

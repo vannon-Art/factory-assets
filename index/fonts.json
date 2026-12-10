@@ -1,0 +1,98 @@
+[
+  {
+    "path": "fonts/bangers-regular.ttf",
+    "kind": "font",
+    "width": null,
+    "height": null,
+    "bytes": 93148,
+    "sha256": "4160a7311de9342674cce9160cde9fcbb30f48190397d86ff1b70b455af65824",
+    "license": "OFL-1.1",
+    "origin": "Webkit-Factory assets/fonts/Bangers-Regular.ttf (copied as-is on 2026-12-10). Bangers Regular, The Bangers Project Authors 2010, SIL Open Font License 1.1; licence text in licenses/ofl-bangers.txt.",
+    "status": "keep",
+    "notes": "Bangers Regular. A font file has no pixel size; width and height stay null. Commercial use allowed under OFL-1.1."
+  },
+  {
+    "path": "fonts/barlow-condensed-extrabold.ttf",
+    "kind": "font",
+    "width": null,
+    "height": null,
+    "bytes": 110296,
+    "sha256": "724c9c25952d5f4a2d87185d9767aa006144c5f0d944dc05bf7d5d603551c260",
+    "license": "OFL-1.1",
+    "origin": "Webkit-Factory assets/fonts/BarlowCondensed-ExtraBold.ttf (copied as-is on 2026-12-10). Barlow Condensed ExtraBold, The Barlow Project Authors 2017 (Barlow Condensed is part of the same project), SIL Open Font License 1.1; licence text in licenses/ofl-barlow.txt.",
+    "status": "keep",
+    "notes": "Barlow Condensed ExtraBold. A font file has no pixel size; width and height stay null. Commercial use allowed under OFL-1.1."
+  },
+  {
+    "path": "fonts/barlow-italic.ttf",
+    "kind": "font",
+    "width": null,
+    "height": null,
+    "bytes": 109624,
+    "sha256": "70cf45c354af39e55082fd506e748cc6a0a1812949875f99ded3f76bf691e4ca",
+    "license": "OFL-1.1",
+    "origin": "Webkit-Factory assets/fonts/Barlow-Italic.ttf (copied as-is on 2026-12-10). Barlow Italic, The Barlow Project Authors 2017, SIL Open Font License 1.1; licence text in licenses/ofl-barlow.txt.",
+    "status": "keep",
+    "notes": "Barlow Italic. A font file has no pixel size; width and height stay null. Commercial use allowed under OFL-1.1."
+  },
+  {
+    "path": "fonts/barlow-medium.ttf",
+    "kind": "font",
+    "width": null,
+    "height": null,
+    "bytes": 103536,
+    "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+    "license": "OFL-1.1",
+    "origin": "Webkit-Factory assets/fonts/Barlow-Medium.ttf (copied as-is on 2026-12-10). Barlow Medium, The Barlow Project Authors 2017, SIL Open Font License 1.1; licence text in licenses/ofl-barlow.txt.",
+    "status": "keep",
+    "notes": "Barlow Medium. A font file has no pixel size; width and height stay null. Commercial use allowed under OFL-1.1."
+  },
+  {
+    "path": "fonts/barlow-regular.ttf",
+    "kind": "font",
+    "width": null,
+    "height": null,
+    "bytes": 104068,
+    "sha256": "95aa02c7c43096e0dd44d787ba6216864a67157e402adab59b35572e0c1577ea",
+    "license": "OFL-1.1",
+    "origin": "Webkit-Factory assets/fonts/Barlow-Regular.ttf (copied as-is on 2026-12-10). Barlow Regular, The Barlow Project Authors 2017, SIL Open Font License 1.1; licence text in licenses/ofl-barlow.txt.",
+    "status": "keep",
+    "notes": "Barlow Regular. A font file has no pixel size; width and height stay null. Commercial use allowed under OFL-1.1."
+  },
+  {
+    "path": "fonts/barlow-semibold.ttf",
+    "kind": "font",
+    "width": null,
+    "height": null,
+    "bytes": 108348,
+    "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+    "license": "OFL-1.1",
+    "origin": "Webkit-Factory assets/fonts/Barlow-SemiBold.ttf (copied as-is on 2026-12-10). Barlow SemiBold, The Barlow Project Authors 2017, SIL Open Font License 1.1; licence text in licenses/ofl-barlow.txt.",
+    "status": "keep",
+    "notes": "Barlow SemiBold. A font file has no pixel size; width and height stay null. Commercial use allowed under OFL-1.1."
+  },
+  {
+    "path": "fonts/courier-prime.ttf",
+    "kind": "font",
+    "width": null,
+    "height": null,
+    "bytes": 71188,
+    "sha256": "72f793376f8e2841656bf21d77a5de010f2929bd6956a22ee848ad0c7eb978af",
+    "license": "OFL-1.1",
+    "origin": "Webkit-Factory assets/fonts/CourierPrime.ttf (copied as-is on 2026-12-10). Courier Prime Regular, The Courier Prime Project Authors 2015, SIL Open Font License 1.1; licence text in licenses/ofl-courier-prime.txt.",
+    "status": "keep",
+    "notes": "Courier Prime Regular. A font file has no pixel size; width and height stay null. Commercial use allowed under OFL-1.1."
+  },
+  {
+    "path": "fonts/libre-baskerville.ttf",
+    "kind": "font",
+    "width": null,
+    "height": null,
+    "bytes": 171900,
+    "sha256": "05a95421961341c5b2556285e8415df9db27dab4f4abe22b446b3c6a8b916c5d",
+    "license": "OFL-1.1",
+    "origin": "Webkit-Factory assets/fonts/LibreBaskerville.ttf (copied as-is on 2026-12-10). Libre Baskerville Regular, The Libre Baskerville Project Authors 2012, Reserved Font Name Libre Baskerville, SIL Open Font License 1.1; licence text in licenses/ofl-libre-baskerville.txt.",
+    "status": "keep",
+    "notes": "Libre Baskerville Regular. A font file has no pixel size; width and height stay null. Commercial use allowed under OFL-1.1."
+  }
+]

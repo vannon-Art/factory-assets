@@ -3,10 +3,11 @@
 // builds. Nothing here trusts the generator's own counters.
 
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
-import { fxCoverageRange } from '../check.mjs';
+import { audit, fxCoverageRange } from '../check.mjs';
 import { OVERLAYS, SIZE, generate } from '../fx/build.mjs';
 import { sha256 } from '../lib/image.mjs';
 import { alphaCoverage, cornerPixels, parsePng, writePng } from '../lib/png.mjs';
@@ -111,11 +112,54 @@ test('the committed fx files are the ones the generator writes', async () => {
   }
 });
 
+test('an entry marked supersededBy is listed but not measured against the family rules', () => {
+  const root = mkdtempSync(join(tmpdir(), 'factory-assets-fx-'));
+  try {
+    mkdirSync(join(root, 'props'));
+    mkdirSync(join(root, 'index'));
+    const small = writePng(new Uint8ClampedArray(3 * 3 * 4).fill(255), 3, 3);
+    const wide = writePng(new Uint8ClampedArray(6 * 3 * 4).fill(255), 6, 3);
+    writeFileSync(join(root, 'props', 'door-a.png'), small);
+    writeFileSync(join(root, 'props', 'door-b.png'), small);
+    writeFileSync(join(root, 'props', 'door-old.png'), wide);
+    const entry = (path, width, sha, extra = {}) => ({
+      path,
+      kind: 'prop',
+      width,
+      height: 3,
+      bytes: 1,
+      sha256: sha,
+      license: 'internal',
+      origin: 'test fixture',
+      status: 'keep',
+      notes: '',
+      ...extra,
+    });
+    writeFileSync(
+      join(root, 'index', 'props.json'),
+      JSON.stringify([
+        entry('props/door-a.png', 3, sha256(small)),
+        entry('props/door-b.png', 3, sha256(small) + 'b'),
+        entry('props/door-old.png', 6, sha256(wide), { supersededBy: 'props/door-a.png' }),
+      ], null, 2),
+    );
+    const reasons = audit(root).violations.map((violation) => `${violation.path} ${violation.reason}`);
+    assert.deepEqual(reasons.filter((line) => line.includes('door-old')), []);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
 test('every committed overlay has an index entry that matches its file', () => {
   const file = join(process.cwd(), 'index', 'fx.json');
   if (!existsSync(file)) return;
-  const entries = JSON.parse(readFileSync(file, 'utf8'));
-  assert.equal(entries.length, OVERLAYS.length);
+  // superseded entries stay in the index as history; the current overlays are
+  // exactly the twelve modules in OVERLAYS
+  const entries = JSON.parse(readFileSync(file, 'utf8')).filter((entry) => !entry.supersededBy);
+  assert.deepEqual(
+    entries.map((entry) => entry.path).sort(),
+    OVERLAYS.map((overlay) => `fx/${overlay.name}.png`).sort(),
+  );
   for (const entry of entries) {
     assert.equal(entry.kind, 'fx');
     const bytes = readFileSync(join(process.cwd(), entry.path));
