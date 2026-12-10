@@ -597,8 +597,8 @@
       }
     },
     "full": {
-      "filledCells": 7,
-      "emptyCells": 110,
+      "filledCells": 8,
+      "emptyCells": 109,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -971,8 +971,14 @@
             "angles": []
           },
           "focused": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-sit-focused.png",
+                "nameAngle": null
+              }
+            ]
           },
           "skeptical": {
             "filled": false,
@@ -1249,7 +1255,7 @@
         "unknown": 0
       },
       "sit": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1280,13 +1286,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 67,
+    "assets": 68,
     "unfiled": 50,
-    "filledCells": 16,
-    "emptyCells": 218,
+    "filledCells": 17,
+    "emptyCells": 217,
     "totalCombinations": 234,
-    "filledSlots": 16,
-    "emptySlots": 1154,
+    "filledSlots": 17,
+    "emptySlots": 1153,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1396,18 +1402,18 @@
       "score": 520
     },
     {
-      "framing": "full",
-      "pose": "sit",
-      "missingCells": 13,
-      "totalCells": 13,
-      "score": 416
-    },
-    {
       "framing": "close",
       "pose": "guard",
       "missingCells": 13,
       "totalCells": 13,
       "score": 390
+    },
+    {
+      "framing": "full",
+      "pose": "sit",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 384
     },
     {
       "framing": "full",

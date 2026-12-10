@@ -308,6 +308,19 @@
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
   },
   {
+    "path": "references/lhytaria-sit-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 73267,
+    "sha256": "6fabe3826d9936b8b2917c7d69d72eacc89e7aa818ae43f206681eb8041a2aba",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/c15820ed-5cb7-4426-9a37-e5a2e9e46559.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch movement poses (lhytaria sit focused), key green"
+  },
+  {
     "path": "references/lhytaria-stand-afraid.jpg",
     "kind": "reference",
     "width": 832,
@@ -655,6 +668,19 @@
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-shocked.png."
   },
   {
+    "path": "references/lillith-walk-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 64383,
+    "sha256": "05647b30f748ca5975f9c54a2a798b63a4da3bca1db732ada02009799bcc5ec6",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/601f0660-ded8-4460-9210-3933fbef4c46.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch movement poses (lillith walk neutral), key green"
+  },
+  {
     "path": "references/morrow-stand-tense.jpg",
     "kind": "reference",
     "width": 832,
@@ -823,6 +849,19 @@
     "notes": "chroma red source for the keyer, batch close emotions 1, key red"
   },
   {
+    "path": "references/shinon-command-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 59665,
+    "sha256": "5789749d491200eb036dc4d82c83a027ce5e0eed3f94e3ed01d187c189289946",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/4a43394d-7601-4c0f-a7c6-174d697dd3bf.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch movement poses (shinon command focused), key green"
+  },
+  {
     "path": "references/shinon-command-raw.jpg",
     "kind": "reference",
     "width": 880,
@@ -833,6 +872,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/shinon-command.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/shinon-command.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/shinon-guard-wary.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 59150,
+    "sha256": "f5ec5576c415027881f413d8952b58b24cf40445020d268b1b1658a6b9098b1a",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/83a91385-b8a2-41ed-8d46-5a65fbcfa1e3.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch movement poses (shinon guard wary), key green"
   },
   {
     "path": "references/shinon-hero-heroic.jpg",
@@ -1015,6 +1067,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/shinon-walk-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 56913,
+    "sha256": "df1636f064deb9b095c9227439267ab5c0dffdd6454d0c18b03f0d2b7b859710",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/7e395fa9-e4ae-4a23-a4e0-7345f0ea42ad.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch movement poses (shinon walk neutral), key green"
+  },
+  {
     "path": "references/sources.json",
     "kind": "reference",
     "width": null,
@@ -1169,6 +1234,19 @@
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
   },
   {
+    "path": "references/vannon-command-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 67697,
+    "sha256": "60c88e6b96c4bb8f18ad6485da32eb18b90b2b98862591231c4ac034411bcbe7",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/23ed161e-833c-4273-8398-22550e8873b8.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch movement poses (vannon command focused), key green"
+  },
+  {
     "path": "references/vannon-desk-guarded-raw.jpg",
     "kind": "reference",
     "width": 880,
@@ -1294,6 +1372,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/vannon-stand-wary.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/vannon-stand-wary.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/vannon-walk-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 59026,
+    "sha256": "490a6b388fb672b6624ba19eba361cea5c28163607b0302e51e4d7784a9ad769",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/6e5f08c1-3b40-4380-b6d2-1bbb73e13a00.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch movement poses (vannon walk neutral), key green"
   },
   {
     "path": "references/vex-close-amused.jpg",
@@ -1424,5 +1515,18 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/2ab2969e-4b95-4c88-9a48-8b80739e658f.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch vex close set (vex stand full neutral), key green"
+  },
+  {
+    "path": "references/vex-walk-wary.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 64404,
+    "sha256": "813e4c6c9e839c46f090e744dd088a5ee5756224fa726c5e27d214ca281e3b05",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/07257608-45d8-47ed-aea7-cb06b4bebb3e.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch movement poses (vex walk wary), key green"
   }
 ]

@@ -580,8 +580,8 @@
       }
     },
     "full": {
-      "filledCells": 1,
-      "emptyCells": 116,
+      "filledCells": 2,
+      "emptyCells": 115,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -758,8 +758,14 @@
             "angles": []
           },
           "wary": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vex-walk-wary.png",
+                "nameAngle": null
+              }
+            ]
           },
           "focused": {
             "filled": false,
@@ -1175,7 +1181,7 @@
         "unknown": 0
       },
       "walk": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1227,13 +1233,13 @@
   },
   "counts": {
     "unframed": 0,
-    "assets": 10,
+    "assets": 11,
     "unfiled": 2,
-    "filledCells": 8,
-    "emptyCells": 226,
+    "filledCells": 9,
+    "emptyCells": 225,
     "totalCombinations": 234,
-    "filledSlots": 8,
-    "emptySlots": 1162,
+    "filledSlots": 9,
+    "emptySlots": 1161,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1338,9 +1344,9 @@
     {
       "framing": "full",
       "pose": "walk",
-      "missingCells": 13,
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 520
+      "score": 480
     },
     {
       "framing": "full",
