@@ -36,6 +36,11 @@ export const KEYS = {
   green: { hue: 120, hueSpan: 55, minValue: 0.25, despillFrom: 0.12, despill: 'green' },
   orange: { hue: 28.7, hueSpan: 20, minValue: 0.3, despillFrom: 0.35, despill: 'red' },
   red: { hue: 0, hueSpan: 20, minValue: 0.3, despillFrom: 0.35, despill: 'red' },
+  // The Shinon re-shoots use a lighter orange plate: #ff9a2a, hue 32, sat 0.835.
+  // Keyed with the `orange` numbers a backdrop pixel only scores 0.70, a thin
+  // margin over `clear`, so JPEG noise in the plate leaks a translucent haze
+  // (measured soft edge 8.9k-11.5k px against 2k-4k with the hue matched).
+  'orange-bright': { hue: 32, hueSpan: 45, minValue: 0.25, despillFrom: 0.12, despill: 'red-band' },
 };
 
 export const CHROMA = KEYS.green;
@@ -75,20 +80,71 @@ export const SOURCES = [
   { name: 'extra-oldman-cane', family: 'extras', role: 'old man with a cane' },
   { name: 'extra-cat-stray', family: 'extras', role: 'wet stray cat' },
   { name: 'vannon-stand-neutral', family: 'cutouts', character: 'vannon' },
-  { name: 'shinon-stand-neutral', family: 'cutouts', character: 'shinon' },
+  // Shinon's four stand emotions exist twice on purpose: this row reproduces the
+  // kept green cut (`-green.png`) from the green raw, the orange row further down
+  // writes the live file from the orange re-shoot.
+  { name: 'shinon-stand-neutral-green', family: 'cutouts', character: 'shinon', file: 'shinon-stand-neutral' },
   { name: 'lhytaria-stand-neutral', family: 'cutouts', character: 'lhytaria' },
   { name: 'lillith-stand-neutral', family: 'cutouts', character: 'lillith' },
   // Batch cast emotions 1: three emotions per character, same pose and framing.
   { name: 'vannon-stand-shocked', family: 'cutouts', character: 'vannon', emotion: 'shocked', gaze: 'camera' },
-  { name: 'shinon-stand-shocked', family: 'cutouts', character: 'shinon', emotion: 'shocked', gaze: 'camera' },
+  { name: 'shinon-stand-shocked-green', family: 'cutouts', character: 'shinon', emotion: 'shocked', gaze: 'camera', file: 'shinon-stand-shocked' },
   { name: 'lhytaria-stand-shocked', family: 'cutouts', character: 'lhytaria', emotion: 'shocked', gaze: 'camera' },
   { name: 'lillith-stand-shocked', family: 'cutouts', character: 'lillith', emotion: 'shocked', gaze: 'camera' },
   { name: 'vannon-stand-afraid', family: 'cutouts', character: 'vannon', emotion: 'afraid', gaze: 'camera' },
-  { name: 'shinon-stand-afraid', family: 'cutouts', character: 'shinon', emotion: 'afraid', gaze: 'camera' },
+  { name: 'shinon-stand-afraid-green', family: 'cutouts', character: 'shinon', emotion: 'afraid', gaze: 'camera', file: 'shinon-stand-afraid' },
   { name: 'lhytaria-stand-afraid', family: 'cutouts', character: 'lhytaria', emotion: 'afraid', gaze: 'camera' },
   { name: 'lillith-stand-afraid', family: 'cutouts', character: 'lillith', emotion: 'afraid', gaze: 'camera' },
   { name: 'vannon-stand-embarrassed', family: 'cutouts', character: 'vannon', emotion: 'embarrassed', gaze: 'left' },
-  { name: 'shinon-stand-embarrassed', family: 'cutouts', character: 'shinon', emotion: 'embarrassed', gaze: 'left' },
+  { name: 'shinon-stand-embarrassed-green', family: 'cutouts', character: 'shinon', emotion: 'embarrassed', gaze: 'left', file: 'shinon-stand-embarrassed' },
+  // Batch cast emotions 2: angry for all four, and Shinon's four stand emotions
+  // re-shot on the orange backdrop so the green key stops touching her hair.
+  {
+    name: 'shinon-stand-neutral',
+    family: 'cutouts',
+    character: 'shinon',
+    file: 'shinon-stand-neutral-orange',
+    key: 'orange-bright',
+  },
+  {
+    name: 'shinon-stand-shocked',
+    family: 'cutouts',
+    character: 'shinon',
+    emotion: 'shocked',
+    gaze: 'camera',
+    file: 'shinon-stand-shocked-orange',
+    key: 'orange-bright',
+  },
+  {
+    name: 'shinon-stand-afraid',
+    family: 'cutouts',
+    character: 'shinon',
+    emotion: 'afraid',
+    gaze: 'camera',
+    file: 'shinon-stand-afraid-orange',
+    key: 'orange-bright',
+  },
+  {
+    name: 'shinon-stand-embarrassed',
+    family: 'cutouts',
+    character: 'shinon',
+    emotion: 'embarrassed',
+    gaze: 'left',
+    file: 'shinon-stand-embarrassed-orange',
+    key: 'orange-bright',
+  },
+  {
+    name: 'shinon-stand-angry',
+    family: 'cutouts',
+    character: 'shinon',
+    emotion: 'angry',
+    gaze: 'camera',
+    file: 'shinon-stand-angry-orange',
+    key: 'orange-bright',
+  },
+  { name: 'vannon-stand-angry', family: 'cutouts', character: 'vannon', emotion: 'angry', gaze: 'camera' },
+  { name: 'lhytaria-stand-angry', family: 'cutouts', character: 'lhytaria', emotion: 'angry', gaze: 'camera' },
+  { name: 'lillith-stand-angry', family: 'cutouts', character: 'lillith', emotion: 'angry', gaze: 'camera' },
   { name: 'lhytaria-stand-embarrassed', family: 'cutouts', character: 'lhytaria', emotion: 'embarrassed', gaze: 'left' },
   { name: 'lillith-stand-embarrassed', family: 'cutouts', character: 'lillith', emotion: 'embarrassed', gaze: 'left' },
   // Batch hero/antagonist/animal 1. The four leads in the hero pose, two new
@@ -254,6 +310,15 @@ export function keyPixels(input, width, height, { margin = MARGIN, key = CHROMA 
           if (key.despill === 'red') {
             const cap = Math.max(green, blue);
             if (red > cap) red = cap;
+          } else if (key.despill === 'red-band') {
+            // Orange is also the colour of skin and lips. Only the anti-aliased
+            // edge is touched, and only by the share of the score that belongs
+            // to the backdrop, so an opaque cheek keeps its red.
+            if (alpha < 255) {
+              const weight = Math.min(1, (score - key.despillFrom) / (ALPHA.clear - key.despillFrom));
+              const cap = Math.max(green, blue);
+              if (red > cap) red -= (red - cap) * weight;
+            }
           } else {
             const cap = Math.max(red, blue);
             if (green > cap) green = cap;
@@ -338,7 +403,10 @@ function entryCommand(row) {
 }
 
 async function main() {
-  const root = resolve(process.argv[2] ?? process.cwd());
+  // The positional root is optional; a leading flag must not be mistaken for it
+  // (`key.mjs --only a,b` looked for a folder named `--only`).
+  const first = process.argv[2];
+  const root = resolve(first && !first.startsWith('--') ? first : process.cwd());
   const inDir = resolve(root, flag('in', 'references'));
   const margin = Number(flag('margin', String(MARGIN)));
   // `--only a,b` keys just those rows, so adding a batch never rewrites the
@@ -349,7 +417,7 @@ async function main() {
   const rows = [];
   for (const source of SOURCES) {
     if (wanted && !wanted.has(source.name)) continue;
-    const input = join(inDir, `${source.name}.jpg`);
+    const input = join(inDir, `${source.file ?? source.name}.jpg`);
     let raw;
     try {
       raw = await readRgba(input);

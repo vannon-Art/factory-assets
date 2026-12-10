@@ -544,14 +544,19 @@
       }
     },
     "full": {
-      "filledCells": 6,
-      "emptyCells": 111,
+      "filledCells": 7,
+      "emptyCells": 110,
       "totalCells": 117,
       "grid": {
         "stand": {
           "neutral": {
             "filled": true,
             "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-stand-neutral-green.png",
+                "nameAngle": null
+              },
               {
                 "angle": "front",
                 "path": "cutouts/shinon-stand-neutral.png",
@@ -595,12 +600,23 @@
             "angles": []
           },
           "angry": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-stand-angry.png",
+                "nameAngle": null
+              }
+            ]
           },
           "afraid": {
             "filled": true,
             "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-stand-afraid-green.png",
+                "nameAngle": null
+              },
               {
                 "angle": "front",
                 "path": "cutouts/shinon-stand-afraid.png",
@@ -617,6 +633,11 @@
             "angles": [
               {
                 "angle": "front",
+                "path": "cutouts/shinon-stand-shocked-green.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "front",
                 "path": "cutouts/shinon-stand-shocked.png",
                 "nameAngle": null
               }
@@ -625,6 +646,11 @@
           "embarrassed": {
             "filled": true,
             "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-stand-embarrassed-green.png",
+                "nameAngle": null
+              },
               {
                 "angle": "front",
                 "path": "cutouts/shinon-stand-embarrassed.png",
@@ -1153,7 +1179,7 @@
     },
     "full": {
       "stand": {
-        "front": 6,
+        "front": 11,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1226,13 +1252,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 59,
+    "assets": 64,
     "unfiled": 51,
-    "filledCells": 7,
-    "emptyCells": 227,
+    "filledCells": 8,
+    "emptyCells": 226,
     "totalCombinations": 234,
-    "filledSlots": 7,
-    "emptySlots": 1163,
+    "filledSlots": 8,
+    "emptySlots": 1162,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1315,17 +1341,17 @@
     },
     {
       "framing": "full",
-      "pose": "stand",
-      "missingCells": 8,
-      "totalCells": 13,
-      "score": 640
-    },
-    {
-      "framing": "full",
       "pose": "command",
       "missingCells": 13,
       "totalCells": 13,
       "score": 624
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
+      "missingCells": 7,
+      "totalCells": 13,
+      "score": 560
     },
     {
       "framing": "close",

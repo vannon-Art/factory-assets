@@ -157,6 +157,32 @@
     }
   },
   {
+    "path": "cutouts/lhytaria-stand-angry.png",
+    "kind": "cutout",
+    "width": 417,
+    "height": 1199,
+    "canvas": "own",
+    "bytes": 419159,
+    "sha256": "aa4f38726cda9744ac8be66b6f786c008f3452541d0630384fd71e662799cda2",
+    "license": "internal",
+    "origin": "Freebuff image model, green chroma keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria stand angry, green key, coverage 50.68%, soft edge 2802 px, bbox 216,44 409x1191; silhouette clean, sword strap intact",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "angry",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 246600,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lhytaria-stand-challenged.png",
     "kind": "cutout",
     "width": 711,
@@ -418,6 +444,32 @@
     }
   },
   {
+    "path": "cutouts/lillith-stand-angry.png",
+    "kind": "cutout",
+    "width": 500,
+    "height": 1175,
+    "canvas": "own",
+    "bytes": 540648,
+    "sha256": "22d006fdb6d16c23cb89ff0502fb2266e73e71870e6a83b8371e045853e45f70",
+    "license": "internal",
+    "origin": "Freebuff image model, green chroma keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith stand angry, green key, coverage 56.36%, soft edge 2758 px, bbox 193,53 492x1167; silhouette clean, no fringe",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "angry",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 256390,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lillith-stand-challenged.png",
     "kind": "cutout",
     "width": 754,
@@ -653,7 +705,7 @@
     }
   },
   {
-    "path": "cutouts/shinon-stand-afraid.png",
+    "path": "cutouts/shinon-stand-afraid-green.png",
     "kind": "cutout",
     "width": 515,
     "height": 1172,
@@ -662,8 +714,8 @@
     "sha256": "bc006a501943e0b092cb166f81eb2585630cdeddb232dad0867f62d7f3ff8963",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "regenerate",
-    "notes": "shinon stand afraid, coverage 35.44%, soft edge 3166 px, bbox 164,43 507x1164, green survives along the hair and suit edges",
+    "status": "keep",
+    "notes": "Superseded by cutouts/shinon-stand-afraid.png, the same emotion re-shot on an orange backdrop. Measured on this green cut: 118 green-hue px, largest 14, and at 430 px the hair and the cyan piping are intact, so the \"green key ate the silver hair\" reason that started the orange batch does not hold: what was counted as green was the cyan suit trim. Kept as history.",
     "hasText": false,
     "character": "shinon",
     "pose": "stand",
@@ -676,7 +728,60 @@
       "hasAlpha": true,
       "transparentPixels": 389650,
       "cornersTransparent": true
+    },
+    "supersededBy": "cutouts/shinon-stand-afraid.png"
+  },
+  {
+    "path": "cutouts/shinon-stand-afraid.png",
+    "kind": "cutout",
+    "width": 313,
+    "height": 1176,
+    "canvas": "own",
+    "bytes": 312255,
+    "sha256": "d386d8872bfcfc93f6b2cc7db1540b1242b426f97188892d0c9f6cadc2ee4d78",
+    "license": "internal",
+    "origin": "Freebuff image model, orange-bright (#ff9a2a backdrop) chroma keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon stand afraid, orange-bright key, coverage 51.55%, soft edge 1725 px, bbox 280,41 305x1168; hair and piping intact, tightest edge of the five",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "afraid",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 178351,
+      "cornersTransparent": true
     }
+  },
+  {
+    "path": "cutouts/shinon-stand-angry.png",
+    "kind": "cutout",
+    "width": 367,
+    "height": 1182,
+    "canvas": "own",
+    "bytes": 350324,
+    "sha256": "5cc3ea07e438a56ac5a90eed9701ca69ee9e4c3ecce35aa732351ec26f731836",
+    "license": "internal",
+    "origin": "Freebuff image model, orange-bright (#ff9a2a backdrop) chroma keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon stand angry, orange-bright key, coverage 48.88%, soft edge 2894 px, bbox 248,46 359x1174; hair and piping intact, no fringe",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "angry",
+    "angle": "front",
+    "framing": "full",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 221746,
+      "cornersTransparent": true
+    },
+    "gaze": "camera"
   },
   {
     "path": "cutouts/shinon-stand-challenged-orange.png",
@@ -732,7 +837,7 @@
     }
   },
   {
-    "path": "cutouts/shinon-stand-embarrassed.png",
+    "path": "cutouts/shinon-stand-embarrassed-green.png",
     "kind": "cutout",
     "width": 403,
     "height": 1213,
@@ -741,8 +846,8 @@
     "sha256": "981231ca5008b9279c67f9a7dd2a84ec4808b9b72b4724e6b7a48215b4eca88c",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "regenerate",
-    "notes": "shinon stand embarrassed, coverage 58.43%, soft edge 5905 px, bbox 224,39 395x1209, green survives along the hair and suit edges",
+    "status": "keep",
+    "notes": "Superseded by cutouts/shinon-stand-embarrassed.png, the same emotion re-shot on an orange backdrop. Measured on this green cut: 37 green-hue px, largest 3, and at 430 px the hair and the cyan piping are intact, so the \"green key ate the silver hair\" reason that started the orange batch does not hold: what was counted as green was the cyan suit trim. Kept as history.",
     "hasText": false,
     "character": "shinon",
     "pose": "stand",
@@ -755,10 +860,37 @@
       "hasAlpha": true,
       "transparentPixels": 203226,
       "cornersTransparent": true
+    },
+    "supersededBy": "cutouts/shinon-stand-embarrassed.png"
+  },
+  {
+    "path": "cutouts/shinon-stand-embarrassed.png",
+    "kind": "cutout",
+    "width": 417,
+    "height": 1221,
+    "canvas": "own",
+    "bytes": 398228,
+    "sha256": "3cd047bb70d90a8d745143cd4aa7053104ccca75e82f23939ea5605fff2ed42b",
+    "license": "internal",
+    "origin": "Freebuff image model, orange-bright (#ff9a2a backdrop) chroma keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon stand embarrassed, orange-bright key, coverage 57.28%, soft edge 2275 px, bbox 227,31 409x1217; hair and piping intact, gaze left",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "embarrassed",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "left",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 217507,
+      "cornersTransparent": true
     }
   },
   {
-    "path": "cutouts/shinon-stand-neutral.png",
+    "path": "cutouts/shinon-stand-neutral-green.png",
     "kind": "cutout",
     "width": 317,
     "height": 1172,
@@ -767,8 +899,8 @@
     "sha256": "4771b791ee16232c42f6c3250d518752a158853fd601a15ed2b0fa0da868ffd3",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "regenerate",
-    "notes": "shinon stand neutral, coverage 52.74%, soft edge 3097 px, bbox 267,48 309x1164, thin green rim along the white side strands",
+    "status": "keep",
+    "notes": "Superseded by cutouts/shinon-stand-neutral.png, the same emotion re-shot on an orange backdrop. Measured on this green cut: 65 green-hue px, largest 5, and at 430 px the hair and the cyan piping are intact, so the \"green key ate the silver hair\" reason that started the orange batch does not hold: what was counted as green was the cyan suit trim. Kept as history.",
     "hasText": false,
     "character": "shinon",
     "pose": "stand",
@@ -781,10 +913,37 @@
       "hasAlpha": true,
       "transparentPixels": 175587,
       "cornersTransparent": true
+    },
+    "supersededBy": "cutouts/shinon-stand-neutral.png"
+  },
+  {
+    "path": "cutouts/shinon-stand-neutral.png",
+    "kind": "cutout",
+    "width": 351,
+    "height": 1209,
+    "canvas": "own",
+    "bytes": 362899,
+    "sha256": "69a69c3bb21089643a7f1556fc8639bdbdeb7b65f15cf1494390608124ead774",
+    "license": "internal",
+    "origin": "Freebuff image model, orange-bright (#ff9a2a backdrop) chroma keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon stand neutral, orange-bright key, coverage 52.14%, soft edge 2689 px, bbox 246,27 343x1201; silver hair, bun, side strands and cyan piping intact, no orange fringe at full size",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 203077,
+      "cornersTransparent": true
     }
   },
   {
-    "path": "cutouts/shinon-stand-shocked.png",
+    "path": "cutouts/shinon-stand-shocked-green.png",
     "kind": "cutout",
     "width": 379,
     "height": 1189,
@@ -793,8 +952,8 @@
     "sha256": "37b3a0747ab18d5a221e8866154e4bb8abce59df07aff421cfe105912c37795f",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "regenerate",
-    "notes": "shinon stand shocked, coverage 47.04%, soft edge 3732 px, bbox 238,44 371x1181, green survives along the hair and suit edges",
+    "status": "keep",
+    "notes": "Superseded by cutouts/shinon-stand-shocked.png, the same emotion re-shot on an orange backdrop. Measured on this green cut: 228 green-hue px, largest 7, and at 430 px the hair and the cyan piping are intact, so the \"green key ate the silver hair\" reason that started the orange batch does not hold: what was counted as green was the cyan suit trim. Kept as history.",
     "hasText": false,
     "character": "shinon",
     "pose": "stand",
@@ -806,6 +965,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 238674,
+      "cornersTransparent": true
+    },
+    "supersededBy": "cutouts/shinon-stand-shocked.png"
+  },
+  {
+    "path": "cutouts/shinon-stand-shocked.png",
+    "kind": "cutout",
+    "width": 380,
+    "height": 1177,
+    "canvas": "own",
+    "bytes": 341246,
+    "sha256": "15b9478451c5a2ffc2dd0436d9bf08dcd28bdeb14790d02e6a0aac1643633030",
+    "license": "internal",
+    "origin": "Freebuff image model, orange-bright (#ff9a2a backdrop) chroma keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon stand shocked, orange-bright key, coverage 45.00%, soft edge 1775 px, bbox 231,41 372x1169; hair and piping intact, edge clean",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "shocked",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 245984,
       "cornersTransparent": true
     }
   },
@@ -963,6 +1149,32 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 340474,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/vannon-stand-angry.png",
+    "kind": "cutout",
+    "width": 362,
+    "height": 1162,
+    "canvas": "own",
+    "bytes": 353730,
+    "sha256": "033b56c16db5aed5c1e77c8572ebd7173c14fd10de5f8fcbbb628e47bb8c880a",
+    "license": "internal",
+    "origin": "Freebuff image model, green chroma keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon stand angry, green key, coverage 56.11%, soft edge 3041 px, bbox 240,42 354x1154; silhouette clean, no green fringe",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "angry",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 184610,
       "cornersTransparent": true
     }
   },
