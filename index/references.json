@@ -129,6 +129,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lhytaria-close-desk-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 93596,
+    "sha256": "93d9f6367a917471d22c81fcbb92a088d284ce27075b01b1e9fae9aa51fc92e7",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/07d8b423-2056-4ebc-a009-6dae42aa8710.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close desk 2 (focused), key green"
+  },
+  {
     "path": "references/lhytaria-close-desk-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -140,6 +153,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/07420202-c9e5-4b8e-893a-b8ff1488983a.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 1, key green"
+  },
+  {
+    "path": "references/lhytaria-close-desk-wary.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 88633,
+    "sha256": "55c7ea2df32c7b066b5c1aea4fa86cb95eeb3d8afd261f76e5573206f5df3838",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/47a61867-a099-465a-af26-2a144390872f.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close desk 2 (wary), key green"
   },
   {
     "path": "references/lhytaria-close-focused.jpg",
@@ -332,6 +358,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lillith-close-desk-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 91443,
+    "sha256": "2a69a9b7384ee4519a2b56623337952f27a02a9745ee2691360d5d597bbd4123",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/5a89a536-d5bd-4ca0-b606-706d598dd5f6.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close desk 2 (focused), key green"
+  },
+  {
     "path": "references/lillith-close-desk-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -343,6 +382,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/bb2c442b-b862-479e-b4f4-36f8ffb30037.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 1, key green"
+  },
+  {
+    "path": "references/lillith-close-desk-wary.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 88194,
+    "sha256": "78cab1a485c410d3dbffa3dbdf64cac9ebbdec85fa0adee8b01519121b57250e",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/9b6695cf-ce35-436d-8078-7a021111c373.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close desk 2 (wary), key green"
   },
   {
     "path": "references/lillith-close-focused.jpg",
@@ -524,6 +576,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/shinon-close-desk-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 82092,
+    "sha256": "921494b7f38bdd4ae21e0682f673749c68930fd8364cfc324d7aa3bbed042bf8",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/d0a53be7-d9e9-4c34-a7f1-467e8550bf60.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close desk 2 (focused), key green"
+  },
+  {
     "path": "references/shinon-close-desk-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -535,6 +600,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/2f873c8f-62af-4d8a-9fb9-9ed670965596.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 1, key green"
+  },
+  {
+    "path": "references/shinon-close-desk-wary.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 91243,
+    "sha256": "fcc01528f9864ca820d4b09fd90451bca1c87c68ac62cad4da754143cee95bd3",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/a12afd16-c541-464e-9015-034ceaed869f.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close desk 2 (wary), key green"
   },
   {
     "path": "references/shinon-close-focused-red.jpg",
@@ -792,6 +870,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/vannon-close-desk-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 113833,
+    "sha256": "6e9c5e20f2f73251e589173f67412202d6ae79b34454eae2fa402fa9adb94760",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/b78388a4-bf75-4c3a-b226-8e166a28ee43.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close desk 2 (focused), key green"
+  },
+  {
     "path": "references/vannon-close-desk-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -803,6 +894,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/53f7e082-cc6a-4d6c-a6c9-937933aab409.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 1, key green"
+  },
+  {
+    "path": "references/vannon-close-desk-wary.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 105770,
+    "sha256": "287fbe7b317cc005f39fe37799c843c59f21b0007800c73cf69c176742e6cb71",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/c605bd3c-3686-4d00-ab05-1a503fbad088.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close desk 2 (wary), key green"
   },
   {
     "path": "references/vannon-close-focused.jpg",

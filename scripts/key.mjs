@@ -325,6 +325,56 @@ export const SOURCES = [
     character: 'lillith',
     inventory: { framing: 'close', pose: 'desk', emotion: 'neutral' },
   },
+  // Batch close desk 2: the wary and focused emotions of the same cell. Same green
+  // plate, same waist-up desk framing. Green for all four, Shinon included.
+  {
+    name: 'vannon-close-desk-wary',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'wary' },
+  },
+  {
+    name: 'shinon-close-desk-wary',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'wary' },
+  },
+  {
+    name: 'lhytaria-close-desk-wary',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'wary' },
+  },
+  {
+    name: 'lillith-close-desk-wary',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'wary' },
+  },
+  {
+    name: 'vannon-close-desk-focused',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'focused' },
+  },
+  {
+    name: 'shinon-close-desk-focused',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'focused' },
+  },
+  {
+    name: 'lhytaria-close-desk-focused',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'focused' },
+  },
+  {
+    name: 'lillith-close-desk-focused',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'close', pose: 'desk', emotion: 'focused' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.

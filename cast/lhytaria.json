@@ -45,8 +45,8 @@
   },
   "cells": {
     "close": {
-      "filledCells": 4,
-      "emptyCells": 113,
+      "filledCells": 6,
+      "emptyCells": 111,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -133,12 +133,24 @@
             ]
           },
           "wary": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-close-desk-wary.png",
+                "nameAngle": null
+              }
+            ]
           },
           "focused": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-close-desk-focused.png",
+                "nameAngle": null
+              }
+            ]
           },
           "skeptical": {
             "filled": false,
@@ -1107,7 +1119,7 @@
         "unknown": 0
       },
       "desk": {
-        "front": 1,
+        "front": 3,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1245,23 +1257,16 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 62,
+    "assets": 64,
     "unfiled": 51,
-    "filledCells": 11,
-    "emptyCells": 223,
+    "filledCells": 13,
+    "emptyCells": 221,
     "totalCombinations": 234,
-    "filledSlots": 11,
-    "emptySlots": 1159,
+    "filledSlots": 13,
+    "emptySlots": 1157,
     "totalSlots": 1170
   },
   "gaps": [
-    {
-      "framing": "close",
-      "pose": "desk",
-      "missingCells": 12,
-      "totalCells": 13,
-      "score": 1080
-    },
     {
       "framing": "close",
       "pose": "hero",
@@ -1296,6 +1301,13 @@
       "missingCells": 13,
       "totalCells": 13,
       "score": 910
+    },
+    {
+      "framing": "close",
+      "pose": "desk",
+      "missingCells": 10,
+      "totalCells": 13,
+      "score": 900
     },
     {
       "framing": "close",
@@ -1385,20 +1397,6 @@
   "wanted": [
     {
       "framing": "close",
-      "pose": "desk",
-      "emotion": "wary",
-      "angle": "front",
-      "score": 8100
-    },
-    {
-      "framing": "close",
-      "pose": "desk",
-      "emotion": "focused",
-      "angle": "front",
-      "score": 8100
-    },
-    {
-      "framing": "close",
       "pose": "stand",
       "emotion": "skeptical",
       "angle": "front",
@@ -1450,6 +1448,20 @@
       "framing": "full",
       "pose": "stand",
       "emotion": "wary",
+      "angle": "front",
+      "score": 7200
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
+      "emotion": "focused",
+      "angle": "front",
+      "score": 7200
+    },
+    {
+      "framing": "full",
+      "pose": "desk",
+      "emotion": "neutral",
       "angle": "front",
       "score": 7200
     }
