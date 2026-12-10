@@ -25,14 +25,23 @@ import sharp from 'sharp';
 import { writePng } from './lib/png.mjs';
 
 // The chroma reference. Not a sample of one image: #00ff00 is hue 120, sat 1.
-export const CHROMA = { hue: 120, hueSpan: 55, minValue: 0.25 };
+// A second backdrop is in use: #ff7a00 is hue 28.7, sat 1. Orange sits close to
+// skin, so it gets a tighter hue window, a higher despill floor (pale skin scores
+// about 0.14 and must not be despilled) and a red-channel despill instead of a
+// green one. Same keyer, different numbers, no per-file fixes.
+export const KEYS = {
+  green: { hue: 120, hueSpan: 55, minValue: 0.25, despillFrom: 0.12, despill: 'green' },
+  orange: { hue: 28.7, hueSpan: 20, minValue: 0.3, despillFrom: 0.35, despill: 'red' },
+};
+
+export const CHROMA = KEYS.green;
 
 // Key score bands. score >= clear -> alpha 0, score <= solid -> alpha 255,
 // between the two a linear ramp. These are keyer settings, not per-file fixes.
 export const ALPHA = { clear: 0.55, solid: 0.28 };
 
 // Despill starts above this score so untouched interior pixels keep their colour.
-export const DESPILL_FROM = 0.12;
+export const DESPILL_FROM = KEYS.green.despillFrom;
 
 export const MARGIN = 4;
 
@@ -111,6 +120,34 @@ export const SOURCES = [
   { name: 'morrow-stand-tense', family: 'cutouts', character: 'morrow', inventory: { pose: 'stand' } },
   { name: 'animal-crow-perched', family: 'extras', role: 'black crow, perched' },
   { name: 'animal-dog-stray', family: 'extras', role: 'wet stray dog' },
+  // Batch challenged 1: the last missing lead emotion, plus the Vex retry with a
+  // clean ground line. Shinon was shot on orange, the rest on green.
+  { name: 'vex-stand-cold-v2', family: 'cutouts', character: 'vex', inventory: { pose: 'stand' } },
+  {
+    name: 'vannon-stand-challenged',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { emotion: 'challenged' },
+  },
+  {
+    name: 'shinon-stand-challenged-orange',
+    family: 'cutouts',
+    character: 'shinon',
+    key: 'orange',
+    inventory: { emotion: 'challenged' },
+  },
+  {
+    name: 'lhytaria-stand-challenged',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { emotion: 'challenged' },
+  },
+  {
+    name: 'lillith-stand-challenged',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { emotion: 'challenged' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.
@@ -133,12 +170,12 @@ export function hsv(r, g, b) {
 // How close a pixel is to the chroma green, 0..1. Hue distance is circular and
 // weighted down, saturation scales it, and a very dark pixel cannot be the flat
 // bright background even when its hue is close.
-export function keyScore(r, g, b) {
+export function keyScore(r, g, b, key = CHROMA) {
   const { hue, saturation, value } = hsv(r, g, b);
-  const distance = Math.abs(hue - CHROMA.hue);
+  const distance = Math.abs(hue - key.hue);
   const circular = Math.min(distance, 360 - distance);
-  const hueWeight = Math.max(0, 1 - circular / CHROMA.hueSpan);
-  const valueWeight = Math.min(1, value / CHROMA.minValue);
+  const hueWeight = Math.max(0, 1 - circular / key.hueSpan);
+  const valueWeight = Math.min(1, value / key.minValue);
   return saturation * hueWeight * valueWeight;
 }
 
@@ -149,7 +186,7 @@ export function alphaFor(score) {
 }
 
 // RGBA pixels in, keyed RGBA pixels out, plus the content box before the margin.
-export function keyPixels(input, width, height, { margin = MARGIN } = {}) {
+export function keyPixels(input, width, height, { margin = MARGIN, key = CHROMA } = {}) {
   const out = new Uint8ClampedArray(input.length);
   let minX = width;
   let minY = height;
@@ -162,7 +199,7 @@ export function keyPixels(input, width, height, { margin = MARGIN } = {}) {
       const r = input[i];
       const g = input[i + 1];
       const b = input[i + 2];
-      const score = keyScore(r, g, b);
+      const score = keyScore(r, g, b, key);
       const alpha = alphaFor(score);
 
       let red = r;
@@ -175,9 +212,14 @@ export function keyPixels(input, width, height, { margin = MARGIN } = {}) {
         green = 0;
         blue = 0;
       } else {
-        if (score > DESPILL_FROM) {
-          const cap = Math.max(red, blue);
-          if (green > cap) green = cap;
+        if (score > key.despillFrom) {
+          if (key.despill === 'red') {
+            const cap = Math.max(green, blue);
+            if (red > cap) red = cap;
+          } else {
+            const cap = Math.max(red, blue);
+            if (green > cap) green = cap;
+          }
         }
         if (x < minX) minX = x;
         if (y < minY) minY = y;
@@ -277,7 +319,13 @@ async function main() {
       console.error(`missing or unreadable source ${input}: ${error.message}`);
       process.exit(1);
     }
-    const keyed = keyPixels(raw.data, raw.width, raw.height, { margin });
+    const keyName = source.key ?? flag('key', 'green');
+    const chroma = KEYS[keyName];
+    if (!chroma) {
+      console.error(`unknown key "${keyName}", known: ${Object.keys(KEYS).join(', ')}`);
+      process.exit(2);
+    }
+    const keyed = keyPixels(raw.data, raw.width, raw.height, { margin, key: chroma });
     if (keyed.empty) {
       console.error(`${source.name}: every pixel keyed out, nothing to write`);
       process.exit(1);
@@ -301,7 +349,8 @@ async function main() {
       coverage: keyed.coverage,
       softEdge: keyed.softEdge,
       box,
-      notes: `${lead}, coverage ${keyed.coverage.toFixed(2)}%, soft edge ${keyed.softEdge} px, bbox ${box}, <defect or none>`,
+      key: keyName,
+      notes: `${lead}, key ${keyName}, coverage ${keyed.coverage.toFixed(2)}%, soft edge ${keyed.softEdge} px, bbox ${box}, <defect or none>`,
     });
   }
 
