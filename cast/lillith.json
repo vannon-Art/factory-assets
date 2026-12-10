@@ -45,8 +45,8 @@
   },
   "cells": {
     "close": {
-      "filledCells": 3,
-      "emptyCells": 114,
+      "filledCells": 4,
+      "emptyCells": 113,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -123,8 +123,14 @@
         },
         "desk": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lillith-close-desk-neutral.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -1101,7 +1107,7 @@
         "unknown": 0
       },
       "desk": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1239,22 +1245,22 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 61,
+    "assets": 62,
     "unfiled": 51,
-    "filledCells": 10,
-    "emptyCells": 224,
+    "filledCells": 11,
+    "emptyCells": 223,
     "totalCombinations": 234,
-    "filledSlots": 10,
-    "emptySlots": 1160,
+    "filledSlots": 11,
+    "emptySlots": 1159,
     "totalSlots": 1170
   },
   "gaps": [
     {
       "framing": "close",
       "pose": "desk",
-      "missingCells": 13,
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 1170
+      "score": 1080
     },
     {
       "framing": "close",
@@ -1380,13 +1386,6 @@
     {
       "framing": "close",
       "pose": "desk",
-      "emotion": "neutral",
-      "angle": "front",
-      "score": 9000
-    },
-    {
-      "framing": "close",
-      "pose": "desk",
       "emotion": "wary",
       "angle": "front",
       "score": 8100
@@ -1444,6 +1443,13 @@
       "framing": "close",
       "pose": "hero",
       "emotion": "focused",
+      "angle": "front",
+      "score": 7200
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
+      "emotion": "wary",
       "angle": "front",
       "score": 7200
     }

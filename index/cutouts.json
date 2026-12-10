@@ -26,6 +26,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lhytaria-close-desk-neutral.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1179,
+    "canvas": "own",
+    "bytes": 849728,
+    "sha256": "86f064134b3a967971cad1f7cca44f421196a628859324594fc490075f4f93e0",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria close desk neutral, key green, coverage 69.78%, soft edge 2056 px, bbox 0,73 832x1175, none; waist-up leaning on the desk edge, forearms crossed, corner of a laptop at the lower left is part of the plate. Bust and desk run off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "desk",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 296443,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/lhytaria-close-focused.png",
     "kind": "cutout",
     "width": 832,
@@ -393,6 +420,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lillith-close-desk-neutral.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1210,
+    "canvas": "own",
+    "bytes": 882748,
+    "sha256": "fc48ff8ab3a5c321772f9fe91f6ea494f582b8b5b7ea1db05037baf17f4ca13b",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith close desk neutral, key green, coverage 67.21%, soft edge 1611 px, bbox 0,42 832x1206, none; waist-up at a desk edge, one hand flat on the desk, the other resting. Bust and desk run off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "desk",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 330075,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/lillith-close-focused.png",
     "kind": "cutout",
     "width": 832,
@@ -732,6 +786,33 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
+  },
+  {
+    "path": "cutouts/shinon-close-desk-neutral.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1183,
+    "canvas": "own",
+    "bytes": 548692,
+    "sha256": "ed8787e87c821e14fe21a20a7701dbfa756f7e51e612a18457f971dc6c6b6050",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon close desk neutral, key green, coverage 58.87%, soft edge 1843 px, bbox 0,69 832x1179, none; the 436 green pixels are the cyan suit piping, not backdrop. Waist-up at a desk edge, hands folded on the desk, bust and desk run off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "desk",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 404797,
+      "cornersTransparent": false
+    }
   },
   {
     "path": "cutouts/shinon-close-focused-red.png",
@@ -1208,6 +1289,33 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
+  },
+  {
+    "path": "cutouts/vannon-close-desk-neutral.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1216,
+    "canvas": "own",
+    "bytes": 1017981,
+    "sha256": "9bdcccd273f0bd3d46227ad1e77fb40edf96d907c9a3828864a452ed954cb1ea",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon close desk neutral, key green, coverage 72.99%, soft edge 2015 px, bbox 0,36 832x1212, none; waist-up at a desk edge, hands clasped on the desk, bust and desk run off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "desk",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 273308,
+      "cornersTransparent": false
+    }
   },
   {
     "path": "cutouts/vannon-close-focused.png",
