@@ -687,6 +687,55 @@ export const SOURCES = [
     character: 'vex',
     inventory: { framing: 'full', pose: 'walk', emotion: 'challenged', angle: 'three-quarter' },
   },
+
+  // Batch props family and renders: re-shoots for the slots that failed, plus the
+  // first two props. The props are single objects on green, 1024x1024.
+  {
+    name: 'vannon-close-angry-v2',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'angry' },
+  },
+  {
+    name: 'vannon-stand-defensive',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'full', pose: 'stand', emotion: 'defensive' },
+  },
+  {
+    name: 'vannon-walk-focused-v2',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'full', pose: 'walk', emotion: 'focused' },
+  },
+  {
+    name: 'vex-command-challenged',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'full', pose: 'command', emotion: 'challenged' },
+  },
+  {
+    name: 'vex-close-defensive-tq',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'defensive', angle: 'three-quarter' },
+  },
+  {
+    name: 'lillith-lean-amused-v2',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'full', pose: 'lean', emotion: 'amused', angle: 'three-quarter' },
+  },
+  {
+    name: 'badge',
+    family: 'props',
+    inventory: { framing: 'object' },
+  },
+  {
+    name: 'data-drive',
+    family: 'props',
+    inventory: { framing: 'object' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.

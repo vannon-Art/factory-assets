@@ -149,6 +149,11 @@
             "angles": [
               {
                 "angle": "front",
+                "path": "cutouts/vannon-close-angry-v2.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "front",
                 "path": "cutouts/vannon-close-angry.png",
                 "nameAngle": null
               }
@@ -639,8 +644,8 @@
       }
     },
     "full": {
-      "filledCells": 11,
-      "emptyCells": 106,
+      "filledCells": 12,
+      "emptyCells": 105,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -736,8 +741,14 @@
             ]
           },
           "defensive": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-stand-defensive.png",
+                "nameAngle": null
+              }
+            ]
           },
           "shocked": {
             "filled": true,
@@ -890,6 +901,11 @@
           "focused": {
             "filled": true,
             "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-walk-focused-v2.png",
+                "nameAngle": null
+              },
               {
                 "angle": "front",
                 "path": "cutouts/vannon-walk-focused.png",
@@ -1226,7 +1242,7 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 7,
+        "front": 8,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1298,7 +1314,7 @@
     },
     "full": {
       "stand": {
-        "front": 6,
+        "front": 7,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1319,7 +1335,7 @@
         "unknown": 0
       },
       "walk": {
-        "front": 2,
+        "front": 3,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1371,13 +1387,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 73,
+    "assets": 76,
     "unfiled": 39,
-    "filledCells": 22,
-    "emptyCells": 212,
+    "filledCells": 23,
+    "emptyCells": 211,
     "totalCombinations": 234,
-    "filledSlots": 23,
-    "emptySlots": 1147,
+    "filledSlots": 24,
+    "emptySlots": 1146,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1474,13 +1490,6 @@
     },
     {
       "framing": "full",
-      "pose": "stand",
-      "missingCells": 6,
-      "totalCells": 13,
-      "score": 480
-    },
-    {
-      "framing": "full",
       "pose": "walk",
       "missingCells": 11,
       "totalCells": 13,
@@ -1492,6 +1501,13 @@
       "missingCells": 13,
       "totalCells": 13,
       "score": 416
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
+      "missingCells": 5,
+      "totalCells": 13,
+      "score": 400
     },
     {
       "framing": "close",

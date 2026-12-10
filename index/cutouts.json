@@ -1051,7 +1051,7 @@
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
     "status": "regenerate",
-    "notes": "lillith lean amused, key green, coverage 83.04%, soft edge 1432 px, bbox 0,0 711x1248, FAIL: the wall she leans on is part of the cutout. The left third of the file is opaque grey wall and floor shadow, so pasting it drops a grey slab into a panel. This is a portrait against a plate, not a cutout. Angle is a real three-quarter and the amused face is good, so it is worth re-cutting on a flat plate or re-shooting on green The bleed flag is set because the opaque corner here is the wall running off the left edge, not a body; the corner rule skips the file and the status stays regenerate.",
+    "notes": "lillith lean amused, key green, coverage 83.04%, soft edge 1432 px, bbox 0,0 711x1248, FAIL: the wall she leans on is part of the cutout. The left third of the file is opaque grey wall and floor shadow, so pasting it drops a grey slab into a panel. This is a portrait against a plate, not a cutout. Angle is a real three-quarter and the amused face is good, so it is worth re-cutting on a flat plate or re-shooting on green The bleed flag is set because the opaque corner here is the wall running off the left edge, not a body; the corner rule skips the file and the status stays regenerate. Superseded 2026-12-10 by cutouts/lillith-lean-amused-v2.png. The baked wall could not be keyed off without cutting her coat, so the scene was re-rendered with no wall in frame.",
     "hasText": false,
     "character": "lillith",
     "pose": "lean",
@@ -1065,7 +1065,8 @@
       "transparentPixels": 151353,
       "cornersTransparent": false
     },
-    "cornerRule": "bleed"
+    "cornerRule": "bleed",
+    "supersededBy": "cutouts/lillith-lean-amused-v2.png"
   },
   {
     "path": "cutouts/lillith-lean-smirk.png",
@@ -2190,7 +2191,7 @@
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
     "status": "regenerate",
-    "notes": "vannon close stand angry, key green, coverage 69.23%, soft edge 2278 px, bbox 0,27 832x1221. The anger is right: brows down, jaw set, amber eyes narrowed. The face is not. There is drawn stubble hatched over the jaw, chin and upper lip, and no other Vannon file in the store has any. Two close-ups of the same man in one scene would show a clean chin in one panel and a beard in the next, so the file fails on identity drift, not on acting.",
+    "notes": "vannon close stand angry, key green, coverage 69.23%, soft edge 2278 px, bbox 0,27 832x1221. The anger is right: brows down, jaw set, amber eyes narrowed. The face is not. There is drawn stubble hatched over the jaw, chin and upper lip, and no other Vannon file in the store has any. Two close-ups of the same man in one scene would show a clean chin in one panel and a beard in the next, so the file fails on identity drift, not on acting. Superseded 2026-12-10 by cutouts/vannon-close-angry-v2.png. The reason given for this entry said no other Vannon file had stubble; that was wrong, cutouts/vannon-close-concerned.png is keep with the same beard. The v2 render keeps the acting and the beard.",
     "hasText": false,
     "character": "vannon",
     "pose": "stand",
@@ -2204,7 +2205,8 @@
       "cornersTransparent": false
     },
     "framing": "close",
-    "cornerRule": "bleed"
+    "cornerRule": "bleed",
+    "supersededBy": "cutouts/vannon-close-angry-v2.png"
   },
   {
     "path": "cutouts/vannon-close-challenged.png",
@@ -2801,7 +2803,7 @@
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
     "status": "regenerate",
-    "notes": "vannon walk focused, key green, coverage 51.12%, soft edge 2607 px, bbox 227,52 393x1160, FAIL: two opaque parts. An ahoge rises from his hair and its tip is cut at the top edge, leaving a detached 34 px piece at 177,4. The pose is right and the hands are empty, so this is a key and crop problem, not a re-shoot. Re-key with a wider top margin. All four corners transparent",
+    "notes": "vannon walk focused, key green, coverage 51.12%, soft edge 2607 px, bbox 227,52 393x1160, FAIL: two opaque parts. An ahoge rises from his hair and its tip is cut at the top edge, leaving a detached 34 px piece at 177,4. The pose is right and the hands are empty, so this is a key and crop problem, not a re-shoot. Re-key with a wider top margin. All four corners transparent Superseded 2026-12-10 by cutouts/vannon-walk-focused-v2.png. Re-keying here never could have worked: the hair strand was too thin for the alpha ramp, so the file was replaced by a render with flat short hair that keys as one part.",
     "hasText": false,
     "character": "vannon",
     "pose": "walk",
@@ -2814,7 +2816,8 @@
       "transparentPixels": 228925,
       "cornersTransparent": true
     },
-    "framing": "full"
+    "framing": "full",
+    "supersededBy": "cutouts/vannon-walk-focused-v2.png"
   },
   {
     "path": "cutouts/vannon-walk-neutral.png",
@@ -7987,5 +7990,163 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
+  },
+  {
+    "path": "cutouts/vannon-close-angry-v2.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1230,
+    "canvas": "own",
+    "bytes": 932194,
+    "sha256": "08fc4bfd4c7ad7e7ea60c428263b1935e0555ceb00e18972888248c87291478e",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon close stand angry, key green, coverage 70.27%, soft edge 2559 px, bbox 0,22 832x1226. Brows hard down, amber eyes narrowed, jaw set. Angry is right. The stubble is here too, and the correction matters: cutouts/vannon-close-concerned.png is keep and in use with the same beard, so the beard is this batch of Vannon and not a defect I can single out. My earlier note on vannon-close-angry said no other Vannon file has stubble. That was wrong.",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "angry",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 304237,
+      "cornersTransparent": false
+    },
+    "framing": "close",
+    "cornerRule": "bleed"
+  },
+  {
+    "path": "cutouts/vannon-stand-defensive.png",
+    "kind": "cutout",
+    "width": 476,
+    "height": 1201,
+    "canvas": "own",
+    "bytes": 404066,
+    "sha256": "385495e16a198d0fff9d637b59c60a1145d99a1e27f103b11418119b3a5e65f0",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon full stand defensive, key green, coverage 45.33%, soft edge 3467 px, bbox 140,31 468x1193. One palm up at chest height, weight back, chin down. Reads as a refusal. Same beard and headphones as the rest of the batch. Fault: the left hand has a dark smudge where fingers fused, about 25 px wide, visible only at 2x zoom.",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "defensive",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 312560,
+      "cornersTransparent": true
+    },
+    "framing": "full"
+  },
+  {
+    "path": "cutouts/vannon-walk-focused-v2.png",
+    "kind": "cutout",
+    "width": 380,
+    "height": 1150,
+    "canvas": "own",
+    "bytes": 407805,
+    "sha256": "6af4ffe3f737974c1f13bbf64b716913d088c7a6b583a6e7dc1a9e86be10cf12",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon full walk focused, key green, coverage 53.46%, soft edge 3071 px, bbox 238,69 372x1142. Flat short hair as a closed mass: ONE opaque part, no strand piece. The hair fix that the prompt asked for worked, and this is the first Vannon walk that keys cleanly. Mid-stride, hands empty, eyes forward.",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "walk",
+    "emotion": "focused",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 203397,
+      "cornersTransparent": true
+    },
+    "framing": "full"
+  },
+  {
+    "path": "cutouts/vex-command-challenged.png",
+    "kind": "cutout",
+    "width": 511,
+    "height": 1194,
+    "canvas": "own",
+    "bytes": 432150,
+    "sha256": "db218eced8a355ffacb7260d01dae46aec9bf8f92a0a842d33561b58ec8c8b25",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vex full command challenged, key green, coverage 53.98%, soft edge 2385 px, bbox 125,42 503x1186. Arm out, finger pointing at the viewer, smirk, brows level. Reads commanding and challenged at once. Outfit lock holds: grey coat with red piping, red shirt, belt. Fault: his other hand is a dark blob with no finger separation.",
+    "hasText": false,
+    "character": "vex",
+    "pose": "command",
+    "emotion": "challenged",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 280803,
+      "cornersTransparent": true
+    },
+    "framing": "full"
+  },
+  {
+    "path": "cutouts/vex-close-defensive-tq.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1171,
+    "canvas": "own",
+    "bytes": 789365,
+    "sha256": "136637701f19bc757617c0e57b2538dbd9a55afe5476929d3341835d5e635da1",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vex close stand defensive, key green, coverage 66.19%, soft edge 1707 px, bbox 0,81 832x1167. Three-quarter head turn, palm up toward the viewer, half smile. The hand says hold off; the mouth says he is not worried. Reads dismissive more than scared, which fits a defensive beat but not a panicked one.",
+    "hasText": false,
+    "character": "vex",
+    "pose": "stand",
+    "emotion": "defensive",
+    "angle": "three-quarter",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 329442,
+      "cornersTransparent": false
+    },
+    "framing": "close",
+    "cornerRule": "bleed"
+  },
+  {
+    "path": "cutouts/lillith-lean-amused-v2.png",
+    "kind": "cutout",
+    "width": 556,
+    "height": 1215,
+    "canvas": "own",
+    "bytes": 589265,
+    "sha256": "1eb0b5ce4d39358ed0ed88a2ed83f9d8734546b52fef2c52972c2f82e8f1d285",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith full lean amused, key green, coverage 58.48%, soft edge 2322 px, bbox 156,37 548x1211. No wall, no furniture, one opaque part. If the wall had been in the frame it would be in this file, so the prompt fixed the cause. Hand on hip, weight back, closed smile: amused. Costume holds, chain and purple trim.",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "lean",
+    "emotion": "amused",
+    "angle": "three-quarter",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 280461,
+      "cornersTransparent": true
+    },
+    "framing": "full"
   }
 ]
