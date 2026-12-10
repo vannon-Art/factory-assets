@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updated": "2026-12-10",
+  "roots": ["cast", "backgrounds", "props", "fx", "palettes", "fonts", "references"],
+  "fields": {
+    "path": "repo relative path",
+    "kind": "cutout | plate | mask | prop | fx | palette | font | reference",
+    "width": "pixels",
+    "height": "pixels",
+    "bytes": "file size on disk",
+    "sha256": "hash of the file as committed",
+    "license": "SPDX id or internal",
+    "origin": "what produced it: tool, prompt id, source sheet, or hand drawn",
+    "supersededBy": "path of the newer variant, or null"
+  },
+  "assets": []
+}
