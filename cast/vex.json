@@ -1106,7 +1106,7 @@
     },
     "full": {
       "stand": {
-        "front": 1,
+        "front": 2,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1179,8 +1179,8 @@
   },
   "counts": {
     "unframed": 0,
-    "assets": 1,
-    "unfiled": 1,
+    "assets": 2,
+    "unfiled": 2,
     "filledCells": 0,
     "emptyCells": 234,
     "totalCombinations": 234,
@@ -1389,6 +1389,12 @@
     }
   ],
   "unfiled": [
+    {
+      "path": "cutouts/vex-stand-cold-v2.png",
+      "reasons": [
+        "emotion unknown"
+      ]
+    },
     {
       "path": "cutouts/vex-stand-cold.png",
       "reasons": [

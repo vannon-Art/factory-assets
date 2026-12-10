@@ -130,6 +130,32 @@
     }
   },
   {
+    "path": "cutouts/lhytaria-stand-challenged.png",
+    "kind": "cutout",
+    "width": 711,
+    "height": 1216,
+    "canvas": "own",
+    "bytes": 481898,
+    "sha256": "bf0906a90710fb215621c8724bf3e455e00a18113cacbfd94becd22d55551251",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria stand challenged, key green, coverage 35.95%, soft edge 3740 px, bbox 64,36 703x1212, none",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "challenged",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 553755,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lhytaria-stand-embarrassed.png",
     "kind": "cutout",
     "width": 431,
@@ -334,6 +360,32 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 310257,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lillith-stand-challenged.png",
+    "kind": "cutout",
+    "width": 754,
+    "height": 1186,
+    "canvas": "own",
+    "bytes": 592320,
+    "sha256": "d49bbb70da772071895368c1a62299b0f0608e3c81f23c548a6a77cf930de771",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith stand challenged, key green, coverage 38.52%, soft edge 3171 px, bbox 41,66 746x1182, none",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "challenged",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 549775,
       "cornersTransparent": true
     }
   },
@@ -546,6 +598,32 @@
     }
   },
   {
+    "path": "cutouts/shinon-stand-challenged-orange.png",
+    "kind": "cutout",
+    "width": 732,
+    "height": 1220,
+    "canvas": "own",
+    "bytes": 452534,
+    "sha256": "655689efdcb27482498ed6f6d75865814c6accc1bd6e45eba91bb9fa415b7a1d",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma orange keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "shinon stand challenged, key orange, coverage 30.28%, soft edge 4660 px, bbox 57,32 724x1216, regenerate: four detached 1-2 px orange slivers survive along the hair and the left thigh, the orange key leaks where strands meet the backdrop",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "challenged",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 622658,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/shinon-stand-embarrassed.png",
     "kind": "cutout",
     "width": 403,
@@ -754,6 +832,32 @@
     }
   },
   {
+    "path": "cutouts/vannon-stand-challenged.png",
+    "kind": "cutout",
+    "width": 724,
+    "height": 1180,
+    "canvas": "own",
+    "bytes": 452815,
+    "sha256": "5edb8c1c7ff861a7130f6116a6bcd7498d49fa7584ba96c0981271741c0c9709",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon stand challenged, key green, coverage 31.00%, soft edge 3742 px, bbox 62,42 716x1172, none",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "challenged",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 589442,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/vannon-stand-embarrassed.png",
     "kind": "cutout",
     "width": 383,
@@ -858,6 +962,32 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/vex-stand-cold-v2.png",
+    "kind": "cutout",
+    "width": 382,
+    "height": 1188,
+    "canvas": "own",
+    "bytes": 323423,
+    "sha256": "741cc945f3ae69ddee312f58687b238d41481d69f0e107afba1819838f249f6d",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vex stand, key green, coverage 59.82%, soft edge 2071 px, bbox 229,40 374x1180, none; clean ground line, no debris. Emotion unknown: cold is not a matrix emotion",
+    "hasText": false,
+    "character": "vex",
+    "pose": "stand",
+    "emotion": "unknown",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 182347,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/vex-stand-cold.png",
     "kind": "cutout",
     "width": 393,
@@ -868,7 +998,7 @@
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
     "status": "regenerate",
-    "notes": "vex stand, coverage 53.12%, soft edge 3505 px, bbox 240,58 385x1147, regenerate: three detached specks of 43-59 px float beside the shoes (ground shadow fragments), silhouette otherwise clean. Name says cold, the matrix has no such emotion, so emotion is unknown",
+    "notes": "vex stand, coverage 53.12%, soft edge 3505 px, bbox 240,58 385x1147, regenerate: three detached specks of 43-59 px float beside the shoes (ground shadow fragments), silhouette otherwise clean. Name says cold, the matrix has no such emotion, so emotion is unknown Superseded by cutouts/vex-stand-cold-v2.png: detached ground shadow fragments beside the shoes.",
     "hasText": false,
     "character": "vex",
     "pose": "stand",
@@ -881,7 +1011,8 @@
       "hasAlpha": true,
       "transparentPixels": 212818,
       "cornersTransparent": true
-    }
+    },
+    "supersededBy": "cutouts/vex-stand-cold-v2.png"
   },
   {
     "path": "cutouts/tpl-lhytaria-critical-standard-close-a.png",

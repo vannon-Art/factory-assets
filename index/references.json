@@ -191,6 +191,19 @@
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-afraid.png."
   },
   {
+    "path": "references/lhytaria-stand-challenged.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 72423,
+    "sha256": "3f2e51f073a98645d73f625cc50c903ecdc2821e21ebe7eee44baea37c42df0d",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/5b23a51d-1c17-4a10-a35d-12d8933f8bda.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch challenged 1, key green"
+  },
+  {
     "path": "references/lhytaria-stand-embarrassed.jpg",
     "kind": "reference",
     "width": 832,
@@ -302,6 +315,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/cdff376e-c1e0-4caf-be36-dcc2fbe865fa.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-afraid.png."
+  },
+  {
+    "path": "references/lillith-stand-challenged.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 77857,
+    "sha256": "d32206b87d44fb7373c94da885b0858d3436302b4368caf17a481c36b8725f0c",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/0d404133-2676-4d30-a8f8-00bd9b1107db.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch challenged 1, key green"
   },
   {
     "path": "references/lillith-stand-embarrassed.jpg",
@@ -416,6 +442,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/e7abc9eb-3727-4eaa-ac4c-824b13adc704.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/shinon-stand-afraid.png."
+  },
+  {
+    "path": "references/shinon-stand-challenged-orange.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 69782,
+    "sha256": "9450dd30d6bebc9788365d9039f741179a587fbb21acfed682b799025cc8bdef",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/f48dc286-1efe-47fd-b6de-ead88894a3e9.jpg",
+    "status": "keep",
+    "notes": "chroma orange (#ff7a00) source for the keyer, batch challenged 1, key orange"
   },
   {
     "path": "references/shinon-stand-embarrassed.jpg",
@@ -543,6 +582,19 @@
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/vannon-stand-afraid.png."
   },
   {
+    "path": "references/vannon-stand-challenged.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 68233,
+    "sha256": "4c40e2925cb6b660f0c4495c2156276d1fdd6c98d4d08031293e857c4e31a7f8",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/c35f0c6b-e43b-455f-a44a-10d93ff4a98b.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch challenged 1, key green"
+  },
+  {
     "path": "references/vannon-stand-embarrassed.jpg",
     "kind": "reference",
     "width": 832,
@@ -592,6 +644,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/vannon-stand-wary.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/vannon-stand-wary.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/vex-stand-cold-v2.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 56052,
+    "sha256": "af5de8582c582358e2014f57359f8da7648d8c30655a54f58be4f48bfa3ec189",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/b219c709-6d36-4e6f-9114-e6554a831929.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch challenged 1, key green, retry with a clean ground line"
   },
   {
     "path": "references/vex-stand-cold.jpg",

@@ -538,8 +538,8 @@
       }
     },
     "full": {
-      "filledCells": 5,
-      "emptyCells": 112,
+      "filledCells": 6,
+      "emptyCells": 111,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -570,8 +570,14 @@
             "angles": []
           },
           "challenged": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lillith-stand-challenged.png",
+                "nameAngle": null
+              }
+            ]
           },
           "concerned": {
             "filled": false,
@@ -1136,7 +1142,7 @@
     },
     "full": {
       "stand": {
-        "front": 4,
+        "front": 5,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1209,13 +1215,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 56,
+    "assets": 57,
     "unfiled": 51,
-    "filledCells": 5,
-    "emptyCells": 229,
+    "filledCells": 6,
+    "emptyCells": 228,
     "totalCombinations": 234,
-    "filledSlots": 5,
-    "emptySlots": 1165,
+    "filledSlots": 6,
+    "emptySlots": 1164,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1290,18 +1296,18 @@
       "score": 728
     },
     {
-      "framing": "full",
-      "pose": "stand",
-      "missingCells": 9,
-      "totalCells": 13,
-      "score": 720
-    },
-    {
       "framing": "close",
       "pose": "walk",
       "missingCells": 13,
       "totalCells": 13,
       "score": 650
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
+      "missingCells": 8,
+      "totalCells": 13,
+      "score": 640
     },
     {
       "framing": "full",
