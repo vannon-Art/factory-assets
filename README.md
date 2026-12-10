@@ -1,42 +1,37 @@
 # factory-assets
 
-Private store for every cutout and image asset of the Webkit-Factory manhwa pipeline.
-The code stays in `vannon-Art/Webkit-Factory`. Assets live here, sorted, once, forever.
+Private store for every image asset of the Webkit-Factory manhwa pipeline.
 
-## Why this repo exists
+**This README is generated. Do not edit it by hand. Run `npm run assets:gallery`.**
+It is the visual check: every asset appears once, grouped, so you can see what holds the style and what does not. Assets that fail the consistency check are listed under `Regenerate`.
 
-Webkit-Factory is a code repo. Every PNG committed there makes a clone slower and every diff unreadable. This repo holds the binaries. The code repo holds the rule for reading them.
+## Flat on purpose
 
-## Structure
+One level. Everything findable by name, nothing hidden in deep folders.
 
 ```
-cast/            character cutouts, one folder per character
-  <character>/   <character>-<pose>.png + .masks/ (alpha, hair, rim)
-backgrounds/     scene plates from the background kit
-  <scene>/       scene.json + one folder per view: front, left, back, right
-  <scene>/<view>/ plate.svg, glass.svg, frame.svg, opening.svg, silhouette.svg, reflection.svg
-props/           objects, doors, signs, small set pieces
-fx/              overlays: rain, steam, speed lines, halftone
-palettes/        colour tokens and grades
-fonts/           fonts, only with a licence that allows storing the binary
-references/      contact sheets and source sheets
-inbox/           raw drops, not sorted yet
-licenses/        licence texts and per-asset notes
-index/           assets.json: the one sorted list of everything
+cutouts/       vannon-stand-wary.png, vannon-stand-wary-alpha.png, ...
+backgrounds/   backstreet-front.svg, backstreet-front-panel.svg, ...
+props/         door-service.png, ...
+fx/            rain-heavy.png, ...
+palettes/      night-rain.json, ...
+fonts/         barlow-medium.ttf, ...
+references/    chapter01-contact-sheet.jpg, ...
+index/         one json per family, built into assets.json
+licenses/      notes per asset family
+inbox/         raw drops, not sorted yet
 ```
 
-## Naming
+File name: `<subject>-<variant>[-<view>].<ext>`. Lowercase, ASCII, hyphens.
 
-- Lowercase, hyphens, no spaces, no umlauts, ASCII only.
-- Cutout: `<character>-<pose>.png`
-- Scene view: `<scene>/<view>/plate.svg`
-- Mask: `<scene>/<view>/<mask>.svg` with mask in glass, frame, opening, silhouette, reflection
-- Never rename a file that is referenced by the code without updating `index/assets.json` in the same commit.
+## Commands
 
-## Rules
+```
+npm run assets:index     rebuild index/assets.json from the family indexes
+npm run assets:check     consistency check, exit 1 on any violation
+npm run assets:gallery   rebuild this README plus GALLERY.md from the indexes
+```
 
-1. Every asset is listed in `index/assets.json` with path, size, sha256, licence and origin.
-2. No loose files in the root. Files land in `inbox/` first, get sorted, then get filed.
-3. One asset, one home. If two scenes need the same plate, they reference the same file.
-4. A file over 5 MB needs a note in `licenses/` that says where the original comes from.
-5. Nothing here is generated at runtime. If a build step makes a file, the build step is recorded in the asset entry.
+## The one rule
+
+Consistency. An asset is allowed here when `assets:check` passes for it. The check compares every file with its family: pixel size, alpha, palette distance, naming, hash, index entry. A file that fails is not deleted. It is marked `regenerate` and shown in the `Regenerate` section so a new image can be made against the same slot.
