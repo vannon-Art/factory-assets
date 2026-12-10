@@ -78,6 +78,32 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lhytaria-stand-neutral.png",
+    "kind": "cutout",
+    "width": 327,
+    "height": 1190,
+    "canvas": "own",
+    "bytes": 340457,
+    "sha256": "092a574d29b51b86badd60b9e763009a39eaba43f5c6d04d48ca1260f69220b8",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria stand neutral, coverage 58.55%, soft edge 2520 px, bbox 255,46 319x1182, none: one 1-2 px teal sliver inside the hair gap, invisible at 1:1",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 161304,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lillith-challenge.png",
     "kind": "cutout",
     "width": 681,
@@ -156,6 +182,32 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lillith-stand-neutral.png",
+    "kind": "cutout",
+    "width": 387,
+    "height": 1167,
+    "canvas": "own",
+    "bytes": 437113,
+    "sha256": "2241fa746ae6651702ced0027a36969c62ae647dd1404c4c88697346ed522047",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith stand neutral, coverage 56.99%, soft edge 1813 px, bbox 236,55 379x1159, none",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 194229,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/shinon-close-concerned.png",
     "kind": "cutout",
     "width": 846,
@@ -206,6 +258,32 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
+  },
+  {
+    "path": "cutouts/shinon-stand-neutral.png",
+    "kind": "cutout",
+    "width": 317,
+    "height": 1172,
+    "canvas": "own",
+    "bytes": 325970,
+    "sha256": "4771b791ee16232c42f6c3250d518752a158853fd601a15ed2b0fa0da868ffd3",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "shinon stand neutral, coverage 52.74%, soft edge 3097 px, bbox 267,48 309x1164, thin green rim along the white side strands",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 175587,
+      "cornersTransparent": true
+    }
   },
   {
     "path": "cutouts/shinon-terminal-neutral.png",
@@ -284,6 +362,32 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
+  },
+  {
+    "path": "cutouts/vannon-stand-neutral.png",
+    "kind": "cutout",
+    "width": 359,
+    "height": 1178,
+    "canvas": "own",
+    "bytes": 418380,
+    "sha256": "8d7151347499549c0541f1b9907df8c75162c81b9ca92e959935b8d4161e89a5",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "vannon stand neutral, coverage 55.73%, soft edge 5116 px, bbox 244,52 351x1170, detached shadow specks under the boots (108 islands)",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 187198,
+      "cornersTransparent": true
+    }
   },
   {
     "path": "cutouts/vannon-stand-wary.png",

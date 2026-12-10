@@ -415,14 +415,20 @@
       }
     },
     "full": {
-      "filledCells": 1,
-      "emptyCells": 79,
+      "filledCells": 2,
+      "emptyCells": 78,
       "totalCells": 80,
       "grid": {
         "stand": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-stand-neutral.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": true,
@@ -857,7 +863,7 @@
     },
     "full": {
       "stand": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -923,13 +929,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 51,
+    "assets": 52,
     "unfiled": 39,
-    "filledCells": 2,
-    "emptyCells": 158,
+    "filledCells": 3,
+    "emptyCells": 157,
     "totalCombinations": 160,
-    "filledSlots": 2,
-    "emptySlots": 798,
+    "filledSlots": 3,
+    "emptySlots": 797,
     "totalSlots": 800
   },
   "gaps": [
@@ -946,13 +952,6 @@
       "missingCells": 10,
       "totalCells": 10,
       "score": 900
-    },
-    {
-      "framing": "full",
-      "pose": "stand",
-      "missingCells": 9,
-      "totalCells": 10,
-      "score": 720
     },
     {
       "framing": "full",
@@ -974,6 +973,13 @@
       "missingCells": 10,
       "totalCells": 10,
       "score": 700
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
+      "missingCells": 8,
+      "totalCells": 10,
+      "score": 640
     },
     {
       "framing": "close",
@@ -1097,13 +1103,6 @@
       "score": 8000
     },
     {
-      "framing": "full",
-      "pose": "stand",
-      "emotion": "neutral",
-      "angle": "front",
-      "score": 8000
-    },
-    {
       "framing": "close",
       "pose": "desk",
       "emotion": "skeptical",
@@ -1114,6 +1113,13 @@
       "framing": "close",
       "pose": "desk",
       "emotion": "challenged",
+      "angle": "front",
+      "score": 7200
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
+      "emotion": "focused",
       "angle": "front",
       "score": 7200
     }

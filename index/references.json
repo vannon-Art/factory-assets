@@ -13,6 +13,84 @@
     "canvas": "own"
   },
   {
+    "path": "references/extra-cat-stray.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 123294,
+    "sha256": "b4fccc9d776b964ce9aaeda3fbfecc961b8bad3e28d7910f8282ccaa7ad875c2",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/61578452-2319-4001-9991-06534c3d4d12.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to extras/extra-cat-stray.png."
+  },
+  {
+    "path": "references/extra-courier-phone.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 67474,
+    "sha256": "92eb5098611e086818ef20643ace9e0cb3df8e1d3474f2bc24e3aff3ee41b3aa",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/1762b6d2-a398-4598-9a7a-9be7b360f992.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to extras/extra-courier-phone.png."
+  },
+  {
+    "path": "references/extra-guard-cap.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 60486,
+    "sha256": "54b04e2923a8ac8242bcb8654bac1f4e4e90f03b729698d9d0b0fb76e0eb9628",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/aaebca1d-f765-4700-bc53-c3d85f0058e3.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to extras/extra-guard-cap.png."
+  },
+  {
+    "path": "references/extra-oldman-cane.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 72131,
+    "sha256": "578da0e66a8b38b3fd7db4480959e4a595d4981ae81975013de9d1f01ae7c5c5",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/e1ba258e-ae3d-4bb9-ac61-dfaca1fe2e4a.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to extras/extra-oldman-cane.png."
+  },
+  {
+    "path": "references/extra-salaryman-umbrella.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 73801,
+    "sha256": "8cb3086989118d4da444093b97da5d17f43ddc4047fa948df73b40db6421df87",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/7501e37d-4e92-43ec-817e-f17a217d5863.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to extras/extra-salaryman-umbrella.png."
+  },
+  {
+    "path": "references/extra-woman-jacket.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 60749,
+    "sha256": "cef201fbc1d588ade159734a193d599411c03dd7b0c5f2159176a35c2bedc5ac",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/09f74ad1-2eed-47b9-be81-e5889d8bc533.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to extras/extra-woman-jacket.png."
+  },
+  {
     "path": "references/lhytaria-arms-crossed-raw.jpg",
     "kind": "reference",
     "width": 880,
@@ -59,6 +137,19 @@
     "origin": "Webkit-Factory assets/portraits/lhytaria.jpg (copied as-is on 2026-12-10). Freebuff generate_image, 2026-12-08. Long dark navy hair with violet highlights, violet eyes, black editor suit, stylus. Prompt in references/sources.json.",
     "status": "keep",
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
+  },
+  {
+    "path": "references/lhytaria-stand-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 55355,
+    "sha256": "a6f83adee07c1246ad4c1d30952c97b310fd10943048f9b0086dd2321ecae30b",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/e1a445fc-2fd2-4ec4-b61c-2a7b02dcbc05.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/lhytaria-stand-neutral.png."
   },
   {
     "path": "references/lillith-challenge-raw.jpg",
@@ -109,6 +200,19 @@
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
   },
   {
+    "path": "references/lillith-stand-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 61330,
+    "sha256": "b38d11a4994a33c6a18644ed65d6239ad652e0427e399b97d85f8f53962f1a42",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/22960adb-8042-4380-ad9b-e4c26788b728.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/lillith-stand-neutral.png."
+  },
+  {
     "path": "references/shinon-close-concerned-raw.jpg",
     "kind": "reference",
     "width": 880,
@@ -143,6 +247,19 @@
     "origin": "Webkit-Factory assets/portraits/shinon.jpg (copied as-is on 2026-12-10). Freebuff generate_image, 2026-12-08. Silver-white hair in a high bun, ice-blue eyes, black high-collar tactical suit, cyan holo panels. Prompt in references/sources.json.",
     "status": "keep",
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
+  },
+  {
+    "path": "references/shinon-stand-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 59409,
+    "sha256": "9d7b0f0b62ebc7f8956f710178153b18049b0de23166e7124ff844bf4f9a8801",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/d7034549-1681-4a92-855c-2389f9992a4e.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/shinon-stand-neutral.png."
   },
   {
     "path": "references/shinon-terminal-neutral-raw.jpg",
@@ -203,6 +320,19 @@
     "origin": "Webkit-Factory assets/portraits/vannon.jpg (copied as-is on 2026-12-10). Freebuff generate_image, 2026-12-08. Young developer, messy dark brown hair, amber eyes, stubble, black over-ear headphones, brown techwear jacket. Prompt in references/sources.json.",
     "status": "keep",
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
+  },
+  {
+    "path": "references/vannon-stand-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 61702,
+    "sha256": "50d5ac5c0855d533886e319d4ffbc066b9863653230c15081a90aff89a1d8b28",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/0db5a956-0180-48fc-99c9-4d154fa57a1b.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/vannon-stand-neutral.png."
   },
   {
     "path": "references/vannon-stand-wary-raw.jpg",

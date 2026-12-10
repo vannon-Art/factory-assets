@@ -11,10 +11,15 @@
 // written by scripts/lib/png.mjs (fixed filter, one IDAT, no timestamp), so two
 // runs on the same input write byte-identical files.
 //
-// Usage: node scripts/key.mjs [--in inbox] [--out extras] [--margin 4]
+// The sources are the committed raws in references/, so a fresh clone can run
+// this without any download. Two targets: the bystander family goes to extras/,
+// the canon cast goes to cutouts/ with its inventory filled from what the shot
+// proves (front view, full body, camera gaze).
+//
+// Usage: node scripts/key.mjs [--in references] [--margin 4]
 
-import { mkdirSync, readdirSync, writeFileSync } from 'node:fs';
-import { basename, extname, join, resolve } from 'node:path';
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import sharp from 'sharp';
 import { writePng } from './lib/png.mjs';
@@ -31,15 +36,34 @@ export const DESPILL_FROM = 0.12;
 
 export const MARGIN = 4;
 
-// The six figures of this family. The role travels with the name so the index
-// note is generated from the same table the keyer used.
-export const FIGURES = [
-  { name: 'extra-salaryman-umbrella', role: 'tired office worker with a closed umbrella' },
-  { name: 'extra-courier-phone', role: 'courier with backpack and phone' },
-  { name: 'extra-guard-cap', role: 'broad security guard with cap' },
-  { name: 'extra-woman-jacket', role: 'young woman, hands in pockets' },
-  { name: 'extra-oldman-cane', role: 'old man with a cane' },
-  { name: 'extra-cat-stray', role: 'wet stray cat' },
+// The canon cast: same keyer, target cutouts/. The inventory is the part of the
+// shot that can be checked by looking: one figure, whole body, facing the
+// camera, eyes to the camera, no lettering, figure on the backdrop edges.
+const CAST_INVENTORY = {
+  pose: 'stand',
+  emotion: 'neutral',
+  angle: 'front',
+  framing: 'full',
+  gaze: 'camera',
+  hasText: false,
+  emptyBackground: true,
+};
+
+export const SOURCES = [
+  {
+    name: 'extra-salaryman-umbrella',
+    family: 'extras',
+    role: 'tired office worker with a closed umbrella',
+  },
+  { name: 'extra-courier-phone', family: 'extras', role: 'courier with backpack and phone' },
+  { name: 'extra-guard-cap', family: 'extras', role: 'broad security guard with cap' },
+  { name: 'extra-woman-jacket', family: 'extras', role: 'young woman, hands in pockets' },
+  { name: 'extra-oldman-cane', family: 'extras', role: 'old man with a cane' },
+  { name: 'extra-cat-stray', family: 'extras', role: 'wet stray cat' },
+  { name: 'vannon-stand-neutral', family: 'cutouts', character: 'vannon' },
+  { name: 'shinon-stand-neutral', family: 'cutouts', character: 'shinon' },
+  { name: 'lhytaria-stand-neutral', family: 'cutouts', character: 'lhytaria' },
+  { name: 'lillith-stand-neutral', family: 'cutouts', character: 'lillith' },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.
@@ -80,7 +104,6 @@ export function alphaFor(score) {
 // RGBA pixels in, keyed RGBA pixels out, plus the content box before the margin.
 export function keyPixels(input, width, height, { margin = MARGIN } = {}) {
   const out = new Uint8ClampedArray(input.length);
-  let softEdge = 0;
   let minX = width;
   let minY = height;
   let maxX = -1;
@@ -105,7 +128,6 @@ export function keyPixels(input, width, height, { margin = MARGIN } = {}) {
         green = 0;
         blue = 0;
       } else {
-        if (alpha < 255) softEdge += 1;
         if (score > DESPILL_FROM) {
           const cap = Math.max(red, blue);
           if (green > cap) green = cap;
@@ -124,20 +146,20 @@ export function keyPixels(input, width, height, { margin = MARGIN } = {}) {
 
   if (maxX < 0) return { pixels: out, width, height, empty: true, softEdge: 0, box: null };
 
-  const box = {
+  const crop = {
     x: Math.max(0, minX - margin),
     y: Math.max(0, minY - margin),
     width: Math.min(width, maxX + 1 + margin) - Math.max(0, minX - margin),
     height: Math.min(height, maxY + 1 + margin) - Math.max(0, minY - margin),
   };
 
-  const cropped = new Uint8ClampedArray(box.width * box.height * 4);
+  const cropped = new Uint8ClampedArray(crop.width * crop.height * 4);
   let open = 0;
   let soft = 0;
-  for (let y = 0; y < box.height; y += 1) {
-    for (let x = 0; x < box.width; x += 1) {
-      const from = ((y + box.y) * width + (x + box.x)) * 4;
-      const to = (y * box.width + x) * 4;
+  for (let y = 0; y < crop.height; y += 1) {
+    for (let x = 0; x < crop.width; x += 1) {
+      const from = ((y + crop.y) * width + (x + crop.x)) * 4;
+      const to = (y * crop.width + x) * 4;
       cropped[to] = out[from];
       cropped[to + 1] = out[from + 1];
       cropped[to + 2] = out[from + 2];
@@ -149,13 +171,13 @@ export function keyPixels(input, width, height, { margin = MARGIN } = {}) {
 
   return {
     pixels: cropped,
-    width: box.width,
-    height: box.height,
+    width: crop.width,
+    height: crop.height,
     empty: false,
     softEdge: soft,
     box: { x: minX, y: minY, width: maxX - minX + 1, height: maxY - minY + 1 },
-    cropped: box,
-    coverage: (open / (box.width * box.height)) * 100,
+    crop,
+    coverage: (open / (crop.width * crop.height)) * 100,
   };
 }
 
@@ -170,55 +192,60 @@ async function readRgba(file) {
   return { data, width: info.width, height: info.height };
 }
 
+// The exact `new-entry` line for one target, so no index field is typed by hand.
+function entryCommand(row) {
+  const base = `node scripts/new-entry.mjs ${row.family}/${row.name}.png --kind ${
+    row.family === 'cutouts' ? 'cutout' : 'extra'
+  } --origin "Freebuff image model, chroma green keyed by scripts/key.mjs" --notes "${row.notes}" --canvas own --append`;
+  if (row.family === 'extras') {
+    return `${base} --role "${row.role}" --view front --has-text false`;
+  }
+  return `${base} --character ${row.character} --pose ${CAST_INVENTORY.pose} --emotion ${CAST_INVENTORY.emotion} --angle ${CAST_INVENTORY.angle} --framing ${CAST_INVENTORY.framing} --gaze ${CAST_INVENTORY.gaze} --has-text false --empty-background true`;
+}
+
 async function main() {
   const root = resolve(process.argv[2] ?? process.cwd());
-  const inDir = resolve(root, flag('in', 'inbox'));
-  const outDir = resolve(root, flag('out', 'extras'));
+  const inDir = resolve(root, flag('in', 'references'));
   const margin = Number(flag('margin', String(MARGIN)));
-  const present = new Set(readdirSync(inDir).map((file) => file.toLowerCase()));
 
-  const missing = FIGURES.filter((figure) => !present.has(`${figure.name}.jpg`) && !present.has(`${figure.name}.jpeg`));
-  if (missing.length) {
-    console.error(`missing source(s) in ${inDir}: ${missing.map((figure) => `${figure.name}.jpg`).join(', ')}`);
-    process.exit(1);
-  }
-
-  mkdirSync(outDir, { recursive: true });
-  const report = [];
-  for (const figure of FIGURES) {
-    const source = present.has(`${figure.name}.jpg`) ? join(inDir, `${figure.name}.jpg`) : join(inDir, `${figure.name}.jpeg`);
-    const { data, width, height } = await readRgba(source);
-    const keyed = keyPixels(data, width, height, { margin });
-    if (keyed.empty) {
-      console.error(`${figure.name}: every pixel keyed out, nothing to write`);
+  const rows = [];
+  for (const source of SOURCES) {
+    const input = join(inDir, `${source.name}.jpg`);
+    let raw;
+    try {
+      raw = await readRgba(input);
+    } catch (error) {
+      console.error(`missing or unreadable source ${input}: ${error.message}`);
       process.exit(1);
     }
-    const file = join(outDir, `${figure.name}.png`);
-    writeFileSync(file, writePng(keyed.pixels, keyed.width, keyed.height));
-    report.push({
-      name: figure.name,
-      role: figure.role,
-      source: `${width}x${height}`,
+    const keyed = keyPixels(raw.data, raw.width, raw.height, { margin });
+    if (keyed.empty) {
+      console.error(`${source.name}: every pixel keyed out, nothing to write`);
+      process.exit(1);
+    }
+    const dir = join(root, source.family);
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, `${source.name}.png`), writePng(keyed.pixels, keyed.width, keyed.height));
+    const box = `${keyed.box.x},${keyed.box.y} ${keyed.box.width}x${keyed.box.height}`;
+    const lead = source.family === 'extras' ? source.role : `${source.character} stand neutral`;
+    rows.push({
+      ...source,
       width: keyed.width,
       height: keyed.height,
-      box: keyed.box,
       coverage: keyed.coverage,
       softEdge: keyed.softEdge,
+      box,
+      notes: `${lead}, coverage ${keyed.coverage.toFixed(2)}%, soft edge ${keyed.softEdge} px, bbox ${box}, <defect or none>`,
     });
   }
 
-  for (const row of report) {
-    const box = `${row.box.x},${row.box.y} ${row.box.width}x${row.box.height}`;
+  for (const row of rows) {
     console.log(
-      `${row.name.padEnd(26)} ${row.source} -> ${row.width}x${row.height}  coverage ${row.coverage.toFixed(2)}%  bbox ${box}  soft edge ${row.softEdge} px`,
+      `${row.name.padEnd(26)} ${row.family.padEnd(8)} ${row.width}x${row.height}  coverage ${row.coverage.toFixed(2)}%  bbox ${row.box}  soft edge ${row.softEdge} px`,
     );
   }
   console.log('');
-  for (const row of report) {
-    console.log(
-      `node scripts/new-entry.mjs extras/${row.name}.png --kind extra --origin "Freebuff image model, chroma green keyed by scripts/key.mjs" --notes "${row.role}, coverage ${row.coverage.toFixed(2)}%, soft edge ${row.softEdge} px, ${'<defect or none>'}" --role "${row.role}" --view front --has-text false --canvas own --append`,
-    );
-  }
+  for (const row of rows) console.log(entryCommand(row));
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
