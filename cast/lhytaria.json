@@ -45,8 +45,8 @@
   },
   "cells": {
     "close": {
-      "filledCells": 1,
-      "emptyCells": 116,
+      "filledCells": 3,
+      "emptyCells": 114,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -61,12 +61,24 @@
             ]
           },
           "wary": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-close-wary.png",
+                "nameAngle": null
+              }
+            ]
           },
           "focused": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-close-focused.png",
+                "nameAngle": null
+              }
+            ]
           },
           "skeptical": {
             "filled": false,
@@ -1082,7 +1094,7 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 1,
+        "front": 3,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1227,23 +1239,16 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 59,
+    "assets": 61,
     "unfiled": 51,
-    "filledCells": 8,
-    "emptyCells": 226,
+    "filledCells": 10,
+    "emptyCells": 224,
     "totalCombinations": 234,
-    "filledSlots": 8,
-    "emptySlots": 1162,
+    "filledSlots": 10,
+    "emptySlots": 1160,
     "totalSlots": 1170
   },
   "gaps": [
-    {
-      "framing": "close",
-      "pose": "stand",
-      "missingCells": 12,
-      "totalCells": 13,
-      "score": 1200
-    },
     {
       "framing": "close",
       "pose": "desk",
@@ -1257,6 +1262,13 @@
       "missingCells": 13,
       "totalCells": 13,
       "score": 1040
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "missingCells": 10,
+      "totalCells": 13,
+      "score": 1000
     },
     {
       "framing": "full",
@@ -1367,20 +1379,6 @@
   "wanted": [
     {
       "framing": "close",
-      "pose": "stand",
-      "emotion": "wary",
-      "angle": "front",
-      "score": 9000
-    },
-    {
-      "framing": "close",
-      "pose": "stand",
-      "emotion": "focused",
-      "angle": "front",
-      "score": 9000
-    },
-    {
-      "framing": "close",
       "pose": "desk",
       "emotion": "neutral",
       "angle": "front",
@@ -1432,6 +1430,20 @@
       "framing": "close",
       "pose": "desk",
       "emotion": "challenged",
+      "angle": "front",
+      "score": 7200
+    },
+    {
+      "framing": "close",
+      "pose": "hero",
+      "emotion": "wary",
+      "angle": "front",
+      "score": 7200
+    },
+    {
+      "framing": "close",
+      "pose": "hero",
+      "emotion": "focused",
       "angle": "front",
       "score": 7200
     }

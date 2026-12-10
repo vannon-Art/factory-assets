@@ -26,6 +26,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lhytaria-close-focused.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1182,
+    "canvas": "own",
+    "bytes": 816979,
+    "sha256": "d8cc78331f1663ffce6623cd9a32a88e6434b356d83a117a5355a8e358bc6a8c",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma  keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria close focused, key green, coverage 73.50%, soft edge 3042 px, bbox 0,70 832x1178, none; bust bleeds off the frame edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "focused",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 260565,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/lhytaria-close-neutral.png",
     "kind": "cutout",
     "width": 832,
@@ -77,6 +104,33 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
+  },
+  {
+    "path": "cutouts/lhytaria-close-wary.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1197,
+    "canvas": "own",
+    "bytes": 946780,
+    "sha256": "5cc6a6abb8ee56bbc933192d76a8d26fc1d6e32ae8719f3b6498d1689d1c6ccb",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma  keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria close wary, key green, coverage 75.68%, soft edge 1353 px, bbox 0,55 832x1193, none; bust bleeds off the frame edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "wary",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 242218,
+      "cornersTransparent": false
+    }
   },
   {
     "path": "cutouts/lhytaria-edit-focused.png",
@@ -339,6 +393,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lillith-close-focused.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1204,
+    "canvas": "own",
+    "bytes": 1044022,
+    "sha256": "41ee7100fa5153f68a0c19b0a772fb663ab7058acb0735922f8b68b480a04898",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma  keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith close focused, key green, coverage 76.08%, soft edge 1313 px, bbox 0,48 832x1200, none; bust bleeds off the frame edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "focused",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 239663,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/lillith-close-neutral.png",
     "kind": "cutout",
     "width": 832,
@@ -362,6 +443,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 258302,
+      "cornersTransparent": false
+    }
+  },
+  {
+    "path": "cutouts/lillith-close-wary.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1196,
+    "canvas": "own",
+    "bytes": 994383,
+    "sha256": "d2434196f78a92adf5e81c685dc39251ae1cb6f5dcc4f267259bab497b3fb2f3",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma  keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith close wary, key green, coverage 73.14%, soft edge 1560 px, bbox 0,56 832x1192, none; bust bleeds off the frame edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "wary",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 267319,
       "cornersTransparent": false
     }
   },
@@ -626,6 +734,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/shinon-close-focused-red.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1236,
+    "canvas": "own",
+    "bytes": 608620,
+    "sha256": "f84f4dd0bec55c486b26d26a32483e43e009e57aaf700758b658dc99a90276bf",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma  keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "shinon close focused, key red, coverage 60.67%, soft edge 4961 px, bbox 0,16 832x1232, regenerate: ten detached fragments, largest 50 px of 12x16 at 194,532, then 36 px, 29 px and 26 px, all hair strands severed by the red backdrop despite the solid hair mass prompt. Bust bleeds off the frame edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "focused",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 404424,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/shinon-close-neutral-red.png",
     "kind": "cutout",
     "width": 832,
@@ -649,6 +784,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 391885,
+      "cornersTransparent": false
+    }
+  },
+  {
+    "path": "cutouts/shinon-close-wary-red.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1214,
+    "canvas": "own",
+    "bytes": 720579,
+    "sha256": "b41bc0ea06a571e636bcbd6b3dfe0e772bcbcd325da86a2d45256bff96ddbf7f",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma  keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "shinon close wary, key red, coverage 62.75%, soft edge 8328 px, bbox 0,38 832x1210, regenerate: the red key cuts into the jaw shadow and leaves a mottled semi-transparent band across the neck (1670 red-dominant pixels in 244,564 423x334); the raw neck is clean, so this is the key, not the shot; hair mass itself is solid, no flyaways. Bust bleeds off the frame edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "wary",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 376278,
       "cornersTransparent": false
     }
   },
@@ -1048,6 +1210,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/vannon-close-focused.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1217,
+    "canvas": "own",
+    "bytes": 883941,
+    "sha256": "ceb5d34eb5fe4a29b64511285268bb1d3f820997ce28038bfae55ccd6b9afbd9",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma  keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon close focused, key green, coverage 68.34%, soft edge 2557 px, bbox 0,35 832x1213, none; bust bleeds off the frame edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "focused",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 320584,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/vannon-close-neutral.png",
     "kind": "cutout",
     "width": 832,
@@ -1071,6 +1260,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 342053,
+      "cornersTransparent": false
+    }
+  },
+  {
+    "path": "cutouts/vannon-close-wary.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1193,
+    "canvas": "own",
+    "bytes": 855302,
+    "sha256": "a18bb190b726d823865170d4f25d7190381f1192d988c995b826b317cfe567f2",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma  keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon close wary, key green, coverage 68.52%, soft edge 4027 px, bbox 0,59 832x1189, none; bust bleeds off the frame edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "wary",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 312477,
       "cornersTransparent": false
     }
   },
