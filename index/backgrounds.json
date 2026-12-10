@@ -189,7 +189,7 @@
       "notes": "scene robot-rain, weather night, rain. A broken white servo robot slumped against a rolling shutter under a red lamp, wet street mirroring it. The robot is painted into the plate, so it is not a reusable cutout."
     },
     {
-      "path": "backgrounds/rooftop-night.jpg",
+      "path": "backgrounds/rooftop-night-dusk-legacy.jpg",
       "kind": "background",
       "width": 832,
       "height": 1248,
@@ -198,8 +198,22 @@
       "sha256": "3f87c2ea93a89b2d4d7164bc2c3456509478828e23af3e21f2e0b59fc4e31041",
       "license": "internal",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
-      "status": "regenerate",
-      "notes": "scene rooftop, weather night as briefed, but the sky is a pink-to-violet dusk with a lit skyline, so the plate reads dusk, not night. Regenerate for a true night sky. Otherwise a clean rooftop: antenna mast, low parapet, ducts, lit skylight."
+      "status": "keep",
+      "notes": "Legacy dusk plate: the sky is a pink-to-violet dusk with a lit skyline, so it reads dusk, not night. Kept, not deleted; superseded by backgrounds/rooftop-night.jpg. Otherwise a clean rooftop: antenna mast, low parapet, ducts, lit skylight.",
+      "supersededBy": "backgrounds/rooftop-night.jpg"
+    },
+    {
+      "path": "backgrounds/rooftop-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 67085,
+      "sha256": "51b4e4ae8e8cb1e39a2d4395c0ef99adb0aa92621565c0c42b64971796baf77c",
+      "license": "internal",
+      "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
+      "status": "keep",
+      "notes": "scene rooftop, weather night. replaces the dusk plate, deep night, same anchors"
     },
     {
       "path": "backgrounds/server-room-night.jpg",
