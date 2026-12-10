@@ -55,6 +55,12 @@ export function fxCoverageRange(name) {
   return FX_COVERAGE[name] ?? null;
 }
 
+// The extras family: keyed side characters caught on a flat chroma backdrop and
+// cropped to their own content box. Every file is RGBA, every corner is empty,
+// and the entry must say what the figure is. A role is the one field a reader
+// needs to file the cut-out; without it the entry is unusable.
+export const EXTRA_KIND = 'extra';
+
 // "coverage 8.42%, tileable no, ..." -> 8.42
 export function parseCoverageNote(notes) {
   const match = /coverage\s+(\d+(?:\.\d+)?)\s*%/i.exec(String(notes ?? ''));
@@ -242,6 +248,20 @@ export function audit(root) {
         // inventory value must come from the matrix lists. `unknown` is allowed
         // there and is a gap, not a violation.
         for (const reason of inventoryViolations(entry)) add(rel, reason);
+      }
+      if (entryKind === EXTRA_KIND) {
+        if (info.format !== 'png') {
+          add(rel, `extra is a ${info.format}, not a PNG`);
+        } else if (!info.hasAlpha) {
+          add(rel, 'extra has no alpha channel');
+        } else if (info.colorType !== 6) {
+          add(rel, `extra is not RGBA (PNG colour type ${info.colorType})`);
+        } else if (!info.alpha.cornersTransparent) {
+          add(rel, 'extra corners are not transparent');
+        }
+        if (typeof entry.role !== 'string' || entry.role.trim() === '') {
+          add(rel, 'extra entry has no role');
+        }
       }
       if (entryKind === 'background' && info.format === 'svg' && (info.width === null || info.height === null)) {
         add(rel, 'background SVG has no width/height on the root tag');
