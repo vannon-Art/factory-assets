@@ -26,6 +26,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lhytaria-close-challenged.png",
+    "kind": "cutout",
+    "width": 824,
+    "height": 1196,
+    "canvas": "own",
+    "bytes": 885371,
+    "sha256": "a73c1e4155de3fa287328d0942e5a88ee72940e1ce8064fc6b34d20e62f5fcb5",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria close stand challenged, key green, coverage 73.74%, soft edge 1665 px, bbox 12,56 820x1192, none; half-smile, narrowed eyes, chin up. Bust runs off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "challenged",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 258842,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/lhytaria-close-desk-focused.png",
     "kind": "cutout",
     "width": 832,
@@ -218,28 +245,29 @@
   {
     "path": "cutouts/lhytaria-close-skeptical.png",
     "kind": "cutout",
-    "width": 904,
-    "height": 1182,
-    "bytes": 1180496,
-    "sha256": "7f01f5826dc6821aaeed12fab2c351b3fb9a8c9e137c7b8698c58cd99bdbacde",
+    "width": 832,
+    "height": 1101,
+    "canvas": "own",
+    "bytes": 768878,
+    "sha256": "6537286b615ee8e19eb8de7ed8806bf827f792542dfc95769cdd6353d24c5adf",
     "license": "internal",
-    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/lhytaria-close-skeptical.png (copied as-is on 2026-12-10). Cut there from cast/raw/lhytaria-close-skeptical.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
     "status": "keep",
-    "notes": "alpha measured: 278362 fully transparent px, 9104 semi px, min alpha 0, corners 4/4 transparent.",
+    "notes": "lhytaria close stand skeptical, key green, coverage 75.09%, soft edge 2724 px, bbox 0,151 832x1097, none; one brow up, mouth to one side, wide flat eyes. Reads skeptical and is clearly not her challenged face. Bust runs off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "skeptical",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
     "alpha": {
       "hasAlpha": true,
-      "transparentPixels": 278362,
-      "translucentPixels": 9104,
-      "cornersTransparent": true
-    },
-    "character": "lhytaria",
-    "pose": "unknown",
-    "emotion": "skeptical",
-    "angle": "unknown",
-    "framing": "close",
-    "gaze": "unknown",
-    "hasText": "unknown",
-    "emptyBackground": true
+      "transparentPixels": 228212,
+      "cornersTransparent": false
+    }
   },
   {
     "path": "cutouts/lhytaria-close-wary.png",
@@ -529,6 +557,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lillith-close-challenged.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1215,
+    "canvas": "own",
+    "bytes": 1017602,
+    "sha256": "5117b93f4eb02756faaa0520be008726f6c2f0661c7b7add75fa06aa15a86e74",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith close stand challenged, key green, coverage 78.88%, soft edge 1446 px, bbox 0,37 832x1211, none; half-smile, narrowed eyes, chin up. Bust runs off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "challenged",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 213467,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/lillith-close-desk-focused.png",
     "kind": "cutout",
     "width": 832,
@@ -715,6 +770,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 258302,
+      "cornersTransparent": false
+    }
+  },
+  {
+    "path": "cutouts/lillith-close-skeptical.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1198,
+    "canvas": "own",
+    "bytes": 1060747,
+    "sha256": "ac53ab6fad1c88286620dc62878fae95c8f3a0ec7b3d0820e2fd58a618947f68",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith close stand skeptical, key green, coverage 75.42%, soft edge 1002 px, bbox 0,54 832x1194, none; brow up, flat set mouth, chain necklace. Reads skeptical. Bust runs off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "skeptical",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 245020,
       "cornersTransparent": false
     }
   },
@@ -980,6 +1062,33 @@
     }
   },
   {
+    "path": "cutouts/shinon-close-challenged.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 645797,
+    "sha256": "bd5572293bc2d71b65ee6a267ba2480f030b8ba7ce08f21838bca508217ce91a",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon close stand challenged, key green, coverage 61.27%, soft edge 1658 px, bbox 0,0 832x1248, none; half-smile, narrowed eyes, chin up. The 382 green pixels are the cyan trim. Hair runs off the top edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "challenged",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 402189,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/shinon-close-concerned.png",
     "kind": "cutout",
     "width": 846,
@@ -1192,6 +1301,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 388520,
+      "cornersTransparent": false
+    }
+  },
+  {
+    "path": "cutouts/shinon-close-skeptical.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 659838,
+    "sha256": "6a6fe495efb46c199bc74c80cdb8863a3d67630ea768a4236d55c5ab66060602",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "shinon close stand skeptical, key green, coverage 63.05%, soft edge 1618 px, bbox 0,0 832x1248, FAIL: both brows are pulled down in a scowl and there is no raised brow. The face reads cross, not skeptical, which is the same failure that retired her desk wary. Re-shoot with one brow up and the mouth to one side. The 149 green pixels are the cyan trim. Hair runs off the top edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "skeptical",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 383632,
       "cornersTransparent": false
     }
   },
@@ -1592,6 +1728,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/vannon-close-challenged.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1193,
+    "canvas": "own",
+    "bytes": 957815,
+    "sha256": "a8c8f493f8e41e5556495444be3c0048b533274024ff79b871b724cb6b38ac2d",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon close stand challenged, key green, coverage 69.37%, soft edge 1919 px, bbox 0,59 832x1189, none; half-smile, narrowed eyes, chin up. Reads challenged, and is plainly a different face from his skeptical bust. Bust runs off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "challenged",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 304031,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/vannon-close-defensive.png",
     "kind": "cutout",
     "width": 890,
@@ -1804,6 +1967,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 342053,
+      "cornersTransparent": false
+    }
+  },
+  {
+    "path": "cutouts/vannon-close-skeptical.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1223,
+    "canvas": "own",
+    "bytes": 941461,
+    "sha256": "aa2bbe332fc0fbfd389b6c60be892d2608405cb32407eac2962e6c00ae26ffc0",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon close stand skeptical, key green, coverage 69.16%, soft edge 6338 px, bbox 0,29 832x1219, none; one brow up, mouth pulled to one side. Reads skeptical. Hair is one closed mass and holds as one opaque part, but the spiky edges are the busiest in the set, hence the high soft-edge count. Bust runs off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "skeptical",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 313848,
       "cornersTransparent": false
     }
   },
