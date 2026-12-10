@@ -13,6 +13,7 @@
     "prompt": "node scripts/prompt.mjs",
     "extras:key": "node scripts/key.mjs",
     "fx:build": "node scripts/fx/build.mjs",
+    "compose": "node scripts/compose.mjs",
     "test": "node --test"
   },
   "devDependencies": {

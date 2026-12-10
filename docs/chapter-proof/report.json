@@ -1,0 +1,245 @@
+{
+  "chapter": "Night Shift, Chapter 1: the drop",
+  "script": "docs/chapter-01.json",
+  "pages": 30,
+  "panels": 90,
+  "composedPages": 3,
+  "failedPages": 27,
+  "gaps": [
+    {
+      "page": 1,
+      "panel": 11,
+      "gap": "background backgrounds/vannon-desk-night.jpg"
+    },
+    {
+      "page": 2,
+      "panel": 23,
+      "gap": "prop props/data-drive.png (the store has no props family)"
+    },
+    {
+      "page": 3,
+      "panel": 33,
+      "gap": "cutout shinon/stand/close/skeptical/front"
+    },
+    {
+      "page": 4,
+      "panel": 42,
+      "gap": "cutout lhytaria/stand/close/wary/three-quarter"
+    },
+    {
+      "page": 4,
+      "panel": 43,
+      "gap": "cutout shinon/arms-crossed/close/focused/front"
+    },
+    {
+      "page": 5,
+      "panel": 51,
+      "gap": "cutout vannon/walk/full/focused/front"
+    },
+    {
+      "page": 5,
+      "panel": 52,
+      "gap": "cutout shinon/walk/full/wary/front"
+    },
+    {
+      "page": 6,
+      "panel": 61,
+      "gap": "cutout shinon/stand/close/focused/profile"
+    },
+    {
+      "page": 6,
+      "panel": 62,
+      "gap": "cutout vannon/stand/close/concerned/front"
+    },
+    {
+      "page": 6,
+      "panel": 63,
+      "gap": "cutout shinon/stand/close/focused/three-quarter"
+    },
+    {
+      "page": 7,
+      "panel": 72,
+      "gap": "cutout lhytaria/stand/close/afraid/front"
+    },
+    {
+      "page": 8,
+      "panel": 81,
+      "gap": "cutout vannon/walk/full/focused/front"
+    },
+    {
+      "page": 8,
+      "panel": 83,
+      "gap": "prop props/door-handle.png (the store has no props family)"
+    },
+    {
+      "page": 9,
+      "panel": 92,
+      "gap": "cutout lhytaria/sit/full/focused/front"
+    },
+    {
+      "page": 9,
+      "panel": 93,
+      "gap": "cutout vannon/command/full/focused/front"
+    },
+    {
+      "page": 10,
+      "panel": 101,
+      "gap": "prop props/badge.png (the store has no props family)"
+    },
+    {
+      "page": 11,
+      "panel": 112,
+      "gap": "cutout lhytaria/stand/close/defensive/three-quarter"
+    },
+    {
+      "page": 12,
+      "panel": 122,
+      "gap": "cutout lillith/lean/full/amused/three-quarter"
+    },
+    {
+      "page": 13,
+      "panel": 131,
+      "gap": "cutout lillith/stand/close/defensive/front"
+    },
+    {
+      "page": 14,
+      "panel": 141,
+      "gap": "cutout lhytaria/stand/close/concerned/front"
+    },
+    {
+      "page": 14,
+      "panel": 142,
+      "gap": "cutout shinon/guard/full/wary/front"
+    },
+    {
+      "page": 15,
+      "panel": 151,
+      "gap": "cutout vex/stand/full/neutral/front"
+    },
+    {
+      "page": 15,
+      "panel": 153,
+      "gap": "cutout vex/stand/close/amused/front"
+    },
+    {
+      "page": 16,
+      "panel": 162,
+      "gap": "cutout vex/walk/full/challenged/three-quarter"
+    },
+    {
+      "page": 16,
+      "panel": 163,
+      "gap": "cutout lillith/stand/close/angry/front"
+    },
+    {
+      "page": 17,
+      "panel": 172,
+      "gap": "cutout vex/stand/full/defensive/front"
+    },
+    {
+      "page": 17,
+      "panel": 173,
+      "gap": "cutout shinon/command/full/focused/front"
+    },
+    {
+      "page": 18,
+      "panel": 182,
+      "gap": "cutout lhytaria/desk/close/wary/three-quarter"
+    },
+    {
+      "page": 19,
+      "panel": 191,
+      "gap": "cutout vex/stand/close/challenged/front"
+    },
+    {
+      "page": 19,
+      "panel": 192,
+      "gap": "cutout shinon/stand/close/concerned/front"
+    },
+    {
+      "page": 19,
+      "panel": 193,
+      "gap": "cutout vex/stand/close/amused/front"
+    },
+    {
+      "page": 20,
+      "panel": 201,
+      "gap": "cutout lillith/walk/full/focused/front"
+    },
+    {
+      "page": 20,
+      "panel": 203,
+      "gap": "cutout vex/stand/close/skeptical/front"
+    },
+    {
+      "page": 21,
+      "panel": 211,
+      "gap": "cutout lhytaria/stand/close/focused/profile"
+    },
+    {
+      "page": 21,
+      "panel": 212,
+      "gap": "cutout vannon/stand/close/focused/three-quarter"
+    },
+    {
+      "page": 21,
+      "panel": 213,
+      "gap": "cutout vex/command/full/challenged/front"
+    },
+    {
+      "page": 22,
+      "panel": 222,
+      "gap": "cutout vex/stand/close/amused/front"
+    },
+    {
+      "page": 22,
+      "panel": 223,
+      "gap": "cutout lillith/guard/full/defensive/front"
+    },
+    {
+      "page": 23,
+      "panel": 231,
+      "gap": "cutout vannon/stand/full/defensive/front"
+    },
+    {
+      "page": 23,
+      "panel": 232,
+      "gap": "cutout vex/stand/close/wary/front"
+    },
+    {
+      "page": 23,
+      "panel": 233,
+      "gap": "cutout lhytaria/stand/close/shocked/front"
+    },
+    {
+      "page": 24,
+      "panel": 242,
+      "gap": "cutout lillith/stand/close/angry/front"
+    },
+    {
+      "page": 24,
+      "panel": 243,
+      "gap": "cutout vannon/stand/close/angry/front"
+    },
+    {
+      "page": 25,
+      "panel": 251,
+      "gap": "cutout vex/stand/close/challenged/front"
+    },
+    {
+      "page": 25,
+      "panel": 253,
+      "gap": "cutout vex/stand/close/defensive/three-quarter"
+    },
+    {
+      "page": 27,
+      "panel": 271,
+      "gap": "cutout vex/walk/full/wary/front"
+    },
+    {
+      "page": 28,
+      "panel": 281,
+      "gap": "cutout vex/stand/close/angry/front"
+    }
+  ]
+}
