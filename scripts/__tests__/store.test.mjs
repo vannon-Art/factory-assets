@@ -30,6 +30,15 @@ function entryFor(root, path, extra = {}) {
     origin: 'test fixture',
     status: 'keep',
     notes: '',
+    // The cast inventory every cutout entry must carry since the cast packs.
+    character: 'vannon',
+    pose: 'stand',
+    emotion: 'neutral',
+    angle: 'unknown',
+    framing: 'full',
+    gaze: 'unknown',
+    hasText: 'unknown',
+    emptyBackground: 'unknown',
     ...extra,
   };
 }
