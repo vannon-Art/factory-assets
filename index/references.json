@@ -784,6 +784,19 @@
     "notes": "chroma red source for the keyer, batch close 1, key red"
   },
   {
+    "path": "references/shinon-close-skeptical-v2.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 92232,
+    "sha256": "628d96c1d21a0e89a38c42efa643fab226cd33bdf6e09eedf69e6123135b53f1",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/da7feb0b-2458-4721-81b4-4c821e44da8c.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, third shinon skeptical shot, key green"
+  },
+  {
     "path": "references/shinon-close-skeptical.jpg",
     "kind": "reference",
     "width": 832,

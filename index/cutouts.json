@@ -1305,6 +1305,33 @@
     }
   },
   {
+    "path": "cutouts/shinon-close-skeptical-v2.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1220,
+    "canvas": "own",
+    "bytes": 706951,
+    "sha256": "a6495ad552417976e436ee62ebe8339de2b34f70f96fb80982c9d875944854bb",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon close stand skeptical v2, key green, coverage 62.79%, soft edge 1867 px, bbox 0,32 832x1216, none; third shot at this emotion. One brow high, the other flat, one mouth corner up, eyes open and level, no frown and no lowered brows. Reads skeptical. The 1915 green pixels are the cyan suit trim. Hair runs off the top edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "skeptical",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 377648,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/shinon-close-skeptical.png",
     "kind": "cutout",
     "width": 832,
@@ -1315,7 +1342,7 @@
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
     "status": "regenerate",
-    "notes": "shinon close stand skeptical, key green, coverage 63.05%, soft edge 1618 px, bbox 0,0 832x1248, FAIL: both brows are pulled down in a scowl and there is no raised brow. The face reads cross, not skeptical, which is the same failure that retired her desk wary. Re-shoot with one brow up and the mouth to one side. The 149 green pixels are the cyan trim. Hair runs off the top edge by design",
+    "notes": "shinon close stand skeptical, key green, coverage 63.05%, soft edge 1618 px, bbox 0,0 832x1248, FAIL: both brows are pulled down in a scowl and there is no raised brow. The face reads cross, not skeptical, which is the same failure that retired her desk wary. Re-shoot with one brow up and the mouth to one side. The 149 green pixels are the cyan trim. Hair runs off the top edge by design SUPERSEDED by shinon-close-skeptical-v2: scowled, both brows down.",
     "cornerRule": "bleed",
     "hasText": false,
     "character": "shinon",
@@ -1329,7 +1356,8 @@
       "hasAlpha": true,
       "transparentPixels": 383632,
       "cornersTransparent": false
-    }
+    },
+    "supersededBy": "cutouts/shinon-close-skeptical-v2.png"
   },
   {
     "path": "cutouts/shinon-close-wary-red.png",

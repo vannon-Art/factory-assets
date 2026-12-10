@@ -85,6 +85,11 @@
             "angles": [
               {
                 "angle": "front",
+                "path": "cutouts/shinon-close-skeptical-v2.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "front",
                 "path": "cutouts/shinon-close-skeptical.png",
                 "nameAngle": null
               }
@@ -1160,7 +1165,7 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 5,
+        "front": 6,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1305,7 +1310,7 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 73,
+    "assets": 74,
     "unfiled": 51,
     "filledCells": 16,
     "emptyCells": 218,

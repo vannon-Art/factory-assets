@@ -477,6 +477,14 @@ export const SOURCES = [
     character: 'lillith',
     inventory: { framing: 'close', pose: 'stand', emotion: 'challenged' },
   },
+  // Third try at Shinon skeptical. The first two came back as a scowl; this shot
+  // asks for one brow high, one corner of the mouth up, no lowered brows.
+  {
+    name: 'shinon-close-skeptical-v2',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'skeptical' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.
