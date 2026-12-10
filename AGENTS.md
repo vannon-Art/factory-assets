@@ -1,24 +1,36 @@
 # AGENTS.md
 
-This repo is an asset store, not an application. Read this before you add, move or delete a file.
+Read this before you touch a file. This repo is an asset store with one rule.
 
-## What goes here
+## Layout is flat
 
-Any binary the manhwa pipeline needs: character cutouts, scene plates, view masks, props, effects, fonts, palettes, reference sheets.
+One level of folders, no nesting: `cutouts/`, `backgrounds/`, `props/`, `fx/`, `palettes/`, `fonts/`, `references/`, `index/`, `licenses/`, `inbox/`.
 
-What does not go here: code, story text, beat data, page recipes, build output of the code repo.
+A scene with four views is four files in `backgrounds/`: `backstreet-front.svg`, `backstreet-left.svg`, `backstreet-back.svg`, `backstreet-right.svg`. Not a folder per scene. Name carries the structure.
 
-## Rules
+## The one rule: consistency
 
-1. Sort, do not dump. A new file belongs in the folder that matches what it is. Root stays clean.
-2. File names: lowercase, ASCII, hyphens. Pattern `<subject>-<variant>.<ext>`.
-3. Every added, moved or deleted file updates `index/assets.json` in the same commit. The index is the truth, the folders are the shelves.
-4. Every asset entry needs: path, width, height, bytes, sha256, licence, origin, and the tool or source that made it.
-5. Do not delete or overwrite an asset. If it changes, add the variant with a new name and mark the old one `supersededBy`.
-6. Do not move a file the code repo references without a matching change in `vannon-Art/Webkit-Factory`. Check the reference first.
-7. No secrets, no keys, no personal data, no third-party art without a licence note.
-8. `inbox/` is a waiting room. Do not let files age there.
+`npm run assets:check` must pass. It compares each file with its family and fails on:
 
-## When you finish
+- a name that does not match `<subject>-<variant>[-<view>].<ext>`, lowercase ASCII
+- a size or aspect that differs from the family standard
+- a cutout that is not a transparent PNG, or has no transparent corner
+- a colour palette that drifts from the family palette beyond the tolerance
+- the same sha256 twice under different names
+- a file with no index entry, or an index entry with no file
 
-Say what you added, where it sits, and which index entries changed. Do not claim an asset is registered unless `index/assets.json` shows it.
+A failing file is never deleted and never silently fixed. It is marked `status: regenerate` in its family index and it shows up in the README under `Regenerate`. That section is the work list for new images.
+
+## Index
+
+`index/<family>.json` is written by hand or by a tool, one file per family. `index/assets.json` is built from them, never edited.
+Every entry: `path`, `kind`, `width`, `height`, `bytes`, `sha256`, `license`, `origin`, `status` (`keep` or `regenerate`), `notes`.
+
+## Rules of work
+
+1. Sort, do not dump. Root stays empty. New files land in `inbox/` and get filed in the same commit.
+2. Never delete an asset. A changed asset gets a new name and the old entry gets `supersededBy`.
+3. No code in this repo except `scripts/` and `package.json`.
+4. No secrets, no personal data, no art without a licence note.
+5. `npm run assets:check` green before you claim anything. Say the exit code.
+6. Two agents never own the same family. If you did not create `index/<family>.json`, do not touch it.
