@@ -26,6 +26,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lhytaria-close-neutral.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1158,
+    "canvas": "own",
+    "bytes": 859508,
+    "sha256": "0c47ffd22696cfda51eb429d5a7a215b99a4145b2db58dc81060cc5801f9e070",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma  keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria close neutral, key green, coverage 73.56%, soft edge 1639 px, bbox 0,94 832x1154, none; bust bleeds off the left, right and bottom frame edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 254736,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/lhytaria-close-skeptical.png",
     "kind": "cutout",
     "width": 904,
@@ -286,6 +313,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lillith-close-neutral.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1202,
+    "canvas": "own",
+    "bytes": 1022496,
+    "sha256": "c4228ef926acdfad94d12996e53e076149ed09c43ab69830a008f6cdc188097d",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma  keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith close neutral, key green, coverage 74.17%, soft edge 1452 px, bbox 0,50 832x1198, none; bust bleeds off the left, right and bottom frame edge by design; magenta hair at hue ~300 is outside the red window",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 258302,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/lillith-hero-heroic.png",
     "kind": "cutout",
     "width": 687,
@@ -520,6 +574,33 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/shinon-close-neutral-red.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1221,
+    "canvas": "own",
+    "bytes": 687392,
+    "sha256": "c04a5e34b1568b120af1a8f78fdde34e429a56065993d248e6d1b9b5da29fc0f",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma  keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "shinon close neutral, key red, coverage 61.42%, soft edge 3873 px, bbox 0,31 832x1217, regenerate: three detached hair slivers float free where the strands meet the red backdrop (31 px of 3x20 at 644,683; 12 px at 580,645; 8 px at 300,116); bust bleeds off the frame edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 391885,
+      "cornersTransparent": false
+    }
+  },
+  {
     "path": "cutouts/shinon-command.png",
     "kind": "cutout",
     "width": 426,
@@ -608,7 +689,7 @@
     "license": "internal",
     "origin": "Freebuff image model, chroma orange keyed by scripts/key.mjs",
     "status": "regenerate",
-    "notes": "shinon stand challenged, key orange, coverage 30.28%, soft edge 4660 px, bbox 57,32 724x1216, regenerate: four detached 1-2 px orange slivers survive along the hair and the left thigh, the orange key leaks where strands meet the backdrop",
+    "notes": "shinon stand challenged, key orange, coverage 30.28%, soft edge 4660 px, bbox 57,32 724x1216, regenerate: four detached 1-2 px orange slivers survive along the hair and the left thigh, the orange key leaks where strands meet the backdrop Superseded by cutouts/shinon-stand-challenged-red.png: orange key left detached slivers.",
     "hasText": false,
     "character": "shinon",
     "pose": "stand",
@@ -620,6 +701,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 622658,
+      "cornersTransparent": true
+    },
+    "supersededBy": "cutouts/shinon-stand-challenged-red.png"
+  },
+  {
+    "path": "cutouts/shinon-stand-challenged-red.png",
+    "kind": "cutout",
+    "width": 695,
+    "height": 1207,
+    "canvas": "own",
+    "bytes": 355027,
+    "sha256": "a9eeb96d8f4eb005ee08a82f1f7b8b0d145afbf20e10f76d8571da30dbed5c2c",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma red keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon stand challenged, key red, coverage 25.86%, soft edge 4456 px, bbox 72,29 687x1199, none; the 24 green clusters are the cyan suit piping, not backdrop",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "stand",
+    "emotion": "challenged",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 621927,
       "cornersTransparent": true
     }
   },
@@ -752,6 +860,33 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
+  },
+  {
+    "path": "cutouts/vannon-close-neutral.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1205,
+    "canvas": "own",
+    "bytes": 806820,
+    "sha256": "cc6d3a34dfb7f5464be01ecf768134e0ed4afa75c0fb45496128d4ceacbaf0b2",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma  keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon close neutral, key green, coverage 65.88%, soft edge 2293 px, bbox 0,47 832x1201, none; bust bleeds off the left, right and bottom frame edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 342053,
+      "cornersTransparent": false
+    }
   },
   {
     "path": "cutouts/vannon-desk-guarded.png",

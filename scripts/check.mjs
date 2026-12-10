@@ -244,11 +244,16 @@ export function audit(root) {
       }
       const entryKind = entry.kind ?? kind;
       if (entryKind === 'cutout') {
+        // A bust is cropped by the frame: the shoulders run off the bottom edge, so
+        // its lower corners are painted on purpose. `cornerRule: "bleed"` says so
+        // in the entry, and the corner test skips that file only. A full figure has
+        // no reason to touch a corner and keeps the rule.
+        const bleeds = entry.cornerRule === 'bleed';
         if (info.format !== 'png') {
           add(rel, `cutout is a ${info.format}, not a PNG`);
         } else if (!info.hasAlpha) {
           add(rel, 'cutout has no alpha channel');
-        } else if (!info.alpha.cornersTransparent) {
+        } else if (!bleeds && !info.alpha.cornersTransparent) {
           add(rel, 'cutout corners are not transparent');
         }
       }

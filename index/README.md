@@ -32,7 +32,11 @@ A family index may declare its canvases instead of leaving the size to the measu
 }
 ```
 
-Then every entry carries `canvas`, measured from its own file, and the check fails an entry whose `canvas` is not in the list or whose measured size does not match it. A family without a `canvases` list keeps the measured standard rule. `canvas: "own"` still exempts a single entry from the size rule.
+Then every entry carries `canvas`, measured from its own file, and the check fails an entry whose `canvas` is not in the list or whose measured size does not match it. A family without a `canvases` list keeps the measured standard rule. `canvas: "own"` still exempts a single entry from the size rule, and a file with `canvas: "own"` does not vote on the family standard.
+
+## Corner rule
+
+A cutout normally needs four transparent corners. A bust is cropped by the frame, so its shoulders run off the bottom edge and the lower corners are painted on purpose. Such an entry carries `"cornerRule": "bleed"` and the corner test skips that file only.
 
 ## Ordering
 

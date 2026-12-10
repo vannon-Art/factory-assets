@@ -45,14 +45,20 @@
   },
   "cells": {
     "close": {
-      "filledCells": 0,
-      "emptyCells": 117,
+      "filledCells": 1,
+      "emptyCells": 116,
       "totalCells": 117,
       "grid": {
         "stand": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-close-neutral-red.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -576,6 +582,11 @@
                 "angle": "front",
                 "path": "cutouts/shinon-stand-challenged-orange.png",
                 "nameAngle": null
+              },
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-stand-challenged-red.png",
+                "nameAngle": null
               }
             ]
           },
@@ -1070,7 +1081,7 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1142,7 +1153,7 @@
     },
     "full": {
       "stand": {
-        "front": 5,
+        "front": 6,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1215,22 +1226,22 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 57,
+    "assets": 59,
     "unfiled": 51,
-    "filledCells": 6,
-    "emptyCells": 228,
+    "filledCells": 7,
+    "emptyCells": 227,
     "totalCombinations": 234,
-    "filledSlots": 6,
-    "emptySlots": 1164,
+    "filledSlots": 7,
+    "emptySlots": 1163,
     "totalSlots": 1170
   },
   "gaps": [
     {
       "framing": "close",
       "pose": "stand",
-      "missingCells": 13,
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 1300
+      "score": 1200
     },
     {
       "framing": "close",
@@ -1356,13 +1367,6 @@
     {
       "framing": "close",
       "pose": "stand",
-      "emotion": "neutral",
-      "angle": "front",
-      "score": 10000
-    },
-    {
-      "framing": "close",
-      "pose": "stand",
       "emotion": "wary",
       "angle": "front",
       "score": 9000
@@ -1420,6 +1424,13 @@
       "framing": "close",
       "pose": "desk",
       "emotion": "skeptical",
+      "angle": "front",
+      "score": 7200
+    },
+    {
+      "framing": "close",
+      "pose": "desk",
+      "emotion": "challenged",
       "angle": "front",
       "score": 7200
     }

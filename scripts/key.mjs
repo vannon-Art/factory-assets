@@ -29,9 +29,13 @@ import { writePng } from './lib/png.mjs';
 // skin, so it gets a tighter hue window, a higher despill floor (pale skin scores
 // about 0.14 and must not be despilled) and a red-channel despill instead of a
 // green one. Same keyer, different numbers, no per-file fixes.
+// A third backdrop: #e00000 is hue 0, sat 1. Red is a narrow hue window around
+// 0, and the hue distance is circular, so the magenta hair at hue ~300 is 60
+// degrees away and outside the window. Skin at hue 20-25 is outside it too.
 export const KEYS = {
   green: { hue: 120, hueSpan: 55, minValue: 0.25, despillFrom: 0.12, despill: 'green' },
   orange: { hue: 28.7, hueSpan: 20, minValue: 0.3, despillFrom: 0.35, despill: 'red' },
+  red: { hue: 0, hueSpan: 20, minValue: 0.3, despillFrom: 0.35, despill: 'red' },
 };
 
 export const CHROMA = KEYS.green;
@@ -146,6 +150,40 @@ export const SOURCES = [
     name: 'lillith-stand-challenged',
     family: 'cutouts',
     character: 'lillith',
+    inventory: { emotion: 'challenged' },
+  },
+  // Batch close 1: the close/stand/neutral cell for all four leads, plus the red
+  // retry of Shinon's challenged full body. Shinon is on red now, not orange.
+  {
+    name: 'vannon-close-neutral',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'neutral' },
+  },
+  {
+    name: 'shinon-close-neutral-red',
+    family: 'cutouts',
+    character: 'shinon',
+    key: 'red',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'neutral' },
+  },
+  {
+    name: 'lhytaria-close-neutral',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'neutral' },
+  },
+  {
+    name: 'lillith-close-neutral',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'neutral' },
+  },
+  {
+    name: 'shinon-stand-challenged-red',
+    family: 'cutouts',
+    character: 'shinon',
+    key: 'red',
     inventory: { emotion: 'challenged' },
   },
 ];
