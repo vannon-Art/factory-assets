@@ -129,6 +129,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lhytaria-close-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 91355,
+    "sha256": "7301629dbfa47d10452d72e670f584fa173ae9acf8980a0efd4e89853b7dd64e",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/38689fa8-8580-490a-a187-be11b56cc144.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close 1, key green"
+  },
+  {
     "path": "references/lhytaria-close-skeptical-raw.jpg",
     "kind": "reference",
     "width": 880,
@@ -267,6 +280,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lillith-close-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 102056,
+    "sha256": "863528b07d5283b9e1615412381e820dc5616a93be3d7c31493314c45bd809a3",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/f020a1b4-4c91-49e4-af2e-0ce15b020f29.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close 1, key green"
+  },
+  {
     "path": "references/lillith-hero-heroic.jpg",
     "kind": "reference",
     "width": 832,
@@ -394,6 +420,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/shinon-close-neutral-red.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 88708,
+    "sha256": "2fcf3c13d2615414ff7c7be622965d5cd9248073501b17d26c973e8f780a6409",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/8c7d018b-b92a-4795-aa0d-8ac3851baf55.jpg",
+    "status": "keep",
+    "notes": "chroma red source for the keyer, batch close 1, key red"
+  },
+  {
     "path": "references/shinon-command-raw.jpg",
     "kind": "reference",
     "width": 880,
@@ -455,6 +494,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/f48dc286-1efe-47fd-b6de-ead88894a3e9.jpg",
     "status": "keep",
     "notes": "chroma orange (#ff7a00) source for the keyer, batch challenged 1, key orange"
+  },
+  {
+    "path": "references/shinon-stand-challenged-red.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 60045,
+    "sha256": "53c5184aec15fa181c42e44b57fd8de015e362155df7b47e310e62dbfbab3fd8",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/332b806d-48bb-436a-b59a-3f7395fec733.jpg",
+    "status": "keep",
+    "notes": "chroma red source for the keyer, batch close 1, key red"
   },
   {
     "path": "references/shinon-stand-embarrassed.jpg",
@@ -530,6 +582,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/vannon-close-defensive.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/vannon-close-defensive.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/vannon-close-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 96249,
+    "sha256": "5757d68a38b22b8e6138972c9b40df3dd788c2bebf0211346239633f23d2f293",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/f639ffa6-e5b2-4927-ba85-0ac0c0042025.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close 1, key green"
   },
   {
     "path": "references/vannon-desk-guarded-raw.jpg",
