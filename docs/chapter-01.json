@@ -1,0 +1,248 @@
+{
+  "title": "Night Shift, Chapter 1: the drop",
+  "note": "Page canvas 880x1184. A panel names what it needs and nothing else; scripts/compose.mjs draws it or fails on the slot. Props are named where the story puts an object in a hand or on a surface.",
+  "location": "The Webkit-Factory, one night, office then server room then the street",
+  "cast": ["vannon", "shinon", "lhytaria", "lillith", "vex"],
+  "pages": [
+    {
+      "page": 1,
+      "panels": [
+        { "height": 1.5, "bg": "backgrounds/vannon-desk-night.jpg", "fx": ["fx/fog-vignette.png"], "cast": [], "bubble": "right", "text": "23:47. The floor is quiet for once." },
+        { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "vannon", "pose": "desk", "framing": "close", "emotion": "neutral", "angle": "front", "x": 0.2, "scale": 0.94 }], "bubble": "right", "text": "VANNON: The drop closed twelve minutes ago." },
+        { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "shinon", "pose": "desk", "framing": "close", "emotion": "neutral", "angle": "front", "x": 0.45, "scale": 0.94 }], "bubble": "left", "text": "SHINON: And you are still reading it." }
+      ]
+    },
+    {
+      "page": 2,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "vannon", "pose": "desk", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.15, "scale": 0.92 }], "bubble": "right", "text": "VANNON: Twelve devices." },
+        { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "shinon", "pose": "desk", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.5, "scale": 0.92 }], "bubble": "left", "text": "SHINON: Eleven." },
+        { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "vannon", "pose": "desk", "framing": "close", "emotion": "wary", "angle": "front", "x": 0.2, "scale": 0.92 }], "props": ["props/data-drive.png"], "bubble": "right", "text": "VANNON: Then someone took one." }
+      ]
+    },
+    {
+      "page": 3,
+      "panels": [
+        { "height": 1.3, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "full", "emotion": "neutral", "angle": "front", "x": 0.25, "scale": 0.98 }], "bubble": "right", "text": "Lhytaria came up from the fifth floor with the readout." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "close", "emotion": "neutral", "angle": "front", "x": 0.1, "scale": 0.9 }], "bubble": "left", "text": "LHYTARIA: The drive logged out at 23:44." },
+        { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "skeptical", "angle": "front", "x": 0.4, "scale": 0.9 }], "bubble": "right", "text": "SHINON: From this room." }
+      ]
+    },
+    {
+      "page": 4,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "skeptical", "angle": "front", "x": 0.15, "scale": 0.9 }], "bubble": "right", "text": "VANNON: Nobody came in." },
+        { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "close", "emotion": "wary", "angle": "three-quarter", "x": 0.5, "scale": 0.9 }], "bubble": "left", "text": "LHYTARIA: Nobody you saw." },
+        { "height": 1, "bg": "backgrounds/workshop-night.jpg", "cast": [{ "character": "shinon", "pose": "arms-crossed", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.35, "scale": 0.92 }], "bubble": "right", "text": "SHINON: Then we look at the door log." }
+      ]
+    },
+    {
+      "page": 5,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/workshop-night.jpg", "cast": [{ "character": "vannon", "pose": "walk", "framing": "full", "emotion": "focused", "angle": "front", "x": 0.4, "scale": 0.96 }], "bubble": "right", "text": "VANNON: Lhytaria, take the rack. Shinon, the door." },
+        { "height": 1, "bg": "backgrounds/corridor-lobby-night.jpg", "cast": [{ "character": "shinon", "pose": "walk", "framing": "full", "emotion": "wary", "angle": "front", "x": 0.3, "scale": 0.96 }], "bubble": "left", "text": "Her boots are the only sound in the corridor." },
+        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "wary", "angle": "front", "x": 0.35, "scale": 0.9 }], "bubble": "right", "text": "SHINON: The service door was open. It is never open." }
+      ]
+    },
+    {
+      "page": 6,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "fx": ["fx/fog-vignette.png"], "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "profile", "x": 0.3, "scale": 0.9 }], "bubble": "left", "text": "Cold air. Rain smell. The alarm still down." },
+        { "height": 1, "bg": "backgrounds/corridor-lobby-night.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "concerned", "angle": "front", "x": 0.15, "scale": 0.9 }], "bubble": "right", "text": "VANNON: Shinon. Talk to me." },
+        { "height": 1, "bg": "backgrounds/corridor-lobby-night.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "three-quarter", "x": 0.5, "scale": 0.9 }], "bubble": "left", "text": "SHINON: Someone else is inside." }
+      ]
+    },
+    {
+      "page": 7,
+      "panels": [
+        { "height": 1.2, "bg": "backgrounds/workshop-night.jpg", "fx": ["fx/speed-lines-radial.png"], "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "full", "emotion": "shocked", "angle": "front", "x": 0.3, "scale": 0.98 }], "bubble": "right", "text": "The lights die for one full second." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "close", "emotion": "afraid", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "left", "text": "LHYTARIA: The rack is awake. On backup." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "fx": ["fx/dust-motes.png"], "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "full", "emotion": "afraid", "angle": "front", "x": 0.35, "scale": 0.96 }], "bubble": "right", "text": "LHYTARIA: Somebody is copying." }
+      ]
+    },
+    {
+      "page": 8,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/corridor-lobby-night.jpg", "cast": [{ "character": "vannon", "pose": "walk", "framing": "full", "emotion": "focused", "angle": "front", "x": 0.4, "scale": 0.97 }], "bubble": "right", "text": "He does not run. He walks fast enough that nobody notices." },
+        { "height": 1, "bg": "backgrounds/corridor-lobby-night.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "challenged", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "left", "text": "SHINON: Door. Now." },
+        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "props": ["props/door-handle.png"], "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "right", "text": "The handle is wet." }
+      ]
+    },
+    {
+      "page": 9,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "fx": ["fx/scanlines.png"], "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "full", "emotion": "angry", "angle": "front", "x": 0.3, "scale": 0.97 }], "bubble": "left", "text": "LHYTARIA: Forty seconds and it is gone." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "lhytaria", "pose": "sit", "framing": "full", "emotion": "focused", "angle": "front", "x": 0.35, "scale": 0.95 }], "bubble": "right", "text": "She drops into the chair and starts to cut it." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "vannon", "pose": "command", "framing": "full", "emotion": "focused", "angle": "front", "x": 0.3, "scale": 0.97 }], "bubble": "left", "text": "VANNON: Kill the uplink. I will take the blame." }
+      ]
+    },
+    {
+      "page": 10,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "props": ["props/badge.png"], "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "wary", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "right", "text": "SHINON: A badge was swiped at 23:38." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "wary", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "left", "text": "VANNON: Whose." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.15, "scale": 0.9 }], "bubble": "right", "text": "SHINON: Yours." }
+      ]
+    },
+    {
+      "page": 11,
+      "panels": [
+        { "height": 1.2, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "full", "emotion": "shocked", "angle": "front", "x": 0.35, "scale": 0.98 }], "bubble": "left", "text": "VANNON: I have not left this floor since six." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "close", "emotion": "defensive", "angle": "three-quarter", "x": 0.4, "scale": 0.9 }], "bubble": "right", "text": "LHYTARIA: Then someone is wearing your name." },
+        { "height": 1, "bg": "backgrounds/stairwell-night.jpg", "fx": ["fx/rain-fine.png"], "cast": [{ "character": "lillith", "pose": "stand", "framing": "full", "emotion": "neutral", "angle": "front", "x": 0.3, "scale": 0.96 }], "bubble": "left", "text": "LILLITH: Or someone is using your badge. Hello, Vannon." }
+      ]
+    },
+    {
+      "page": 12,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/stairwell-night.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "challenged", "angle": "front", "x": 0.15, "scale": 0.9 }], "bubble": "right", "text": "VANNON: You are supposed to be in the street." },
+        { "height": 1, "bg": "backgrounds/stairwell-night.jpg", "cast": [{ "character": "lillith", "pose": "lean", "framing": "full", "emotion": "amused", "angle": "three-quarter", "x": 0.35, "scale": 0.96 }], "bubble": "left", "text": "LILLITH: I was. Then your door opened for me." },
+        { "height": 1, "bg": "backgrounds/stairwell-night.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "wary", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "right", "text": "SHINON: Do not move." }
+      ]
+    },
+    {
+      "page": 13,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/stairwell-night.jpg", "cast": [{ "character": "lillith", "pose": "stand", "framing": "close", "emotion": "defensive", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "left", "text": "LILLITH: I came to tell you the drop is poisoned." },
+        { "height": 1, "bg": "backgrounds/stairwell-night.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "skeptical", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "right", "text": "VANNON: Convenient." },
+        { "height": 1, "bg": "backgrounds/stairwell-night.jpg", "cast": [{ "character": "lillith", "pose": "stand", "framing": "close", "emotion": "challenged", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "left", "text": "LILLITH: Eleven devices went out. The twelfth stayed and listened." }
+      ]
+    },
+    {
+      "page": 14,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "close", "emotion": "concerned", "angle": "front", "x": 0.15, "scale": 0.9 }], "bubble": "right", "text": "LHYTARIA: She is telling the truth. The uplink is not mine." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "shinon", "pose": "guard", "framing": "full", "emotion": "wary", "angle": "front", "x": 0.35, "scale": 0.97 }], "bubble": "left", "text": "SHINON: Then whose." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "fx": ["fx/steam-plume.png"], "cast": [], "bubble": null, "text": "The rack vent opens. Steam. A hand on the panel." }
+      ]
+    },
+    {
+      "page": 15,
+      "panels": [
+        { "height": 1.4, "bg": "backgrounds/service-door-night.jpg", "fx": ["fx/neon-bloom.png"], "cast": [{ "character": "vex", "pose": "stand", "framing": "full", "emotion": "neutral", "angle": "front", "x": 0.3, "scale": 0.98 }], "bubble": "right", "text": "VEX: You took your time." },
+        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "challenged", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "left", "text": "VANNON: You are not on the roster." },
+        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "cast": [{ "character": "vex", "pose": "stand", "framing": "close", "emotion": "amused", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "right", "text": "VEX: I am the roster." }
+      ]
+    },
+    {
+      "page": 16,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "wary", "angle": "front", "x": 0.15, "scale": 0.9 }], "bubble": "left", "text": "SHINON: Hands where I can see them." },
+        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "cast": [{ "character": "vex", "pose": "walk", "framing": "full", "emotion": "challenged", "angle": "three-quarter", "x": 0.35, "scale": 0.97 }], "bubble": "right", "text": "VEX: The drive is a key. You are holding the wrong end." },
+        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "cast": [{ "character": "lillith", "pose": "stand", "framing": "close", "emotion": "angry", "angle": "front", "x": 0.4, "scale": 0.9 }], "bubble": "left", "text": "LILLITH: He sold the twelfth device." }
+      ]
+    },
+    {
+      "page": 17,
+      "panels": [
+        { "height": 1.2, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "full", "emotion": "angry", "angle": "front", "x": 0.3, "scale": 0.98 }], "bubble": "right", "text": "VANNON: Forty minutes ago I trusted this drop." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "vex", "pose": "stand", "framing": "full", "emotion": "defensive", "angle": "front", "x": 0.4, "scale": 0.97 }], "bubble": "left", "text": "VEX: Trust is a maintenance cost." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "shinon", "pose": "command", "framing": "full", "emotion": "focused", "angle": "front", "x": 0.3, "scale": 0.97 }], "bubble": "right", "text": "SHINON: Lhytaria. Pull it." }
+      ]
+    },
+    {
+      "page": 18,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "fx": ["fx/scanlines.png"], "cast": [{ "character": "lhytaria", "pose": "desk", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.15, "scale": 0.92 }], "bubble": "left", "text": "The rack answers her hand, not his." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "lhytaria", "pose": "desk", "framing": "close", "emotion": "wary", "angle": "three-quarter", "x": 0.4, "scale": 0.92 }], "bubble": "right", "text": "LHYTARIA: It is copying to a second address." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "vannon", "pose": "desk", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.2, "scale": 0.92 }], "bubble": "left", "text": "VANNON: Where." }
+      ]
+    },
+    {
+      "page": 19,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "vex", "pose": "stand", "framing": "close", "emotion": "challenged", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "right", "text": "VEX: To the floor above you." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "concerned", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "left", "text": "SHINON: There is no floor above us." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "vex", "pose": "stand", "framing": "close", "emotion": "amused", "angle": "front", "x": 0.15, "scale": 0.9 }], "bubble": "right", "text": "VEX: There is now." }
+      ]
+    },
+    {
+      "page": 20,
+      "panels": [
+        { "height": 1.3, "bg": "backgrounds/workshop-night.jpg", "fx": ["fx/speed-lines-horizontal.png"], "cast": [{ "character": "lillith", "pose": "walk", "framing": "full", "emotion": "focused", "angle": "front", "x": 0.3, "scale": 0.97 }], "bubble": "left", "text": "LILLITH: He is stalling. Move." },
+        { "height": 1, "bg": "backgrounds/workshop-night.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "challenged", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "right", "text": "VANNON: No. He gets one sentence." },
+        { "height": 1, "bg": "backgrounds/workshop-night.jpg", "cast": [{ "character": "vex", "pose": "stand", "framing": "close", "emotion": "skeptical", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "left", "text": "VEX: One? Generous." }
+      ]
+    },
+    {
+      "page": 21,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "profile", "x": 0.3, "scale": 0.9 }], "bubble": "right", "text": "LHYTARIA: Forty seconds." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "three-quarter", "x": 0.45, "scale": 0.9 }], "bubble": "left", "text": "VANNON: Then talk, Vex." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "vex", "pose": "command", "framing": "full", "emotion": "challenged", "angle": "front", "x": 0.3, "scale": 0.98 }], "bubble": "right", "text": "VEX: Give me the drive, and the floor above stays asleep." }
+      ]
+    },
+    {
+      "page": 22,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "challenged", "angle": "front", "x": 0.15, "scale": 0.9 }], "bubble": "left", "text": "SHINON: And if we say no." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "vex", "pose": "stand", "framing": "close", "emotion": "amused", "angle": "front", "x": 0.4, "scale": 0.9 }], "bubble": "right", "text": "VEX: Then you learn what the twelfth device does." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "lillith", "pose": "guard", "framing": "full", "emotion": "defensive", "angle": "front", "x": 0.3, "scale": 0.97 }], "bubble": "left", "text": "LILLITH: Nobody moves." }
+      ]
+    },
+    {
+      "page": 23,
+      "panels": [
+        { "height": 1.1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "full", "emotion": "defensive", "angle": "front", "x": 0.3, "scale": 0.98 }], "bubble": "right", "text": "VANNON: It does nothing. It is a receiver." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "vex", "pose": "stand", "framing": "close", "emotion": "wary", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "left", "text": "VEX: It was." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "close", "emotion": "shocked", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "right", "text": "LHYTARIA: It just sent. Eleven packets." }
+      ]
+    },
+    {
+      "page": 24,
+      "panels": [
+        { "height": 1.3, "bg": "backgrounds/server-room-night.jpg", "fx": ["fx/speed-lines-radial.png"], "cast": [{ "character": "shinon", "pose": "stand", "framing": "full", "emotion": "shocked", "angle": "front", "x": 0.3, "scale": 0.98 }], "bubble": "left", "text": "Every monitor in the room turns white." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "lillith", "pose": "stand", "framing": "close", "emotion": "angry", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "right", "text": "LILLITH: You built a trigger." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "angry", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "left", "text": "VANNON: I built a lock." }
+      ]
+    },
+    {
+      "page": 25,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "vex", "pose": "stand", "framing": "close", "emotion": "challenged", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "right", "text": "VEX: A lock with your name on it." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "left", "text": "SHINON: Then it is your badge too." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "vex", "pose": "stand", "framing": "close", "emotion": "defensive", "angle": "three-quarter", "x": 0.2, "scale": 0.9 }], "bubble": "right", "text": "VEX: Mine was never swiped." }
+      ]
+    },
+    {
+      "page": 26,
+      "panels": [
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.15, "scale": 0.9 }], "bubble": "left", "text": "VANNON: No. It was copied. The same way the packets were." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "close", "emotion": "skeptical", "angle": "front", "x": 0.4, "scale": 0.9 }], "bubble": "right", "text": "LHYTARIA: That is not how badges work." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "challenged", "angle": "front", "x": 0.15, "scale": 0.9 }], "bubble": "left", "text": "VANNON: It is how this one works. I wrote it." }
+      ]
+    },
+    {
+      "page": 27,
+      "panels": [
+        { "height": 1.2, "bg": "backgrounds/service-door-night.jpg", "cast": [{ "character": "vex", "pose": "walk", "framing": "full", "emotion": "wary", "angle": "front", "x": 0.35, "scale": 0.97 }], "bubble": "right", "text": "Vex takes one step back. The door is behind him." },
+        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "left", "text": "SHINON: Do not." },
+        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "cast": [{ "character": "lillith", "pose": "stand", "framing": "close", "emotion": "challenged", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "right", "text": "LILLITH: Let him. He has nowhere to sell it now." }
+      ]
+    },
+    {
+      "page": 28,
+      "panels": [
+        { "height": 1.4, "bg": "backgrounds/service-door-night.jpg", "fx": ["fx/rain-heavy.png"], "cast": [{ "character": "vex", "pose": "stand", "framing": "close", "emotion": "angry", "angle": "front", "x": 0.3, "scale": 0.95 }], "bubble": "left", "text": "VEX: You will need me before the week is out." },
+        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "skeptical", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "right", "text": "VANNON: Then bring a better badge." },
+        { "height": 1, "bg": "backgrounds/door-alley-night.jpg", "cast": [], "bubble": null, "text": "The door closes. Rain, then nothing." }
+      ]
+    },
+    {
+      "page": 29,
+      "panels": [
+        { "height": 1.2, "bg": "backgrounds/backstreet-dawn.jpg", "cast": [{ "character": "vannon", "pose": "hero", "framing": "full", "emotion": "heroic", "angle": "front", "x": 0.3, "scale": 0.98 }], "bubble": "right", "text": "04:10. The street is the colour of old paper." },
+        { "height": 1, "bg": "backgrounds/backstreet-dawn.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "neutral", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "left", "text": "SHINON: Eleven packets. We caught ten." },
+        { "height": 1, "bg": "backgrounds/backstreet-dawn.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "right", "text": "VANNON: Then we know where the last one went." }
+      ]
+    },
+    {
+      "page": 30,
+      "panels": [
+        { "height": 1.3, "bg": "backgrounds/backstreet-clear-night.jpg", "cast": [{ "character": "lillith", "pose": "stand", "framing": "close", "emotion": "wary", "angle": "front", "x": 0.3, "scale": 0.95 }], "bubble": "left", "text": "LILLITH: Up. There is a floor above you now." },
+        { "height": 1, "bg": "backgrounds/backstreet-clear-night.jpg", "cast": [{ "character": "vannon", "pose": "hero", "framing": "close", "emotion": "heroic", "angle": "front", "x": 0.2, "scale": 0.94 }], "bubble": "right", "text": "VANNON: Then we start at the stairs." },
+        { "height": 1, "bg": "backgrounds/backstreet-clear-night.jpg", "cast": [], "bubble": null, "text": "END OF CHAPTER ONE." }
+      ]
+    }
+  ]
+}
