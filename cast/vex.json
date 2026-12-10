@@ -129,6 +129,11 @@
                 "angle": "front",
                 "path": "cutouts/vex-close-defensive.png",
                 "nameAngle": null
+              },
+              {
+                "angle": "three-quarter",
+                "path": "cutouts/vex-close-defensive-tq.png",
+                "nameAngle": null
               }
             ]
           },
@@ -580,8 +585,8 @@
       }
     },
     "full": {
-      "filledCells": 4,
-      "emptyCells": 113,
+      "filledCells": 5,
+      "emptyCells": 112,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -900,8 +905,14 @@
             "angles": []
           },
           "challenged": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vex-command-challenged.png",
+                "nameAngle": null
+              }
+            ]
           },
           "concerned": {
             "filled": false,
@@ -1101,7 +1112,7 @@
     "close": {
       "stand": {
         "front": 7,
-        "three-quarter": 0,
+        "three-quarter": 1,
         "profile": 0,
         "back": 0,
         "unknown": 0
@@ -1207,7 +1218,7 @@
         "unknown": 0
       },
       "command": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1245,13 +1256,13 @@
   },
   "counts": {
     "unframed": 0,
-    "assets": 13,
+    "assets": 15,
     "unfiled": 2,
-    "filledCells": 11,
-    "emptyCells": 223,
+    "filledCells": 12,
+    "emptyCells": 222,
     "totalCombinations": 234,
-    "filledSlots": 11,
-    "emptySlots": 1159,
+    "filledSlots": 13,
+    "emptySlots": 1157,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1333,18 +1344,18 @@
       "score": 650
     },
     {
-      "framing": "full",
-      "pose": "command",
-      "missingCells": 13,
-      "totalCells": 13,
-      "score": 624
-    },
-    {
       "framing": "close",
       "pose": "stand",
       "missingCells": 6,
       "totalCells": 13,
       "score": 600
+    },
+    {
+      "framing": "full",
+      "pose": "command",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 576
     },
     {
       "framing": "close",

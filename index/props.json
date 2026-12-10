@@ -1,0 +1,46 @@
+[
+  {
+    "path": "props/badge.png",
+    "kind": "prop",
+    "width": 306,
+    "height": 975,
+    "canvas": "own",
+    "bytes": 126747,
+    "sha256": "aa962a6b651a2630c4a67525c3f5a7f2e7ff0c72b0ceb74d7649b87ab77a8a89",
+    "license": "internal",
+    "origin": "Freebuff image model, 1024x1024, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "prop badge, object on chroma green, key green, coverage 59.16%, soft edge 2865 px, bbox 364,0 298x971. A lanyard with a blank badge card. The card face is white and empty as asked, no text. The strap runs off the top edge, which is why the file is tall and narrow: 306x975.",
+    "hasText": false,
+    "angle": "front",
+    "framing": "object",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 121841,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "props/data-drive.png",
+    "kind": "prop",
+    "width": 625,
+    "height": 412,
+    "canvas": "own",
+    "bytes": 146581,
+    "sha256": "36716b34327415652ba266a90151ce4a59b114c7f7ae6d412bf30529892dd7e5",
+    "license": "internal",
+    "origin": "Freebuff image model, 1024x1024, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "prop data-drive, object on chroma green, key green, coverage 47.06%, soft edge 2921 px, bbox 265,316 617x404. A black external drive, three-quarter from above, blue status light and a usb-c port, cable curled to the right. No hands, no text, clean key.",
+    "hasText": false,
+    "angle": "front",
+    "framing": "object",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 136319,
+      "cornersTransparent": true
+    }
+  }
+]

@@ -133,9 +133,33 @@ async function renderPanel(panel, context) {
     layers.push({ input: overlay, left: 0, top: 0 });
   }
 
+  // Props are objects, not figures: each one is drawn small in the lower right
+  // corner and the next one stacks to its left. A panel can ask for a prop slot
+  // by path (`props/badge.png`), which is the same way it asks for a plate.
+  let propIndex = 0;
   for (const prop of panel.props ?? []) {
-    if (!context.props) gaps.push(`prop ${prop} (the store has no props family)`);
-    else if (!context.props.has(prop)) gaps.push(`prop ${prop}`);
+    if (!context.props) {
+      gaps.push(`prop ${prop} (the store has no props family)`);
+      continue;
+    }
+    if (!context.props.has(prop)) {
+      gaps.push(`prop ${prop}`);
+      continue;
+    }
+    if (!existsSync(join(context.root, prop))) {
+      gaps.push(`prop ${prop} (indexed, file missing)`);
+      continue;
+    }
+    const propBuffer = await sharp(join(context.root, prop)).resize({ height: Math.round(height * 0.28) }).png().toBuffer();
+    const propMeta = await sharp(propBuffer).metadata();
+    const step = propMeta.width + 16;
+    const left = width - propMeta.width - 24 - propIndex * step;
+    layers.push({
+      input: propBuffer,
+      left: Math.max(0, Math.min(width - propMeta.width, left)),
+      top: height - propMeta.height - 24,
+    });
+    propIndex += 1;
   }
 
   for (const figure of panel.cast ?? []) {

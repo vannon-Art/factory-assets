@@ -779,6 +779,11 @@
             "angles": [
               {
                 "angle": "three-quarter",
+                "path": "cutouts/lillith-lean-amused-v2.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "three-quarter",
                 "path": "cutouts/lillith-lean-amused.png",
                 "nameAngle": null
               }
@@ -1258,7 +1263,7 @@
       },
       "lean": {
         "front": 0,
-        "three-quarter": 1,
+        "three-quarter": 2,
         "profile": 0,
         "back": 0,
         "unknown": 6
@@ -1316,7 +1321,7 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 74,
+    "assets": 75,
     "unfiled": 51,
     "filledCells": 22,
     "emptyCells": 212,
