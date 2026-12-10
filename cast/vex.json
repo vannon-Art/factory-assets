@@ -45,50 +45,92 @@
   },
   "cells": {
     "close": {
-      "filledCells": 0,
-      "emptyCells": 117,
+      "filledCells": 7,
+      "emptyCells": 110,
       "totalCells": 117,
       "grid": {
         "stand": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vex-close-neutral.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vex-close-wary.png",
+                "nameAngle": null
+              }
+            ]
           },
           "focused": {
             "filled": false,
             "angles": []
           },
           "skeptical": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vex-close-skeptical.png",
+                "nameAngle": null
+              }
+            ]
           },
           "amused": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vex-close-amused.png",
+                "nameAngle": null
+              }
+            ]
           },
           "challenged": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vex-close-challenged.png",
+                "nameAngle": null
+              }
+            ]
           },
           "concerned": {
             "filled": false,
             "angles": []
           },
           "angry": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vex-close-angry.png",
+                "nameAngle": null
+              }
+            ]
           },
           "afraid": {
             "filled": false,
             "angles": []
           },
           "defensive": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vex-close-defensive.png",
+                "nameAngle": null
+              }
+            ]
           },
           "shocked": {
             "filled": false,
@@ -538,14 +580,20 @@
       }
     },
     "full": {
-      "filledCells": 0,
-      "emptyCells": 117,
+      "filledCells": 1,
+      "emptyCells": 116,
       "totalCells": 117,
       "grid": {
         "stand": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vex-stand-neutral.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -1034,7 +1082,7 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 0,
+        "front": 7,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1106,7 +1154,7 @@
     },
     "full": {
       "stand": {
-        "front": 2,
+        "front": 3,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1179,23 +1227,16 @@
   },
   "counts": {
     "unframed": 0,
-    "assets": 2,
+    "assets": 10,
     "unfiled": 2,
-    "filledCells": 0,
-    "emptyCells": 234,
+    "filledCells": 8,
+    "emptyCells": 226,
     "totalCombinations": 234,
-    "filledSlots": 0,
-    "emptySlots": 1170,
+    "filledSlots": 8,
+    "emptySlots": 1162,
     "totalSlots": 1170
   },
   "gaps": [
-    {
-      "framing": "close",
-      "pose": "stand",
-      "missingCells": 13,
-      "totalCells": 13,
-      "score": 1300
-    },
     {
       "framing": "close",
       "pose": "desk",
@@ -1213,9 +1254,9 @@
     {
       "framing": "full",
       "pose": "stand",
-      "missingCells": 13,
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 1040
+      "score": 960
     },
     {
       "framing": "full",
@@ -1282,6 +1323,13 @@
     },
     {
       "framing": "close",
+      "pose": "stand",
+      "missingCells": 6,
+      "totalCells": 13,
+      "score": 600
+    },
+    {
+      "framing": "close",
       "pose": "sit",
       "missingCells": 13,
       "totalCells": 13,
@@ -1320,20 +1368,6 @@
     {
       "framing": "close",
       "pose": "stand",
-      "emotion": "neutral",
-      "angle": "front",
-      "score": 10000
-    },
-    {
-      "framing": "close",
-      "pose": "stand",
-      "emotion": "wary",
-      "angle": "front",
-      "score": 9000
-    },
-    {
-      "framing": "close",
-      "pose": "stand",
       "emotion": "focused",
       "angle": "front",
       "score": 9000
@@ -1358,20 +1392,6 @@
       "emotion": "focused",
       "angle": "front",
       "score": 8100
-    },
-    {
-      "framing": "close",
-      "pose": "stand",
-      "emotion": "skeptical",
-      "angle": "front",
-      "score": 8000
-    },
-    {
-      "framing": "close",
-      "pose": "stand",
-      "emotion": "challenged",
-      "angle": "front",
-      "score": 8000
     },
     {
       "framing": "close",
@@ -1381,11 +1401,39 @@
       "score": 8000
     },
     {
+      "framing": "close",
+      "pose": "desk",
+      "emotion": "skeptical",
+      "angle": "front",
+      "score": 7200
+    },
+    {
+      "framing": "close",
+      "pose": "desk",
+      "emotion": "challenged",
+      "angle": "front",
+      "score": 7200
+    },
+    {
+      "framing": "close",
+      "pose": "hero",
+      "emotion": "wary",
+      "angle": "front",
+      "score": 7200
+    },
+    {
+      "framing": "close",
+      "pose": "hero",
+      "emotion": "focused",
+      "angle": "front",
+      "score": 7200
+    },
+    {
       "framing": "full",
       "pose": "stand",
-      "emotion": "neutral",
+      "emotion": "wary",
       "angle": "front",
-      "score": 8000
+      "score": 7200
     }
   ],
   "unfiled": [

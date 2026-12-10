@@ -485,6 +485,57 @@ export const SOURCES = [
     character: 'shinon',
     inventory: { framing: 'close', pose: 'stand', emotion: 'skeptical' },
   },
+  // Batch vex close set: the antagonist had one unlabeled file, so no Vex panel in
+  // the chapter proof could compose. Seven close busts and one full figure, all on
+  // green, same character lock as his existing plate.
+  {
+    name: 'vex-close-neutral',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'neutral' },
+  },
+  {
+    name: 'vex-close-wary',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'wary' },
+  },
+  {
+    name: 'vex-close-challenged',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'challenged' },
+  },
+  {
+    name: 'vex-close-amused',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'amused' },
+  },
+  {
+    name: 'vex-close-angry',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'angry' },
+  },
+  {
+    name: 'vex-close-skeptical',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'skeptical' },
+  },
+  {
+    name: 'vex-close-defensive',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'defensive' },
+  },
+  {
+    name: 'vex-stand-neutral',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'full', pose: 'stand', emotion: 'neutral' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.

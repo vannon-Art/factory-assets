@@ -1296,6 +1296,97 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/vex-close-amused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 84773,
+    "sha256": "dd5dbf6ebe4d4b722d2901e7dbb69ab460a2ca205591291055afa3d927e96b1c",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/9bbb9c9f-d5af-4708-a397-4262d5036d1c.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch vex close set (vex close amused), key green"
+  },
+  {
+    "path": "references/vex-close-angry.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 84405,
+    "sha256": "0145f465c69bee410f0ee4c6b666bcd38dc1a2bbc744f91a334dac7eb00f5738",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/6f6275f6-07e6-451f-816b-1db4463b489c.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch vex close set (vex close angry), key green"
+  },
+  {
+    "path": "references/vex-close-challenged.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 79172,
+    "sha256": "cf52b24732f3ba4afd8e513bc05c6f05d1cde0a295aba69965ff2f5effa93a0f",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/edb508fe-d86d-4cbf-af07-add8c157da0d.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch vex close set (vex close challenged), key green"
+  },
+  {
+    "path": "references/vex-close-defensive.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 85321,
+    "sha256": "aa36d67f0f8c742679bd2a051123e47ddf968ad4ab44e0d8025fcb74892619b1",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/83cccbda-ea83-4eea-9354-bb4c8d58d6ac.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch vex close set (vex close defensive), key green"
+  },
+  {
+    "path": "references/vex-close-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 91974,
+    "sha256": "e5db38dc1febc712fe784542830fdef794d96ed35285f0988b54f5300ed0cef9",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/3538e7f7-3980-40e1-b0ff-48a3818a6cc8.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch vex close set (vex close neutral), key green"
+  },
+  {
+    "path": "references/vex-close-skeptical.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 88552,
+    "sha256": "ee2be629d26614401f76ef354c27ec06f3866a5070177b87ae3c94e2ae1379c2",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/7a025a88-2de1-4773-ac8f-e4ce381e31a4.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch vex close set (vex close skeptical), key green"
+  },
+  {
+    "path": "references/vex-close-wary.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 77436,
+    "sha256": "d170f1b40cf9f2c645307facca4a3578e43b28ce9e2fa58a2730c89a478eafa9",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/4ec14611-b8bc-489d-a7a5-d2ab9ddcca3a.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch vex close set (vex close wary), key green"
+  },
+  {
     "path": "references/vex-stand-cold-v2.jpg",
     "kind": "reference",
     "width": 832,
@@ -1320,5 +1411,18 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/101d211c-c21e-4191-b445-2e48affdad78.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
+    "path": "references/vex-stand-neutral.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 55391,
+    "sha256": "a6597fa9c0b0e461d14a2737815c944929230a4e49a61b5b0e2ae5662195ed07",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/2ab2969e-4b95-4c88-9a48-8b80739e658f.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch vex close set (vex stand full neutral), key green"
   }
 ]
