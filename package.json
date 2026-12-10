@@ -9,6 +9,7 @@
     "assets:check": "node scripts/check.mjs",
     "assets:gallery": "node scripts/gallery.mjs",
     "assets:entry": "node scripts/new-entry.mjs",
+    "fx:build": "node scripts/fx/build.mjs",
     "test": "node --test"
   },
   "dependencies": {}

@@ -1,19 +1,40 @@
-// Prints one index entry, measured from the real file.
-// Usage: node scripts/new-entry.mjs <path> [--kind cutout] [--origin "..."] [--notes "..."] [--status keep] [--license internal]
+// Prints one index entry, measured from the real file. With --append it also
+// writes the entry into index/<family>.json, sorted, replacing an entry with the
+// same path. Width, height, bytes and sha256 always come from the file itself.
+//
+// Usage: node scripts/new-entry.mjs <path> [--kind cutout] [--origin "..."] [--notes "..."]
+//        [--status keep] [--license internal] [--corner-rule vignette] [--append]
 
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { inspectFile } from './lib/image.mjs';
+import { sortEntries } from './check.mjs';
 
 function flag(name, fallback = null) {
   const index = process.argv.indexOf(`--${name}`);
   return index > -1 && process.argv[index + 1] ? process.argv[index + 1] : fallback;
 }
 
+export function appendEntry(root, entry) {
+  const family = entry.path.split('/')[0];
+  const file = join(root, 'index', `${family}.json`);
+  let entries = [];
+  if (existsSync(file)) {
+    const parsed = JSON.parse(readFileSync(file, 'utf8'));
+    entries = Array.isArray(parsed) ? parsed : Array.isArray(parsed.entries) ? parsed.entries : [];
+  }
+  entries = entries.filter((existing) => existing.path !== entry.path);
+  entries.push(entry);
+  mkdirSync(join(root, 'index'), { recursive: true });
+  writeFileSync(file, `${JSON.stringify(sortEntries(entries), null, 2)}\n`);
+  return file;
+}
+
 function main() {
   const relative = process.argv[2];
   if (!relative || relative.startsWith('--')) {
-    console.error('usage: node scripts/new-entry.mjs <path> [--kind cutout] [--origin "..."] [--notes "..."] [--status keep]');
+    console.error('usage: node scripts/new-entry.mjs <path> [--kind cutout] [--origin "..."] [--notes "..."] [--status keep] [--append]');
     process.exit(2);
   }
   const root = resolve(process.env.ASSET_ROOT ?? process.cwd());
@@ -31,12 +52,18 @@ function main() {
     status: flag('status', 'keep'),
     notes: flag('notes', ''),
   };
+  const cornerRule = flag('corner-rule', null);
+  if (cornerRule) entry.cornerRule = cornerRule;
   if (info.alpha && info.alpha.hasAlphaChannel) {
     entry.alpha = {
       hasAlpha: info.alpha.hasAlphaChannel,
       transparentPixels: info.alpha.transparentPixels,
       cornersTransparent: info.alpha.cornersTransparent,
     };
+  }
+  if (process.argv.includes('--append')) {
+    const file = appendEntry(root, entry);
+    console.error(`appended ${path} to ${file.replace(`${root}/`, '')}`);
   }
   console.log(JSON.stringify(entry, null, 2));
 }
