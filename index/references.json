@@ -26,6 +26,19 @@
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
   },
   {
+    "path": "references/badge.jpg",
+    "kind": "reference",
+    "width": 1024,
+    "height": 1024,
+    "canvas": "own",
+    "bytes": 43172,
+    "sha256": "47784333545c07ac7cfb64f4c28442204331c874472701834a14acb2ce1a8e5e",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/997e57f0-90b9-4e9f-a9bd-fb9e80f9cfed.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch props family and renders (badge), key green"
+  },
+  {
     "path": "references/chapter01-contact-sheet.jpg",
     "kind": "reference",
     "width": 994,
@@ -37,6 +50,32 @@
     "status": "keep",
     "notes": "Contact sheet montage of the 12 cast source sheets. It montages sheets of the 880x1184 canvas, so its own canvas is 994x1608 and cannot match the family standard; canvas: own records that on purpose.",
     "canvas": "own"
+  },
+  {
+    "path": "references/data-drive.jpg",
+    "kind": "reference",
+    "width": 1024,
+    "height": 1024,
+    "canvas": "own",
+    "bytes": 39984,
+    "sha256": "7f2880aa64533fa1623d43e7e575613ce2450e8b6c140ac7d0ada1a0efe120cc",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/15468d65-3aa5-4db6-9777-7c70f6361612.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch props family and renders (data drive), key green"
+  },
+  {
+    "path": "references/door-handle.jpg",
+    "kind": "reference",
+    "width": 1024,
+    "height": 1024,
+    "canvas": "own",
+    "bytes": 44794,
+    "sha256": "536eb8ebcc15468bbfdc93cc5c3f6ad4470559b7ee8480fe26a757512acf41ad",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/b804c662-4bd6-4024-81bb-0f42f44d2de8.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close the chapter (door handle), key green"
   },
   {
     "path": "references/extra-cat-stray.jpg",
@@ -129,6 +168,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lhytaria-close-afraid.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 89455,
+    "sha256": "2859613384604fba95601a0c5cf7e02eadfbb843896d5d5adb70d7c8af300d14",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/6bc63c2d-3ab3-4f4c-ac9f-3be6193c7a0f.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 2 (lhytaria close afraid), key green"
+  },
+  {
     "path": "references/lhytaria-close-challenged.jpg",
     "kind": "reference",
     "width": 832,
@@ -140,6 +192,32 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/9781fa05-e376-4900-bfa4-1da6b6da133c.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close stand emotions (challenged), key green"
+  },
+  {
+    "path": "references/lhytaria-close-concerned.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 90202,
+    "sha256": "0a6139afb0ed5701db1134d9fa2ac225c37cb80c202c0d7de0136dc3970fcb9c",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/c6fd0311-5c0d-44e2-b873-b5300bc94ffe.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 2 (lhytaria close concerned), key green"
+  },
+  {
+    "path": "references/lhytaria-close-defensive-tq.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 89216,
+    "sha256": "a951ef251557d42da25d1114776e41d02e7228a9e409711b5352ce7b845158c5",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/7f9b5e75-c87d-4122-9ea9-055803faf8ae.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close the chapter (lhytaria close defensive tq), key green"
   },
   {
     "path": "references/lhytaria-close-desk-focused.jpg",
@@ -231,6 +309,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/38689fa8-8580-490a-a187-be11b56cc144.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close 1, key green"
+  },
+  {
+    "path": "references/lhytaria-close-shocked.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 102177,
+    "sha256": "e280dae5a47e23eaacb2ea70c46233f096fd96bab658928f8f09a1f32372d418",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/df9b53b7-ec7b-49ef-a04c-684d9f0f2c7f.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 2 (lhytaria close shocked), key green"
   },
   {
     "path": "references/lhytaria-close-skeptical-raw.jpg",
@@ -423,6 +514,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lillith-close-angry.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 103995,
+    "sha256": "0343205dd6656a958509e30354d740408583da5de6bd4928c76474d1800f37e8",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/3430a0d1-cc1d-4d4a-abcc-091da314317f.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 2 (lillith close angry), key green"
+  },
+  {
     "path": "references/lillith-close-challenged.jpg",
     "kind": "reference",
     "width": 832,
@@ -434,6 +538,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/5740bef5-054d-4c64-a7d6-76a934f4f6c6.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close stand emotions (challenged), key green"
+  },
+  {
+    "path": "references/lillith-close-defensive.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 100322,
+    "sha256": "a15cbdc3511ae7affa16b01dc4c62b6c57fbb883fcaa600fc76d648f3850dcd7",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/99d80051-7951-4697-a118-bc3c5af3c0da.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 2 (lillith close defensive), key green"
   },
   {
     "path": "references/lillith-close-desk-focused.jpg",
@@ -577,6 +694,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/c05856de-213f-422b-a4f9-e7771c98479a.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
+    "path": "references/lillith-lean-amused-v2.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 73134,
+    "sha256": "c39b40e2af18c2647fe721e8fd7aa0f2110827b0ef2a9e617594fe3769a69dde",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/565f0834-8141-459b-af68-cc12c5af75fb.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch props family and renders (lillith lean amused v2), key green"
   },
   {
     "path": "references/lillith-lean-amused.jpg",
@@ -769,6 +899,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/shinon-close-concerned.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/shinon-close-concerned.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/shinon-close-concerned-v2.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 88068,
+    "sha256": "b57630757fe5043759645b606a1e812eea4c86629a944cb13ed44ea75c2dfd04",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/cfe2f25d-23f1-4f2e-96ad-d953df560af6.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 2 (shinon close concerned v2), key green"
   },
   {
     "path": "references/shinon-close-desk-focused.jpg",
@@ -1157,6 +1300,32 @@
     "notes": "Provenance for the 4 portraits: tool, date, style and prompt per id. Not an image, so it has no pixel size."
   },
   {
+    "path": "references/vannon-close-angry-v2.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 106237,
+    "sha256": "12b9d46a03752e9c3293eaf1ced9291160867537896b03e3cfecdc338fb7044f",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/107b4d22-9861-4ec5-8a04-5618efea9736.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch props family and renders (vannon close angry v2), key green"
+  },
+  {
+    "path": "references/vannon-close-angry.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 109274,
+    "sha256": "0fd2227ea3e617ae211ad54701025782bf3bb3a7a2656a77ea06ba6522ec3826",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/b2d7abc0-76cb-4bc3-bfdf-cf998d603276.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 2 (vannon close angry), key green"
+  },
+  {
     "path": "references/vannon-close-challenged.jpg",
     "kind": "reference",
     "width": 832,
@@ -1401,6 +1570,19 @@
     "notes": "chroma green source for the keyer, batch challenged 1, key green"
   },
   {
+    "path": "references/vannon-stand-defensive.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 63504,
+    "sha256": "672b5f9bfd35e1aeae55c33f9a919ed4d970ee524657be762e496873955a95c0",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/e105f9e7-bd52-4c7d-8383-1e5031b4bf62.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch props family and renders (vannon stand defensive), key green"
+  },
+  {
     "path": "references/vannon-stand-embarrassed.jpg",
     "kind": "reference",
     "width": 832,
@@ -1450,6 +1632,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/vannon-stand-wary.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/vannon-stand-wary.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/vannon-walk-focused-v2.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 63630,
+    "sha256": "4d611da32fe6531f01669096a158f4690eddccf2bc6a964b3c9e3f31128cedb6",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/b596a1ac-ab34-4543-a141-6edec513fe4e.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch props family and renders (vannon walk focused v2), key green"
   },
   {
     "path": "references/vannon-walk-focused.jpg",
@@ -1517,6 +1712,19 @@
     "notes": "chroma green source for the keyer, batch vex close set (vex close challenged), key green"
   },
   {
+    "path": "references/vex-close-defensive-tq.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 87540,
+    "sha256": "29dd8b6b84320218923f8af6e99cc76a9eda09090d163cc33fbdfd29414a73ec",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/f87ec93a-c6f5-43bd-8fad-1e77229a0bba.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch props family and renders (vex close defensive tq), key green"
+  },
+  {
     "path": "references/vex-close-defensive.jpg",
     "kind": "reference",
     "width": 832,
@@ -1567,6 +1775,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/4ec14611-b8bc-489d-a7a5-d2ab9ddcca3a.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch vex close set (vex close wary), key green"
+  },
+  {
+    "path": "references/vex-command-challenged.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 62767,
+    "sha256": "c07ab1db08db5a0227b1f1dfaa88d7911f796dd3fd262fd0ac817c29ce3f903c",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/85d0216c-988f-4a79-8cb7-e06b1b14b97d.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch props family and renders (vex command challenged), key green"
   },
   {
     "path": "references/vex-stand-cold-v2.jpg",
@@ -1621,110 +1842,6 @@
     "notes": "chroma green source for the keyer, batch vex close set (vex stand full neutral), key green"
   },
   {
-    "path": "references/vex-walk-wary.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 64404,
-    "sha256": "813e4c6c9e839c46f090e744dd088a5ee5756224fa726c5e27d214ca281e3b05",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/07257608-45d8-47ed-aea7-cb06b4bebb3e.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch movement poses (vex walk wary), key green"
-  },
-  {
-    "path": "references/lhytaria-close-afraid.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 89455,
-    "sha256": "2859613384604fba95601a0c5cf7e02eadfbb843896d5d5adb70d7c8af300d14",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/6bc63c2d-3ab3-4f4c-ac9f-3be6193c7a0f.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch close emotions 2 (lhytaria close afraid), key green"
-  },
-  {
-    "path": "references/lhytaria-close-concerned.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 90202,
-    "sha256": "0a6139afb0ed5701db1134d9fa2ac225c37cb80c202c0d7de0136dc3970fcb9c",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/c6fd0311-5c0d-44e2-b873-b5300bc94ffe.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch close emotions 2 (lhytaria close concerned), key green"
-  },
-  {
-    "path": "references/lhytaria-close-shocked.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 102177,
-    "sha256": "e280dae5a47e23eaacb2ea70c46233f096fd96bab658928f8f09a1f32372d418",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/df9b53b7-ec7b-49ef-a04c-684d9f0f2c7f.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch close emotions 2 (lhytaria close shocked), key green"
-  },
-  {
-    "path": "references/shinon-close-concerned-v2.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 88068,
-    "sha256": "b57630757fe5043759645b606a1e812eea4c86629a944cb13ed44ea75c2dfd04",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/cfe2f25d-23f1-4f2e-96ad-d953df560af6.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch close emotions 2 (shinon close concerned v2), key green"
-  },
-  {
-    "path": "references/lillith-close-defensive.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 100322,
-    "sha256": "a15cbdc3511ae7affa16b01dc4c62b6c57fbb883fcaa600fc76d648f3850dcd7",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/99d80051-7951-4697-a118-bc3c5af3c0da.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch close emotions 2 (lillith close defensive), key green"
-  },
-  {
-    "path": "references/lillith-close-angry.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 103995,
-    "sha256": "0343205dd6656a958509e30354d740408583da5de6bd4928c76474d1800f37e8",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/3430a0d1-cc1d-4d4a-abcc-091da314317f.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch close emotions 2 (lillith close angry), key green"
-  },
-  {
-    "path": "references/vannon-close-angry.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 109274,
-    "sha256": "0fd2227ea3e617ae211ad54701025782bf3bb3a7a2656a77ea06ba6522ec3826",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/b2d7abc0-76cb-4bc3-bfdf-cf998d603276.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch close emotions 2 (vannon close angry), key green"
-  },
-  {
     "path": "references/vex-walk-challenged.jpg",
     "kind": "reference",
     "width": 832,
@@ -1738,107 +1855,16 @@
     "notes": "chroma green source for the keyer, batch close emotions 2 (vex walk challenged), key green"
   },
   {
-    "path": "references/vannon-close-angry-v2.jpg",
+    "path": "references/vex-walk-wary.jpg",
     "kind": "reference",
     "width": 832,
     "height": 1248,
     "canvas": "own",
-    "bytes": 106237,
-    "sha256": "12b9d46a03752e9c3293eaf1ced9291160867537896b03e3cfecdc338fb7044f",
+    "bytes": 64404,
+    "sha256": "813e4c6c9e839c46f090e744dd088a5ee5756224fa726c5e27d214ca281e3b05",
     "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/107b4d22-9861-4ec5-8a04-5618efea9736.jpg",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/07257608-45d8-47ed-aea7-cb06b4bebb3e.jpg",
     "status": "keep",
-    "notes": "chroma green source for the keyer, batch props family and renders (vannon close angry v2), key green"
-  },
-  {
-    "path": "references/vannon-stand-defensive.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 63504,
-    "sha256": "672b5f9bfd35e1aeae55c33f9a919ed4d970ee524657be762e496873955a95c0",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/e105f9e7-bd52-4c7d-8383-1e5031b4bf62.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch props family and renders (vannon stand defensive), key green"
-  },
-  {
-    "path": "references/vannon-walk-focused-v2.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 63630,
-    "sha256": "4d611da32fe6531f01669096a158f4690eddccf2bc6a964b3c9e3f31128cedb6",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/b596a1ac-ab34-4543-a141-6edec513fe4e.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch props family and renders (vannon walk focused v2), key green"
-  },
-  {
-    "path": "references/vex-command-challenged.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 62767,
-    "sha256": "c07ab1db08db5a0227b1f1dfaa88d7911f796dd3fd262fd0ac817c29ce3f903c",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/85d0216c-988f-4a79-8cb7-e06b1b14b97d.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch props family and renders (vex command challenged), key green"
-  },
-  {
-    "path": "references/vex-close-defensive-tq.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 87540,
-    "sha256": "29dd8b6b84320218923f8af6e99cc76a9eda09090d163cc33fbdfd29414a73ec",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/f87ec93a-c6f5-43bd-8fad-1e77229a0bba.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch props family and renders (vex close defensive tq), key green"
-  },
-  {
-    "path": "references/lillith-lean-amused-v2.jpg",
-    "kind": "reference",
-    "width": 832,
-    "height": 1248,
-    "canvas": "own",
-    "bytes": 73134,
-    "sha256": "c39b40e2af18c2647fe721e8fd7aa0f2110827b0ef2a9e617594fe3769a69dde",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/565f0834-8141-459b-af68-cc12c5af75fb.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch props family and renders (lillith lean amused v2), key green"
-  },
-  {
-    "path": "references/badge.jpg",
-    "kind": "reference",
-    "width": 1024,
-    "height": 1024,
-    "canvas": "own",
-    "bytes": 43172,
-    "sha256": "47784333545c07ac7cfb64f4c28442204331c874472701834a14acb2ce1a8e5e",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/997e57f0-90b9-4e9f-a9bd-fb9e80f9cfed.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch props family and renders (badge), key green"
-  },
-  {
-    "path": "references/data-drive.jpg",
-    "kind": "reference",
-    "width": 1024,
-    "height": 1024,
-    "canvas": "own",
-    "bytes": 39984,
-    "sha256": "7f2880aa64533fa1623d43e7e575613ce2450e8b6c140ac7d0ada1a0efe120cc",
-    "license": "internal",
-    "origin": "https://www.codebuff.com/api/v1/generate-image/15468d65-3aa5-4db6-9777-7c70f6361612.jpg",
-    "status": "keep",
-    "notes": "chroma green source for the keyer, batch props family and renders (data drive), key green"
+    "notes": "chroma green source for the keyer, batch movement poses (vex walk wary), key green"
   }
 ]

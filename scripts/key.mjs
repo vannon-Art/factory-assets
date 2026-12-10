@@ -736,6 +736,19 @@ export const SOURCES = [
     family: 'props',
     inventory: { framing: 'object' },
   },
+
+  // Close the chapter: the one angle gap with no front sibling, and the last prop.
+  {
+    name: 'lhytaria-close-defensive-tq',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'defensive', angle: 'three-quarter' },
+  },
+  {
+    name: 'door-handle',
+    family: 'props',
+    inventory: { framing: 'object' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.

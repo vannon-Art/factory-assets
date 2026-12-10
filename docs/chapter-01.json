@@ -7,7 +7,7 @@
     {
       "page": 1,
       "panels": [
-        { "height": 1.5, "bg": "backgrounds/vannon-desk-night.jpg", "fx": ["fx/fog-vignette.png"], "cast": [], "bubble": "right", "text": "23:47. The floor is quiet for once." },
+        { "height": 1.5, "bg": "backgrounds/vannon-desk-night-v2.jpg", "fx": ["fx/fog-vignette.png"], "cast": [], "bubble": "right", "text": "23:47. The floor is quiet for once." },
         { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "vannon", "pose": "desk", "framing": "close", "emotion": "neutral", "angle": "front", "x": 0.2, "scale": 0.94 }], "bubble": "right", "text": "VANNON: The drop closed twelve minutes ago." },
         { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "shinon", "pose": "desk", "framing": "close", "emotion": "neutral", "angle": "front", "x": 0.45, "scale": 0.94 }], "bubble": "left", "text": "SHINON: And you are still reading it." }
       ]
@@ -32,7 +32,7 @@
       "page": 4,
       "panels": [
         { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "skeptical", "angle": "front", "x": 0.15, "scale": 0.9 }], "bubble": "right", "text": "VANNON: Nobody came in." },
-        { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "close", "emotion": "wary", "angle": "three-quarter", "x": 0.5, "scale": 0.9 }], "bubble": "left", "text": "LHYTARIA: Nobody you saw." },
+        { "height": 1, "bg": "backgrounds/workshop-desk-close.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "close", "emotion": "wary", "angle": "front", "x": 0.5, "scale": 0.9 }], "bubble": "left", "text": "LHYTARIA: Nobody you saw." },
         { "height": 1, "bg": "backgrounds/workshop-night.jpg", "cast": [{ "character": "shinon", "pose": "arms-crossed", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.35, "scale": 0.92 }], "bubble": "right", "text": "SHINON: Then we look at the door log." }
       ]
     },
@@ -47,9 +47,9 @@
     {
       "page": 6,
       "panels": [
-        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "fx": ["fx/fog-vignette.png"], "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "profile", "x": 0.3, "scale": 0.9 }], "bubble": "left", "text": "Cold air. Rain smell. The alarm still down." },
+        { "height": 1, "bg": "backgrounds/service-door-night.jpg", "fx": ["fx/fog-vignette.png"], "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.3, "scale": 0.9 }], "bubble": "left", "text": "Cold air. Rain smell. The alarm still down." },
         { "height": 1, "bg": "backgrounds/corridor-lobby-night.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "concerned", "angle": "front", "x": 0.15, "scale": 0.9 }], "bubble": "right", "text": "VANNON: Shinon. Talk to me." },
-        { "height": 1, "bg": "backgrounds/corridor-lobby-night.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "three-quarter", "x": 0.5, "scale": 0.9 }], "bubble": "left", "text": "SHINON: Someone else is inside." }
+        { "height": 1, "bg": "backgrounds/corridor-lobby-night.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.5, "scale": 0.9 }], "bubble": "left", "text": "SHINON: Someone else is inside." }
       ]
     },
     {
@@ -144,7 +144,7 @@
       "page": 18,
       "panels": [
         { "height": 1, "bg": "backgrounds/server-room-night.jpg", "fx": ["fx/scanlines.png"], "cast": [{ "character": "lhytaria", "pose": "desk", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.15, "scale": 0.92 }], "bubble": "left", "text": "The rack answers her hand, not his." },
-        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "lhytaria", "pose": "desk", "framing": "close", "emotion": "wary", "angle": "three-quarter", "x": 0.4, "scale": 0.92 }], "bubble": "right", "text": "LHYTARIA: It is copying to a second address." },
+        { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "lhytaria", "pose": "desk", "framing": "close", "emotion": "wary", "angle": "front", "x": 0.4, "scale": 0.92 }], "bubble": "right", "text": "LHYTARIA: It is copying to a second address." },
         { "height": 1, "bg": "backgrounds/server-room-night.jpg", "cast": [{ "character": "vannon", "pose": "desk", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.2, "scale": 0.92 }], "bubble": "left", "text": "VANNON: Where." }
       ]
     },
@@ -167,8 +167,8 @@
     {
       "page": 21,
       "panels": [
-        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "profile", "x": 0.3, "scale": 0.9 }], "bubble": "right", "text": "LHYTARIA: Forty seconds." },
-        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "three-quarter", "x": 0.45, "scale": 0.9 }], "bubble": "left", "text": "VANNON: Then talk, Vex." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "lhytaria", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.3, "scale": 0.9 }], "bubble": "right", "text": "LHYTARIA: Forty seconds." },
+        { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "left", "text": "VANNON: Then talk, Vex." },
         { "height": 1, "bg": "backgrounds/server-room-rack.jpg", "cast": [{ "character": "vex", "pose": "command", "framing": "full", "emotion": "challenged", "angle": "front", "x": 0.3, "scale": 0.98 }], "bubble": "right", "text": "VEX: Give me the drive, and the floor above stays asleep." }
       ]
     },

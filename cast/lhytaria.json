@@ -45,8 +45,8 @@
   },
   "cells": {
     "close": {
-      "filledCells": 12,
-      "emptyCells": 105,
+      "filledCells": 13,
+      "emptyCells": 104,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -129,8 +129,14 @@
             ]
           },
           "defensive": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "three-quarter",
+                "path": "cutouts/lhytaria-close-defensive-tq.png",
+                "nameAngle": null
+              }
+            ]
           },
           "shocked": {
             "filled": true,
@@ -1160,7 +1166,7 @@
     "close": {
       "stand": {
         "front": 8,
-        "three-quarter": 0,
+        "three-quarter": 1,
         "profile": 0,
         "back": 0,
         "unknown": 0
@@ -1304,13 +1310,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 71,
+    "assets": 72,
     "unfiled": 50,
-    "filledCells": 20,
-    "emptyCells": 214,
+    "filledCells": 21,
+    "emptyCells": 213,
     "totalCombinations": 234,
-    "filledSlots": 20,
-    "emptySlots": 1150,
+    "filledSlots": 21,
+    "emptySlots": 1149,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1415,9 +1421,9 @@
     {
       "framing": "close",
       "pose": "stand",
-      "missingCells": 5,
+      "missingCells": 4,
       "totalCells": 13,
-      "score": 500
+      "score": 400
     },
     {
       "framing": "close",
