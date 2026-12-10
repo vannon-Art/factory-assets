@@ -129,6 +129,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lhytaria-close-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 86567,
+    "sha256": "15925ea97d624699086a7d7bfe05bbfe4b04b856157747fc1ba0444d12c9dd61",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/ff7632ac-17d2-407b-9c30-cf4dc432e7db.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 1, key green"
+  },
+  {
     "path": "references/lhytaria-close-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -152,6 +165,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/lhytaria-close-skeptical.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/lhytaria-close-skeptical.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/lhytaria-close-wary.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 94094,
+    "sha256": "587ca4e876bb7d2a4c321b9c77f729a68f1fd0978b8c7f98bb0123426f546f70",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/ad38c286-f3ee-490e-b807-b1ebd99cd3c0.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 1, key green"
   },
   {
     "path": "references/lhytaria-edit-focused-raw.jpg",
@@ -293,6 +319,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lillith-close-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 94622,
+    "sha256": "5808c4958473741ae5085280b11c3d6f791f32faf1629b61bf13ce7ea4350c47",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/d41d8a7a-630c-4136-984b-8f9728843c7b.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 1, key green"
+  },
+  {
     "path": "references/lillith-close-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -304,6 +343,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/f020a1b4-4c91-49e4-af2e-0ce15b020f29.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close 1, key green"
+  },
+  {
+    "path": "references/lillith-close-wary.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 95002,
+    "sha256": "10f99b9fbe35d4b01a8ee0dff32490d55b25e173162ed4995109001adb287986",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/f04bc72e-2c99-47e0-bbcd-c869d401ffd7.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 1, key green"
   },
   {
     "path": "references/lillith-hero-heroic.jpg",
@@ -446,6 +498,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/shinon-close-focused-red.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 76773,
+    "sha256": "dd55a7098588ae9796de60ecea33ed48274540eda727c2d32dd18a322826f400",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/f31760fd-2503-4b3b-88bf-e1a798dda480.jpg",
+    "status": "keep",
+    "notes": "chroma red source for the keyer, batch close emotions 1, key red"
+  },
+  {
     "path": "references/shinon-close-neutral-red.jpg",
     "kind": "reference",
     "width": 832,
@@ -457,6 +522,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/8c7d018b-b92a-4795-aa0d-8ac3851baf55.jpg",
     "status": "keep",
     "notes": "chroma red source for the keyer, batch close 1, key red"
+  },
+  {
+    "path": "references/shinon-close-wary-red.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 87901,
+    "sha256": "0c9e514527eb5ddadba5512b53d920b2dccff631f0654af3540dfebadaf1d2d0",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/b92cab3b-f97c-47a4-8953-7a95bb5849d6.jpg",
+    "status": "keep",
+    "notes": "chroma red source for the keyer, batch close emotions 1, key red"
   },
   {
     "path": "references/shinon-command-raw.jpg",
@@ -675,6 +753,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/vannon-close-focused.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 99801,
+    "sha256": "c75bcaf76589da842b1afa912a966fc3ba85de6786d90f0cbe35c449b805a2a5",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/9aa04772-75f9-4482-a444-dfd73d01b5e7.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 1, key green"
+  },
+  {
     "path": "references/vannon-close-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -686,6 +777,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/f639ffa6-e5b2-4927-ba85-0ac0c0042025.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close 1, key green"
+  },
+  {
+    "path": "references/vannon-close-wary.jpg",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 96507,
+    "sha256": "ca6e21c7ee90e8d6e2e325ea7602b9e12008ecd703ef518c5c464055f274ea4f",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/dfcd5f0a-ae0a-4e4f-8a36-0873ceddaefe.jpg",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, batch close emotions 1, key green"
   },
   {
     "path": "references/vannon-desk-guarded-raw.jpg",

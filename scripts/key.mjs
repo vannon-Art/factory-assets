@@ -242,6 +242,58 @@ export const SOURCES = [
     key: 'red',
     inventory: { emotion: 'challenged' },
   },
+  // Batch close emotions 1: wary and focused for all four leads, close framing.
+  // Shinon is on red again, with a solid hair mass in the prompt.
+  {
+    name: 'vannon-close-wary',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'wary' },
+  },
+  {
+    name: 'shinon-close-wary-red',
+    family: 'cutouts',
+    character: 'shinon',
+    key: 'red',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'wary' },
+  },
+  {
+    name: 'lhytaria-close-wary',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'wary' },
+  },
+  {
+    name: 'lillith-close-wary',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'wary' },
+  },
+  {
+    name: 'vannon-close-focused',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'focused' },
+  },
+  {
+    name: 'shinon-close-focused-red',
+    family: 'cutouts',
+    character: 'shinon',
+    key: 'red',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'focused' },
+  },
+  {
+    name: 'lhytaria-close-focused',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'focused' },
+  },
+  {
+    name: 'lillith-close-focused',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'focused' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.

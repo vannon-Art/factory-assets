@@ -45,8 +45,8 @@
   },
   "cells": {
     "close": {
-      "filledCells": 2,
-      "emptyCells": 115,
+      "filledCells": 3,
+      "emptyCells": 114,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -63,6 +63,11 @@
           "wary": {
             "filled": true,
             "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-close-wary.png",
+                "nameAngle": null
+              },
               {
                 "angle": "unknown",
                 "path": "cutouts/tpl-vannon-wary-standard-close-a.png",
@@ -96,8 +101,14 @@
             ]
           },
           "focused": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-close-focused.png",
+                "nameAngle": null
+              }
+            ]
           },
           "skeptical": {
             "filled": false,
@@ -1144,7 +1155,7 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 1,
+        "front": 3,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1289,13 +1300,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 59,
+    "assets": 61,
     "unfiled": 39,
-    "filledCells": 10,
-    "emptyCells": 224,
+    "filledCells": 11,
+    "emptyCells": 223,
     "totalCombinations": 234,
-    "filledSlots": 10,
-    "emptySlots": 1160,
+    "filledSlots": 12,
+    "emptySlots": 1158,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1308,17 +1319,17 @@
     },
     {
       "framing": "close",
-      "pose": "stand",
-      "missingCells": 11,
-      "totalCells": 13,
-      "score": 1100
-    },
-    {
-      "framing": "close",
       "pose": "hero",
       "missingCells": 13,
       "totalCells": 13,
       "score": 1040
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "missingCells": 10,
+      "totalCells": 13,
+      "score": 1000
     },
     {
       "framing": "full",
@@ -1429,13 +1440,6 @@
   "wanted": [
     {
       "framing": "close",
-      "pose": "stand",
-      "emotion": "focused",
-      "angle": "front",
-      "score": 9000
-    },
-    {
-      "framing": "close",
       "pose": "desk",
       "emotion": "neutral",
       "angle": "front",
@@ -1494,6 +1498,13 @@
       "framing": "close",
       "pose": "hero",
       "emotion": "wary",
+      "angle": "front",
+      "score": 7200
+    },
+    {
+      "framing": "close",
+      "pose": "hero",
+      "emotion": "focused",
       "angle": "front",
       "score": 7200
     }
