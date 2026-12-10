@@ -1,0 +1,229 @@
+// Real chroma keyer: a JPEG figure on flat #00ff00 becomes an RGBA cut-out.
+//
+// Read with sharp, decide with hue and saturation, never with a hard-coded
+// rectangle. A pixel is keyed when it sits near the chroma hue (120 degrees)
+// with real saturation; the band between `solid` and `clear` gets a partial
+// alpha so the silhouette keeps an anti-aliased edge instead of a stair-step.
+// The green that survives on the edge pixels is despilled by capping the green
+// channel at max(red, blue).
+//
+// Nothing here reads the clock, the locale or a random source, and the PNG is
+// written by scripts/lib/png.mjs (fixed filter, one IDAT, no timestamp), so two
+// runs on the same input write byte-identical files.
+//
+// Usage: node scripts/key.mjs [--in inbox] [--out extras] [--margin 4]
+
+import { mkdirSync, readdirSync, writeFileSync } from 'node:fs';
+import { basename, extname, join, resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import sharp from 'sharp';
+import { writePng } from './lib/png.mjs';
+
+// The chroma reference. Not a sample of one image: #00ff00 is hue 120, sat 1.
+export const CHROMA = { hue: 120, hueSpan: 55, minValue: 0.25 };
+
+// Key score bands. score >= clear -> alpha 0, score <= solid -> alpha 255,
+// between the two a linear ramp. These are keyer settings, not per-file fixes.
+export const ALPHA = { clear: 0.55, solid: 0.28 };
+
+// Despill starts above this score so untouched interior pixels keep their colour.
+export const DESPILL_FROM = 0.12;
+
+export const MARGIN = 4;
+
+// The six figures of this family. The role travels with the name so the index
+// note is generated from the same table the keyer used.
+export const FIGURES = [
+  { name: 'extra-salaryman-umbrella', role: 'tired office worker with a closed umbrella' },
+  { name: 'extra-courier-phone', role: 'courier with backpack and phone' },
+  { name: 'extra-guard-cap', role: 'broad security guard with cap' },
+  { name: 'extra-woman-jacket', role: 'young woman, hands in pockets' },
+  { name: 'extra-oldman-cane', role: 'old man with a cane' },
+  { name: 'extra-cat-stray', role: 'wet stray cat' },
+];
+
+// r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.
+export function hsv(r, g, b) {
+  const max = Math.max(r, g, b);
+  const min = Math.min(r, g, b);
+  const delta = max - min;
+  const value = max / 255;
+  const saturation = max === 0 ? 0 : delta / max;
+  let hue = 0;
+  if (delta > 0) {
+    if (max === r) hue = 60 * (((g - b) / delta) % 6);
+    else if (max === g) hue = 60 * ((b - r) / delta + 2);
+    else hue = 60 * ((r - g) / delta + 4);
+  }
+  if (hue < 0) hue += 360;
+  return { hue, saturation, value };
+}
+
+// How close a pixel is to the chroma green, 0..1. Hue distance is circular and
+// weighted down, saturation scales it, and a very dark pixel cannot be the flat
+// bright background even when its hue is close.
+export function keyScore(r, g, b) {
+  const { hue, saturation, value } = hsv(r, g, b);
+  const distance = Math.abs(hue - CHROMA.hue);
+  const circular = Math.min(distance, 360 - distance);
+  const hueWeight = Math.max(0, 1 - circular / CHROMA.hueSpan);
+  const valueWeight = Math.min(1, value / CHROMA.minValue);
+  return saturation * hueWeight * valueWeight;
+}
+
+export function alphaFor(score) {
+  if (score >= ALPHA.clear) return 0;
+  if (score <= ALPHA.solid) return 255;
+  return Math.round((255 * (ALPHA.clear - score)) / (ALPHA.clear - ALPHA.solid));
+}
+
+// RGBA pixels in, keyed RGBA pixels out, plus the content box before the margin.
+export function keyPixels(input, width, height, { margin = MARGIN } = {}) {
+  const out = new Uint8ClampedArray(input.length);
+  let softEdge = 0;
+  let minX = width;
+  let minY = height;
+  let maxX = -1;
+  let maxY = -1;
+
+  for (let y = 0; y < height; y += 1) {
+    for (let x = 0; x < width; x += 1) {
+      const i = (y * width + x) * 4;
+      const r = input[i];
+      const g = input[i + 1];
+      const b = input[i + 2];
+      const score = keyScore(r, g, b);
+      const alpha = alphaFor(score);
+
+      let red = r;
+      let green = g;
+      let blue = b;
+      if (alpha === 0) {
+        // Straight-alpha pixels that nobody sees: black keeps a green halo out
+        // of the bilinear filter when the cut-out is scaled.
+        red = 0;
+        green = 0;
+        blue = 0;
+      } else {
+        if (alpha < 255) softEdge += 1;
+        if (score > DESPILL_FROM) {
+          const cap = Math.max(red, blue);
+          if (green > cap) green = cap;
+        }
+        if (x < minX) minX = x;
+        if (y < minY) minY = y;
+        if (x > maxX) maxX = x;
+        if (y > maxY) maxY = y;
+      }
+      out[i] = red;
+      out[i + 1] = green;
+      out[i + 2] = blue;
+      out[i + 3] = alpha;
+    }
+  }
+
+  if (maxX < 0) return { pixels: out, width, height, empty: true, softEdge: 0, box: null };
+
+  const box = {
+    x: Math.max(0, minX - margin),
+    y: Math.max(0, minY - margin),
+    width: Math.min(width, maxX + 1 + margin) - Math.max(0, minX - margin),
+    height: Math.min(height, maxY + 1 + margin) - Math.max(0, minY - margin),
+  };
+
+  const cropped = new Uint8ClampedArray(box.width * box.height * 4);
+  let open = 0;
+  let soft = 0;
+  for (let y = 0; y < box.height; y += 1) {
+    for (let x = 0; x < box.width; x += 1) {
+      const from = ((y + box.y) * width + (x + box.x)) * 4;
+      const to = (y * box.width + x) * 4;
+      cropped[to] = out[from];
+      cropped[to + 1] = out[from + 1];
+      cropped[to + 2] = out[from + 2];
+      cropped[to + 3] = out[from + 3];
+      if (out[from + 3] > 0) open += 1;
+      if (out[from + 3] > 0 && out[from + 3] < 255) soft += 1;
+    }
+  }
+
+  return {
+    pixels: cropped,
+    width: box.width,
+    height: box.height,
+    empty: false,
+    softEdge: soft,
+    box: { x: minX, y: minY, width: maxX - minX + 1, height: maxY - minY + 1 },
+    cropped: box,
+    coverage: (open / (box.width * box.height)) * 100,
+  };
+}
+
+function flag(name, fallback) {
+  const index = process.argv.indexOf(`--${name}`);
+  return index > -1 && process.argv[index + 1] ? process.argv[index + 1] : fallback;
+}
+
+async function readRgba(file) {
+  const { data, info } = await sharp(file, { failOn: 'error' }).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  if (info.channels !== 4) throw new Error(`${file}: ${info.channels} channels after ensureAlpha, want 4`);
+  return { data, width: info.width, height: info.height };
+}
+
+async function main() {
+  const root = resolve(process.argv[2] ?? process.cwd());
+  const inDir = resolve(root, flag('in', 'inbox'));
+  const outDir = resolve(root, flag('out', 'extras'));
+  const margin = Number(flag('margin', String(MARGIN)));
+  const present = new Set(readdirSync(inDir).map((file) => file.toLowerCase()));
+
+  const missing = FIGURES.filter((figure) => !present.has(`${figure.name}.jpg`) && !present.has(`${figure.name}.jpeg`));
+  if (missing.length) {
+    console.error(`missing source(s) in ${inDir}: ${missing.map((figure) => `${figure.name}.jpg`).join(', ')}`);
+    process.exit(1);
+  }
+
+  mkdirSync(outDir, { recursive: true });
+  const report = [];
+  for (const figure of FIGURES) {
+    const source = present.has(`${figure.name}.jpg`) ? join(inDir, `${figure.name}.jpg`) : join(inDir, `${figure.name}.jpeg`);
+    const { data, width, height } = await readRgba(source);
+    const keyed = keyPixels(data, width, height, { margin });
+    if (keyed.empty) {
+      console.error(`${figure.name}: every pixel keyed out, nothing to write`);
+      process.exit(1);
+    }
+    const file = join(outDir, `${figure.name}.png`);
+    writeFileSync(file, writePng(keyed.pixels, keyed.width, keyed.height));
+    report.push({
+      name: figure.name,
+      role: figure.role,
+      source: `${width}x${height}`,
+      width: keyed.width,
+      height: keyed.height,
+      box: keyed.box,
+      coverage: keyed.coverage,
+      softEdge: keyed.softEdge,
+    });
+  }
+
+  for (const row of report) {
+    const box = `${row.box.x},${row.box.y} ${row.box.width}x${row.box.height}`;
+    console.log(
+      `${row.name.padEnd(26)} ${row.source} -> ${row.width}x${row.height}  coverage ${row.coverage.toFixed(2)}%  bbox ${box}  soft edge ${row.softEdge} px`,
+    );
+  }
+  console.log('');
+  for (const row of report) {
+    console.log(
+      `node scripts/new-entry.mjs extras/${row.name}.png --kind extra --origin "Freebuff image model, chroma green keyed by scripts/key.mjs" --notes "${row.role}, coverage ${row.coverage.toFixed(2)}%, soft edge ${row.softEdge} px, ${'<defect or none>'}" --role "${row.role}" --view front --has-text false --canvas own --append`,
+    );
+  }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((error) => {
+    console.error(error.message);
+    process.exit(1);
+  });
+}

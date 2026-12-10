@@ -1,0 +1,128 @@
+[
+  {
+    "path": "extras/extra-cat-stray.png",
+    "kind": "extra",
+    "width": 744,
+    "height": 1072,
+    "bytes": 987184,
+    "sha256": "2cd3c19affeab3817f5e0c1a319e7a8aaa842a0ef07e16116d20e993829746bd",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "wet stray cat, coverage 49.81%, soft edge 29693 px, bbox 56,64 736x1064, green ground shadow kept under the paw line plus green-tinted puddle specks",
+    "role": "wet stray cat",
+    "view": "front",
+    "hasText": false,
+    "canvas": "own",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 400331,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "extras/extra-courier-phone.png",
+    "kind": "extra",
+    "width": 399,
+    "height": 1162,
+    "bytes": 479410,
+    "sha256": "4b944e9968e8b9ffc82747c49e0dc7b6a4ae2dc7b276cbbb25391bfef92bec72",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "courier with backpack and phone, coverage 57.14%, soft edge 11589 px, bbox 231,58 391x1154, no green fringe; ground shadow keyed to faint grey under the shoes",
+    "role": "courier with backpack and phone",
+    "view": "front",
+    "hasText": false,
+    "canvas": "own",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 198710,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "extras/extra-guard-cap.png",
+    "kind": "extra",
+    "width": 363,
+    "height": 1151,
+    "bytes": 428012,
+    "sha256": "c567beb80ee3d3c84ab1b7b7f2a296e393a679a6227ef7aae5198239bc1ff18a",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "broad security guard with cap, coverage 56.55%, soft edge 2517 px, bbox 237,58 355x1143, none",
+    "role": "broad security guard with cap",
+    "view": "front",
+    "hasText": false,
+    "canvas": "own",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 181537,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "extras/extra-oldman-cane.png",
+    "kind": "extra",
+    "width": 436,
+    "height": 1117,
+    "bytes": 521610,
+    "sha256": "6bc0dc2b3c0f6410aa2a267ba416ecef7a537681b719bb9acdd541be2186a3b9",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "old man with a cane, coverage 64.55%, soft edge 2823 px, bbox 201,79 428x1109, none",
+    "role": "old man with a cane",
+    "view": "front",
+    "hasText": false,
+    "canvas": "own",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 172634,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "extras/extra-salaryman-umbrella.png",
+    "kind": "extra",
+    "width": 562,
+    "height": 1154,
+    "bytes": 510716,
+    "sha256": "579fd0a2d863aae817601bfda4661b116e11964a84f3004601b9d9f236b356ed",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "tired office worker with a closed umbrella, coverage 42.13%, soft edge 4789 px, bbox 149,51 554x1146, green-tinted rain streaks kept beside the torso and under the canopy, detached from the silhouette",
+    "role": "tired office worker with a closed umbrella",
+    "view": "front",
+    "hasText": false,
+    "canvas": "own",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 375299,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "extras/extra-woman-jacket.png",
+    "kind": "extra",
+    "width": 307,
+    "height": 1161,
+    "bytes": 352288,
+    "sha256": "8982869599703787feae2268969c6e097cd93193ccc16db6c957c281f87b247d",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "young woman, hands in pockets, coverage 54.88%, soft edge 2883 px, bbox 266,63 299x1153, none",
+    "role": "young woman, hands in pockets",
+    "view": "front",
+    "hasText": false,
+    "canvas": "own",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 160837,
+      "cornersTransparent": true
+    }
+  }
+]

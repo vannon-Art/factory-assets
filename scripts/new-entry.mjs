@@ -57,6 +57,16 @@ function main() {
   };
   const cornerRule = flag('corner-rule', null);
   if (cornerRule) entry.cornerRule = cornerRule;
+  // Optional metadata a family needs on top of the common fields. They are only
+  // written when the flag is given, so other families keep their entry shape.
+  const role = flag('role', null);
+  if (role) entry.role = role;
+  const view = flag('view', null);
+  if (view) entry.view = view;
+  const hasText = flag('has-text', null);
+  if (hasText !== null) entry.hasText = hasText === 'true';
+  const canvas = flag('canvas', null);
+  if (canvas) entry.canvas = canvas;
   if (info.alpha && info.alpha.hasAlphaChannel) {
     entry.alpha = {
       hasAlpha: info.alpha.hasAlphaChannel,
