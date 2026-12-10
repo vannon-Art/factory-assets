@@ -1,0 +1,39 @@
+{
+  "id": "workshop",
+  "label": "Workshop",
+  "plate": "backgrounds/workshop-night.jpg",
+  "status": "verified",
+  "anchors": [
+    "two hanging dome lamps on cords",
+    "shelves of cardboard boxes on the left",
+    "a wooden workbench covered with hand tools",
+    "a large motor with coiled cables on the floor",
+    "a window onto the night street on the right"
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "name": "room corner",
+      "camera": "wide eye level from the room corner by the window",
+      "freeSpace": "the tiled floor in the lower third, the bench and shelves behind"
+    },
+    {
+      "id": 2,
+      "name": "bench side",
+      "camera": "45 degrees from the workbench",
+      "freeSpace": "the bench top on the left, the motor on the floor on the right"
+    },
+    {
+      "id": 3,
+      "name": "from above",
+      "camera": "high angle from under the hanging lamps looking down",
+      "freeSpace": "the bench tools and the floor cables below"
+    },
+    {
+      "id": 4,
+      "name": "floor level",
+      "camera": "low angle from the floor beside the motor",
+      "freeSpace": "the coiled cables in the foreground, the bench above"
+    }
+  ]
+}

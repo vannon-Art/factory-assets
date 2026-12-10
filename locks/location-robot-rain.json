@@ -1,0 +1,39 @@
+{
+  "id": "robot-rain",
+  "label": "Delivery robot in rain",
+  "plate": "backgrounds/robot-rain-night.jpg",
+  "status": "verified",
+  "anchors": [
+    "a broken white servo robot slumped against a shutter",
+    "a red lamp glowing on the wall above it",
+    "a bundle of black cables crossing the upper frame",
+    "a smoking drain grate on the right pavement",
+    "wet asphalt mirroring the robot"
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "name": "shutter front",
+      "camera": "wide eye level at the robot against the shutter",
+      "freeSpace": "the wet asphalt in the lower third, the red lamp above"
+    },
+    {
+      "id": 2,
+      "name": "street side",
+      "camera": "45 degrees from the street side",
+      "freeSpace": "the shutter rows on the left, the robot on the right"
+    },
+    {
+      "id": 3,
+      "name": "from above",
+      "camera": "high angle from the shutter housing looking down",
+      "freeSpace": "the pavement reflection and the robot below"
+    },
+    {
+      "id": 4,
+      "name": "pavement level",
+      "camera": "low angle from the asphalt at the kerb",
+      "freeSpace": "the mirrored reflection in the foreground, the robot above"
+    }
+  ]
+}

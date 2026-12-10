@@ -14,8 +14,9 @@ import { CUTOUT_FAMILY, inventoryViolations } from './lib/matrix.mjs';
 export const NAME_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*(\.[a-z0-9]+)$/;
 
 // Folders that are not asset families. `cast/` holds generated character packs
-// built from index/cutouts.json, not assets, so it is not a family.
-export const NOT_A_FAMILY = new Set(['index', 'licenses', 'inbox', 'scripts', 'node_modules', 'cast']);
+// built from index/cutouts.json, not assets, so it is not a family. `locks/`
+// holds prompt lock files and `docs/` holds text; neither is an asset.
+export const NOT_A_FAMILY = new Set(['index', 'licenses', 'inbox', 'scripts', 'node_modules', 'cast', 'locks', 'docs']);
 
 const DEFAULT_KIND = {
   cutouts: 'cutout',

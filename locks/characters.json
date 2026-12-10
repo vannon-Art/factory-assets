@@ -1,0 +1,56 @@
+{
+  "format": "factory-assets.locks.characters/1",
+  "source": "Webkit-Factory assets/chapter01/v2/cast/cast.json referenceLock, copied 2026-12-10. No feature was added.",
+  "paletteSource": "palettes/chapter01-pov.json",
+  "characters": {
+    "vannon": {
+      "id": "vannon",
+      "name": "Vannon",
+      "identity": "junger Entwickler, 27",
+      "hair": "dunkelbraun, unordentlich",
+      "eyes": "Amber",
+      "face": "leichte Stoppeln",
+      "outfit": "braune Techwear-Jacke, dunkle Hose, schwarze Boots",
+      "palette": {
+        "key": "#38bdf8",
+        "fill": "#02070d"
+      }
+    },
+    "shinon": {
+      "id": "shinon",
+      "name": "Shinon",
+      "identity": "Orchestratorin",
+      "hair": "silberweiß, hoher Dutt mit losen Seitensträhnen",
+      "eyes": "klares Blau",
+      "outfit": "schwarzer hochgeschlossener Tactical-Anzug mit Cyan-Kanten",
+      "palette": {
+        "key": "#34d399",
+        "fill": "#02070d"
+      }
+    },
+    "lhytaria": {
+      "id": "lhytaria",
+      "name": "Lhytaria",
+      "identity": "Edit-Expertin",
+      "hair": "dunkles Marineblau mit violetten Highlights, lang",
+      "eyes": "Violett",
+      "outfit": "schwarzer Editor-Anzug, silberne Verschlüsse, fingerlose Handschuhe",
+      "palette": {
+        "key": "#fbbf24",
+        "fill": "#02070d"
+      }
+    },
+    "lillith": {
+      "id": "lillith",
+      "name": "Lillith",
+      "identity": "Adversarial Reviewer",
+      "hair": "langes Magenta-Violett",
+      "eyes": "Violett",
+      "outfit": "schwarzer asymmetrischer Mantel mit violettem Futter und Silberkette",
+      "palette": {
+        "key": "#e879f9",
+        "fill": "#02070d"
+      }
+    }
+  }
+}
