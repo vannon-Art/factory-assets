@@ -1,0 +1,218 @@
+[
+  {
+    "path": "cutouts/lhytaria-arms-crossed.png",
+    "kind": "cutout",
+    "width": 377,
+    "height": 1175,
+    "bytes": 347340,
+    "sha256": "8a70ea6b7cb9d17a66776cad02424b0bb75df6ac5c9467928a58017c32b66627",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/lhytaria-arms-crossed.png (copied as-is on 2026-12-10). Cut there from cast/raw/lhytaria-arms-crossed.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "keep",
+    "notes": "alpha measured: 222904 fully transparent px, 9324 semi px, min alpha 0, corners 4/4 transparent.",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 222904,
+      "translucentPixels": 9324,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lhytaria-close-skeptical.png",
+    "kind": "cutout",
+    "width": 904,
+    "height": 1182,
+    "bytes": 1180496,
+    "sha256": "7f01f5826dc6821aaeed12fab2c351b3fb9a8c9e137c7b8698c58cd99bdbacde",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/lhytaria-close-skeptical.png (copied as-is on 2026-12-10). Cut there from cast/raw/lhytaria-close-skeptical.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "keep",
+    "notes": "alpha measured: 278362 fully transparent px, 9104 semi px, min alpha 0, corners 4/4 transparent.",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 278362,
+      "translucentPixels": 9104,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lhytaria-edit-focused.png",
+    "kind": "cutout",
+    "width": 567,
+    "height": 1170,
+    "bytes": 425023,
+    "sha256": "28ffa5a5492dac46ae7e91c3f7c620a2df4729290c7e8817ef064c253168049f",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/lhytaria-edit-focused.png (copied as-is on 2026-12-10). Cut there from cast/raw/lhytaria-edit-focused.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "keep",
+    "notes": "alpha measured: 422329 fully transparent px, 11478 semi px, min alpha 0, corners 4/4 transparent.",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 422329,
+      "translucentPixels": 11478,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lillith-challenge.png",
+    "kind": "cutout",
+    "width": 681,
+    "height": 1142,
+    "bytes": 616590,
+    "sha256": "7bcd646f0c11d06b65f68b8c46a46d8df116fe5590c495fd45024806df12bdb7",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/lillith-challenge.png (copied as-is on 2026-12-10). Cut there from cast/raw/lillith-challenge.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "keep",
+    "notes": "alpha measured: 440022 fully transparent px, 12961 semi px, min alpha 0, corners 4/4 transparent. Old bright-fringe ratio 0.2774 (tools/ingest report; the Node finish cleans it at compose time).",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 440022,
+      "translucentPixels": 12961,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lillith-close-amused.png",
+    "kind": "cutout",
+    "width": 876,
+    "height": 1206,
+    "bytes": 1307880,
+    "sha256": "f4a2c0b08f299271267a3fba1a5c03bbfa122c357b91319eeb8ea4a78517c2a3",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/lillith-close-amused.png (copied as-is on 2026-12-10). Cut there from cast/raw/lillith-close-amused.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "keep",
+    "notes": "alpha measured: 355426 fully transparent px, 14598 semi px, min alpha 0, corners 4/4 transparent. Old bright-fringe ratio 0.2859 (tools/ingest report; the Node finish cleans it at compose time).",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 355426,
+      "translucentPixels": 14598,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lillith-lean-smirk.png",
+    "kind": "cutout",
+    "width": 408,
+    "height": 1168,
+    "bytes": 428967,
+    "sha256": "e915ae87a475d4673041db0cfb460ea352af03a6a07477f10d22cce4a053aa59",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/lillith-lean-smirk.png (copied as-is on 2026-12-10). Cut there from cast/raw/lillith-lean-smirk.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "keep",
+    "notes": "alpha measured: 217727 fully transparent px, 8561 semi px, min alpha 0, corners 4/4 transparent. Old bright-fringe ratio 0.2049 (tools/ingest report; the Node finish cleans it at compose time).",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 217727,
+      "translucentPixels": 8561,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/shinon-close-concerned.png",
+    "kind": "cutout",
+    "width": 846,
+    "height": 1190,
+    "bytes": 1052438,
+    "sha256": "492e2b13729003beaaae54c6de59c88073daffa1afb066d83720ce1c33118c5e",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/shinon-close-concerned.png (copied as-is on 2026-12-10). Cut there from cast/raw/shinon-close-concerned.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "keep",
+    "notes": "alpha measured: 363395 fully transparent px, 13456 semi px, min alpha 0, corners 4/4 transparent.",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 363395,
+      "translucentPixels": 13456,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/shinon-command.png",
+    "kind": "cutout",
+    "width": 426,
+    "height": 1172,
+    "bytes": 349227,
+    "sha256": "229a04e91c0e6dfd3960752ae2e44d72dc57d537ff6e890962a5e06ddee7f9ee",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/shinon-command.png (copied as-is on 2026-12-10). Cut there from cast/raw/shinon-command.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "keep",
+    "notes": "alpha measured: 292120 fully transparent px, 11746 semi px, min alpha 0, corners 4/4 transparent.",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 292120,
+      "translucentPixels": 11746,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/shinon-terminal-neutral.png",
+    "kind": "cutout",
+    "width": 289,
+    "height": 1151,
+    "bytes": 343169,
+    "sha256": "8f189520e9ba935eb9a2b25103c49bc73e2f1a76dc18e84bb66b039948840fbe",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/shinon-terminal-neutral.png (copied as-is on 2026-12-10). Cut there from cast/raw/shinon-terminal-neutral.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "keep",
+    "notes": "alpha measured: 151001 fully transparent px, 10111 semi px, min alpha 0, corners 4/4 transparent.",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 151001,
+      "translucentPixels": 10111,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/vannon-close-defensive.png",
+    "kind": "cutout",
+    "width": 890,
+    "height": 1148,
+    "bytes": 1164668,
+    "sha256": "9f34a7984593baa7be6b811bbf903f246fb38dbcc02eeaf7f2afe2ad91ced8e1",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/vannon-close-defensive.png (copied as-is on 2026-12-10). Cut there from cast/raw/vannon-close-defensive.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "keep",
+    "notes": "alpha measured: 390884 fully transparent px, 10386 semi px, min alpha 0, corners 4/4 transparent. Old bright-fringe ratio 0.1534 (tools/ingest report; the Node finish cleans it at compose time).",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 390884,
+      "translucentPixels": 10386,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/vannon-desk-guarded.png",
+    "kind": "cutout",
+    "width": 588,
+    "height": 1163,
+    "bytes": 703419,
+    "sha256": "23cc210e56e182a12c1b6fd9f329a66a33c7105e06fe4551e650b5814b326b1d",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/vannon-desk-guarded.png (copied as-is on 2026-12-10). Cut there from cast/raw/vannon-desk-guarded.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "keep",
+    "notes": "alpha measured: 327243 fully transparent px, 14123 semi px, min alpha 0, corners 4/4 transparent. Old bright-fringe ratio 0.2796 (tools/ingest report; the Node finish cleans it at compose time).",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 327243,
+      "translucentPixels": 14123,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/vannon-stand-wary.png",
+    "kind": "cutout",
+    "width": 400,
+    "height": 1182,
+    "bytes": 423870,
+    "sha256": "778ac2f0c1f5e11d5e5c267cc364d5f29446e9e79e9a9c35715a7f899526f716",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/vannon-stand-wary.png (copied as-is on 2026-12-10). Cut there from cast/raw/vannon-stand-wary.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "keep",
+    "notes": "alpha measured: 231419 fully transparent px, 9415 semi px, min alpha 0, corners 4/4 transparent. Old bright-fringe ratio 0.1757 (tools/ingest report; the Node finish cleans it at compose time).",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 231419,
+      "translucentPixels": 9415,
+      "cornersTransparent": true
+    }
+  }
+]
