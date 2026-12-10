@@ -580,8 +580,8 @@
       }
     },
     "full": {
-      "filledCells": 2,
-      "emptyCells": 115,
+      "filledCells": 3,
+      "emptyCells": 114,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -628,8 +628,14 @@
             "angles": []
           },
           "defensive": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vex-stand-defensive.png",
+                "nameAngle": null
+              }
+            ]
           },
           "shocked": {
             "filled": false,
@@ -1160,7 +1166,7 @@
     },
     "full": {
       "stand": {
-        "front": 3,
+        "front": 4,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1233,13 +1239,13 @@
   },
   "counts": {
     "unframed": 0,
-    "assets": 11,
+    "assets": 12,
     "unfiled": 2,
-    "filledCells": 9,
-    "emptyCells": 225,
+    "filledCells": 10,
+    "emptyCells": 224,
     "totalCombinations": 234,
-    "filledSlots": 9,
-    "emptySlots": 1161,
+    "filledSlots": 10,
+    "emptySlots": 1160,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1256,13 +1262,6 @@
       "missingCells": 13,
       "totalCells": 13,
       "score": 1040
-    },
-    {
-      "framing": "full",
-      "pose": "stand",
-      "missingCells": 12,
-      "totalCells": 13,
-      "score": 960
     },
     {
       "framing": "full",
@@ -1284,6 +1283,13 @@
       "missingCells": 13,
       "totalCells": 13,
       "score": 910
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
+      "missingCells": 11,
+      "totalCells": 13,
+      "score": 880
     },
     {
       "framing": "full",

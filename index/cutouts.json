@@ -854,6 +854,32 @@
     }
   },
   {
+    "path": "cutouts/lillith-guard-defensive.png",
+    "kind": "cutout",
+    "width": 485,
+    "height": 1197,
+    "canvas": "own",
+    "bytes": 490968,
+    "sha256": "fdc4fe88c5a53b37aafb238cce8ccf3327d5e32ce3ebe5ecdb7d257e7038d36b",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith guard defensive, key green, coverage 50.07%, soft edge 3348 px, bbox 170,38 477x1189, none; one opaque part. Palm out, feet apart, chin level. Reads defensive. Wardrobe note: this is a long coat over a grey top and thigh-highs, not the blazer and trousers of her other files, so her costume drifts here. All four corners transparent",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "guard",
+    "emotion": "defensive",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 289854,
+      "cornersTransparent": true
+    },
+    "framing": "full"
+  },
+  {
     "path": "cutouts/lillith-hero-heroic.png",
     "kind": "cutout",
     "width": 687,
@@ -878,6 +904,33 @@
       "transparentPixels": 472892,
       "cornersTransparent": true
     }
+  },
+  {
+    "path": "cutouts/lillith-lean-amused.png",
+    "kind": "cutout",
+    "width": 715,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 662005,
+    "sha256": "0c8fa64c409001e54b09c6fa0372a179ae04efd3a2fb40fdd11c7a4704d89212",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "lillith lean amused, key green, coverage 83.04%, soft edge 1432 px, bbox 0,0 711x1248, FAIL: the wall she leans on is part of the cutout. The left third of the file is opaque grey wall and floor shadow, so pasting it drops a grey slab into a panel. This is a portrait against a plate, not a cutout. Angle is a real three-quarter and the amused face is good, so it is worth re-cutting on a flat plate or re-shooting on green The bleed flag is set because the opaque corner here is the wall running off the left edge, not a body; the corner rule skips the file and the status stays regenerate.",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "lean",
+    "emotion": "amused",
+    "angle": "three-quarter",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 151353,
+      "cornersTransparent": false
+    },
+    "cornerRule": "bleed"
   },
   {
     "path": "cutouts/lillith-lean-smirk.png",
@@ -1062,6 +1115,32 @@
     }
   },
   {
+    "path": "cutouts/lillith-walk-focused.png",
+    "kind": "cutout",
+    "width": 651,
+    "height": 1170,
+    "canvas": "own",
+    "bytes": 528892,
+    "sha256": "2a8af6e4a93cc8271d3630be4139a2508ea797d8f88365a3d13b83a5cc90b1b6",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith walk focused, key green, coverage 39.65%, soft edge 3903 px, bbox 90,56 643x1162, none; one opaque part. Long stride, coat swung wide, jaw set. The best walk in the store. All four corners transparent",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "walk",
+    "emotion": "focused",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 459630,
+      "cornersTransparent": true
+    },
+    "framing": "full"
+  },
+  {
     "path": "cutouts/lillith-walk-neutral.png",
     "kind": "cutout",
     "width": 392,
@@ -1112,6 +1191,32 @@
       "transparentPixels": 242985,
       "cornersTransparent": true
     }
+  },
+  {
+    "path": "cutouts/shinon-close-arms-crossed-focused.png",
+    "kind": "cutout",
+    "width": 778,
+    "height": 1228,
+    "canvas": "own",
+    "bytes": 610482,
+    "sha256": "e1a71bd347faaf5d92b7a1fd4d857e53c0939c1b29870732e3bf137fc05c8b8b",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon close arms-crossed focused, key green, coverage 61.61%, soft edge 3089 px, bbox 38,24 770x1224, none; one opaque part. Arms folded, brows down, level stare. Complete in frame, so no bleed rule. The 595 green pixels are the cyan trim",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "arms-crossed",
+    "emotion": "focused",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 366752,
+      "cornersTransparent": true
+    },
+    "framing": "close"
   },
   {
     "path": "cutouts/shinon-close-challenged.png",
@@ -1886,6 +1991,32 @@
     }
   },
   {
+    "path": "cutouts/shinon-walk-wary.png",
+    "kind": "cutout",
+    "width": 455,
+    "height": 1202,
+    "canvas": "own",
+    "bytes": 334451,
+    "sha256": "8615f764e6a4b25e80f97cb468329e0214bebe40d38c61bb484331e277a02e9e",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "shinon walk wary, key green, coverage 37.58%, soft edge 4362 px, bbox 202,30 447x1194, none; one opaque part. Mid-stride, brows down, mouth set. Reads as a wary walk, and the amber-free blue stare does the work the neutral one did not. The 274 green pixels are the cyan trim. All four corners transparent",
+    "hasText": false,
+    "character": "shinon",
+    "pose": "walk",
+    "emotion": "wary",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 341368,
+      "cornersTransparent": true
+    },
+    "framing": "full"
+  },
+  {
     "path": "cutouts/vannon-close-challenged.png",
     "kind": "cutout",
     "width": 832,
@@ -1909,6 +2040,33 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 304031,
+      "cornersTransparent": false
+    }
+  },
+  {
+    "path": "cutouts/vannon-close-concerned.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1216,
+    "canvas": "own",
+    "bytes": 938706,
+    "sha256": "eed7069545b9d043071f4f83d8adbb3218453de996d7f5a9980dfc45e526ad33",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon close stand concerned, key green, coverage 71.22%, soft edge 2314 px, bbox 0,36 832x1212, none; one opaque part. Brows drawn together, mouth parted, head forward. Reads concerned, not angry, which is the line that matters for page 6. Bust runs off the bottom edge by design",
+    "cornerRule": "bleed",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "concerned",
+    "angle": "front",
+    "framing": "close",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 291150,
       "cornersTransparent": false
     }
   },
@@ -2443,6 +2601,32 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/vannon-walk-focused.png",
+    "kind": "cutout",
+    "width": 401,
+    "height": 1168,
+    "canvas": "own",
+    "bytes": 378520,
+    "sha256": "a9d8363a0f3b2dad69be0c56ffae31aa7d8f2de510954a924e33230f4636fbf8",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "vannon walk focused, key green, coverage 51.12%, soft edge 2607 px, bbox 227,52 393x1160, FAIL: two opaque parts. An ahoge rises from his hair and its tip is cut at the top edge, leaving a detached 34 px piece at 177,4. The pose is right and the hands are empty, so this is a key and crop problem, not a re-shoot. Re-key with a wider top margin. All four corners transparent",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "walk",
+    "emotion": "focused",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 228925,
+      "cornersTransparent": true
+    },
+    "framing": "full"
+  },
+  {
     "path": "cutouts/vannon-walk-neutral.png",
     "kind": "cutout",
     "width": 392,
@@ -2709,6 +2893,32 @@
       "cornersTransparent": true
     },
     "supersededBy": "cutouts/vex-stand-cold-v2.png"
+  },
+  {
+    "path": "cutouts/vex-stand-defensive.png",
+    "kind": "cutout",
+    "width": 438,
+    "height": 1204,
+    "canvas": "own",
+    "bytes": 414149,
+    "sha256": "2f8f058615123191412be719e2bf920e48df91ded074a72fda013d4c89f32ba2",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vex stand defensive, key green, coverage 56.69%, soft edge 2894 px, bbox 193,33 430x1196, none; one opaque part. One hand out palm up in a refusal, brows down. Outfit holds the lock: charcoal long coat, dark red lining, dark red shirt, open collar. All four corners transparent",
+    "hasText": false,
+    "character": "vex",
+    "pose": "stand",
+    "emotion": "defensive",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 228391,
+      "cornersTransparent": true
+    },
+    "framing": "full"
   },
   {
     "path": "cutouts/vex-stand-neutral.png",

@@ -597,8 +597,8 @@
       }
     },
     "full": {
-      "filledCells": 8,
-      "emptyCells": 109,
+      "filledCells": 11,
+      "emptyCells": 106,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -763,8 +763,14 @@
             "angles": []
           },
           "amused": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "three-quarter",
+                "path": "cutouts/lillith-lean-amused.png",
+                "nameAngle": null
+              }
+            ]
           },
           "challenged": {
             "filled": false,
@@ -815,8 +821,14 @@
             "angles": []
           },
           "focused": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lillith-walk-focused.png",
+                "nameAngle": null
+              }
+            ]
           },
           "skeptical": {
             "filled": false,
@@ -1059,8 +1071,14 @@
             "angles": []
           },
           "defensive": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lillith-guard-defensive.png",
+                "nameAngle": null
+              }
+            ]
           },
           "shocked": {
             "filled": false,
@@ -1228,13 +1246,13 @@
       },
       "lean": {
         "front": 0,
-        "three-quarter": 0,
+        "three-quarter": 1,
         "profile": 0,
         "back": 0,
         "unknown": 6
       },
       "walk": {
-        "front": 1,
+        "front": 2,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1262,7 +1280,7 @@
         "unknown": 0
       },
       "guard": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1286,13 +1304,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 69,
+    "assets": 72,
     "unfiled": 51,
-    "filledCells": 17,
-    "emptyCells": 217,
+    "filledCells": 20,
+    "emptyCells": 214,
     "totalCombinations": 234,
-    "filledSlots": 17,
-    "emptySlots": 1153,
+    "filledSlots": 20,
+    "emptySlots": 1150,
     "totalSlots": 1170
   },
   "gaps": [
@@ -1354,17 +1372,17 @@
     },
     {
       "framing": "full",
-      "pose": "lean",
+      "pose": "arms-crossed",
       "missingCells": 13,
       "totalCells": 13,
       "score": 728
     },
     {
       "framing": "full",
-      "pose": "arms-crossed",
-      "missingCells": 13,
+      "pose": "lean",
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 728
+      "score": 672
     },
     {
       "framing": "close",
@@ -1397,9 +1415,9 @@
     {
       "framing": "full",
       "pose": "walk",
-      "missingCells": 12,
+      "missingCells": 11,
       "totalCells": 13,
-      "score": 480
+      "score": 440
     },
     {
       "framing": "full",
@@ -1418,9 +1436,9 @@
     {
       "framing": "full",
       "pose": "guard",
-      "missingCells": 13,
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 312
+      "score": 288
     }
   ],
   "wanted": [

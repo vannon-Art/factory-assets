@@ -586,6 +586,56 @@ export const SOURCES = [
     character: 'lhytaria',
     inventory: { framing: 'full', pose: 'sit', emotion: 'focused' },
   },
+  // Batch slot exact faces: the slots the chapter script names, in the emotion it
+  // names. The last batch walked with neutral faces; these walk with the right one.
+  {
+    name: 'vannon-walk-focused',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'full', pose: 'walk', emotion: 'focused' },
+  },
+  {
+    name: 'shinon-walk-wary',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'full', pose: 'walk', emotion: 'wary' },
+  },
+  {
+    name: 'lillith-walk-focused',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'full', pose: 'walk', emotion: 'focused' },
+  },
+  {
+    name: 'shinon-close-arms-crossed-focused',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'close', pose: 'arms-crossed', emotion: 'focused' },
+  },
+  {
+    name: 'lillith-lean-amused',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'full', pose: 'lean', emotion: 'amused', angle: 'three-quarter' },
+  },
+  {
+    name: 'lillith-guard-defensive',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'full', pose: 'guard', emotion: 'defensive' },
+  },
+  {
+    name: 'vex-stand-defensive',
+    family: 'cutouts',
+    character: 'vex',
+    inventory: { framing: 'full', pose: 'stand', emotion: 'defensive' },
+  },
+  {
+    name: 'vannon-close-concerned',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'concerned' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.
