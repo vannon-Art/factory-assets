@@ -45,8 +45,8 @@
   },
   "cells": {
     "close": {
-      "filledCells": 7,
-      "emptyCells": 110,
+      "filledCells": 9,
+      "emptyCells": 108,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -111,16 +111,28 @@
             ]
           },
           "skeptical": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-close-skeptical.png",
+                "nameAngle": null
+              }
+            ]
           },
           "amused": {
             "filled": false,
             "angles": []
           },
           "challenged": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-close-challenged.png",
+                "nameAngle": null
+              }
+            ]
           },
           "concerned": {
             "filled": false,
@@ -1184,7 +1196,7 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 3,
+        "front": 5,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1329,23 +1341,16 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 66,
+    "assets": 68,
     "unfiled": 39,
-    "filledCells": 15,
-    "emptyCells": 219,
+    "filledCells": 17,
+    "emptyCells": 217,
     "totalCombinations": 234,
-    "filledSlots": 16,
-    "emptySlots": 1154,
+    "filledSlots": 18,
+    "emptySlots": 1152,
     "totalSlots": 1170
   },
   "gaps": [
-    {
-      "framing": "close",
-      "pose": "stand",
-      "missingCells": 10,
-      "totalCells": 13,
-      "score": 1000
-    },
     {
       "framing": "close",
       "pose": "hero",
@@ -1380,6 +1385,13 @@
       "missingCells": 10,
       "totalCells": 13,
       "score": 900
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "missingCells": 8,
+      "totalCells": 13,
+      "score": 800
     },
     {
       "framing": "close",
@@ -1469,20 +1481,6 @@
   "wanted": [
     {
       "framing": "close",
-      "pose": "stand",
-      "emotion": "skeptical",
-      "angle": "front",
-      "score": 8000
-    },
-    {
-      "framing": "close",
-      "pose": "stand",
-      "emotion": "challenged",
-      "angle": "front",
-      "score": 8000
-    },
-    {
-      "framing": "close",
       "pose": "hero",
       "emotion": "neutral",
       "angle": "front",
@@ -1534,6 +1532,20 @@
       "framing": "close",
       "pose": "stand",
       "emotion": "concerned",
+      "angle": "front",
+      "score": 7000
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "emotion": "heroic",
+      "angle": "front",
+      "score": 7000
+    },
+    {
+      "framing": "close",
+      "pose": "lean",
+      "emotion": "neutral",
       "angle": "front",
       "score": 7000
     }

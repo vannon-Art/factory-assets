@@ -426,6 +426,57 @@ export const SOURCES = [
     character: 'lillith',
     inventory: { framing: 'close', pose: 'desk', emotion: 'wary' },
   },
+  // Batch close stand emotions: the two cheapest slots left in close/stand, the
+  // row that already had art. Head and shoulders, front view, green plate, and
+  // vannon's hair again drawn as one closed mass.
+  {
+    name: 'vannon-close-skeptical',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'skeptical' },
+  },
+  {
+    name: 'shinon-close-skeptical',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'skeptical' },
+  },
+  {
+    name: 'lhytaria-close-skeptical',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'skeptical' },
+  },
+  {
+    name: 'lillith-close-skeptical',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'skeptical' },
+  },
+  {
+    name: 'vannon-close-challenged',
+    family: 'cutouts',
+    character: 'vannon',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'challenged' },
+  },
+  {
+    name: 'shinon-close-challenged',
+    family: 'cutouts',
+    character: 'shinon',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'challenged' },
+  },
+  {
+    name: 'lhytaria-close-challenged',
+    family: 'cutouts',
+    character: 'lhytaria',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'challenged' },
+  },
+  {
+    name: 'lillith-close-challenged',
+    family: 'cutouts',
+    character: 'lillith',
+    inventory: { framing: 'close', pose: 'stand', emotion: 'challenged' },
+  },
 ];
 
 // r,g,b in 0..255 -> hue in degrees, saturation and value in 0..1.

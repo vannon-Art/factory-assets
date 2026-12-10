@@ -45,8 +45,8 @@
   },
   "cells": {
     "close": {
-      "filledCells": 7,
-      "emptyCells": 110,
+      "filledCells": 9,
+      "emptyCells": 108,
       "totalCells": 117,
       "grid": {
         "stand": {
@@ -81,16 +81,28 @@
             ]
           },
           "skeptical": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-close-skeptical.png",
+                "nameAngle": null
+              }
+            ]
           },
           "amused": {
             "filled": false,
             "angles": []
           },
           "challenged": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-close-challenged.png",
+                "nameAngle": null
+              }
+            ]
           },
           "concerned": {
             "filled": false,
@@ -1123,7 +1135,7 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 3,
+        "front": 5,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1190,7 +1202,7 @@
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 19
+        "unknown": 18
       }
     },
     "full": {
@@ -1268,23 +1280,16 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 66,
-    "unfiled": 51,
-    "filledCells": 14,
-    "emptyCells": 220,
+    "assets": 67,
+    "unfiled": 50,
+    "filledCells": 16,
+    "emptyCells": 218,
     "totalCombinations": 234,
-    "filledSlots": 14,
-    "emptySlots": 1156,
+    "filledSlots": 16,
+    "emptySlots": 1154,
     "totalSlots": 1170
   },
   "gaps": [
-    {
-      "framing": "close",
-      "pose": "stand",
-      "missingCells": 10,
-      "totalCells": 13,
-      "score": 1000
-    },
     {
       "framing": "close",
       "pose": "hero",
@@ -1319,6 +1324,13 @@
       "missingCells": 10,
       "totalCells": 13,
       "score": 900
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "missingCells": 8,
+      "totalCells": 13,
+      "score": 800
     },
     {
       "framing": "close",
@@ -1408,20 +1420,6 @@
   "wanted": [
     {
       "framing": "close",
-      "pose": "stand",
-      "emotion": "skeptical",
-      "angle": "front",
-      "score": 8000
-    },
-    {
-      "framing": "close",
-      "pose": "stand",
-      "emotion": "challenged",
-      "angle": "front",
-      "score": 8000
-    },
-    {
-      "framing": "close",
       "pose": "hero",
       "emotion": "neutral",
       "angle": "front",
@@ -1475,6 +1473,20 @@
       "emotion": "neutral",
       "angle": "front",
       "score": 7200
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "emotion": "concerned",
+      "angle": "front",
+      "score": 7000
+    },
+    {
+      "framing": "close",
+      "pose": "stand",
+      "emotion": "heroic",
+      "angle": "front",
+      "score": 7000
     }
   ],
   "unfiled": [
@@ -1483,12 +1495,6 @@
       "reasons": [
         "framing unknown",
         "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/lhytaria-close-skeptical.png",
-      "reasons": [
-        "pose unknown"
       ]
     },
     {
