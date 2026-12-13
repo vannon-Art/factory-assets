@@ -401,7 +401,7 @@
       "width": 832,
       "height": 1248,
       "hasAlpha": false,
-      "status": "keep",
+      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -497,7 +497,7 @@
       "width": 832,
       "height": 1248,
       "hasAlpha": false,
-      "status": "keep",
+      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -897,7 +897,7 @@
       "width": 711,
       "height": 1216,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -913,7 +913,7 @@
       "width": 431,
       "height": 1216,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -1425,7 +1425,7 @@
       "width": 754,
       "height": 1186,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -1441,7 +1441,7 @@
       "width": 453,
       "height": 1185,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -1985,7 +1985,7 @@
       "width": 417,
       "height": 1221,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -2161,7 +2161,7 @@
       "width": 106,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2177,7 +2177,7 @@
       "width": 106,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2193,7 +2193,7 @@
       "width": 205,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2209,7 +2209,7 @@
       "width": 205,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2225,7 +2225,7 @@
       "width": 106,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2241,7 +2241,7 @@
       "width": 106,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2257,7 +2257,7 @@
       "width": 205,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2273,7 +2273,7 @@
       "width": 205,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2289,7 +2289,7 @@
       "width": 106,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2305,7 +2305,7 @@
       "width": 106,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2321,7 +2321,7 @@
       "width": 205,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2337,7 +2337,7 @@
       "width": 205,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2353,7 +2353,7 @@
       "width": 159,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2369,7 +2369,7 @@
       "width": 159,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2385,7 +2385,7 @@
       "width": 310,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2401,7 +2401,7 @@
       "width": 310,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2417,7 +2417,7 @@
       "width": 159,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2433,7 +2433,7 @@
       "width": 159,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2449,7 +2449,7 @@
       "width": 310,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2465,7 +2465,7 @@
       "width": 310,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2481,7 +2481,7 @@
       "width": 159,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2497,7 +2497,7 @@
       "width": 159,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2513,7 +2513,7 @@
       "width": 310,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2529,7 +2529,7 @@
       "width": 310,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2545,7 +2545,7 @@
       "width": 106,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2561,7 +2561,7 @@
       "width": 106,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2609,7 +2609,7 @@
       "width": 106,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2625,7 +2625,7 @@
       "width": 106,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2673,7 +2673,7 @@
       "width": 106,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2689,7 +2689,7 @@
       "width": 106,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2737,7 +2737,7 @@
       "width": 251,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2753,7 +2753,7 @@
       "width": 251,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2769,7 +2769,7 @@
       "width": 489,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2785,7 +2785,7 @@
       "width": 489,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2801,7 +2801,7 @@
       "width": 251,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2817,7 +2817,7 @@
       "width": 251,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2833,7 +2833,7 @@
       "width": 489,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2849,7 +2849,7 @@
       "width": 489,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2865,7 +2865,7 @@
       "width": 251,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2881,7 +2881,7 @@
       "width": 251,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2897,7 +2897,7 @@
       "width": 489,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2913,7 +2913,7 @@
       "width": 489,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2929,7 +2929,7 @@
       "width": 196,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2945,7 +2945,7 @@
       "width": 196,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2961,7 +2961,7 @@
       "width": 382,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2977,7 +2977,7 @@
       "width": 382,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -2993,7 +2993,7 @@
       "width": 196,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3009,7 +3009,7 @@
       "width": 196,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3025,7 +3025,7 @@
       "width": 382,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3041,7 +3041,7 @@
       "width": 382,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3057,7 +3057,7 @@
       "width": 196,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3073,7 +3073,7 @@
       "width": 196,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3089,7 +3089,7 @@
       "width": 382,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3105,7 +3105,7 @@
       "width": 382,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3121,7 +3121,7 @@
       "width": 238,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3137,7 +3137,7 @@
       "width": 238,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3153,7 +3153,7 @@
       "width": 465,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3169,7 +3169,7 @@
       "width": 465,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3185,7 +3185,7 @@
       "width": 238,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3201,7 +3201,7 @@
       "width": 238,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3217,7 +3217,7 @@
       "width": 465,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3233,7 +3233,7 @@
       "width": 465,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3249,7 +3249,7 @@
       "width": 238,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3265,7 +3265,7 @@
       "width": 238,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3281,7 +3281,7 @@
       "width": 465,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3297,7 +3297,7 @@
       "width": 465,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3505,7 +3505,7 @@
       "width": 115,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3521,7 +3521,7 @@
       "width": 115,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3537,7 +3537,7 @@
       "width": 224,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3553,7 +3553,7 @@
       "width": 224,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3569,7 +3569,7 @@
       "width": 115,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3585,7 +3585,7 @@
       "width": 115,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3601,7 +3601,7 @@
       "width": 224,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3617,7 +3617,7 @@
       "width": 224,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3633,7 +3633,7 @@
       "width": 115,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3649,7 +3649,7 @@
       "width": 115,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3665,7 +3665,7 @@
       "width": 224,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3681,7 +3681,7 @@
       "width": 224,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3889,7 +3889,7 @@
       "width": 83,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3905,7 +3905,7 @@
       "width": 83,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3921,7 +3921,7 @@
       "width": 161,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3937,7 +3937,7 @@
       "width": 161,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3953,7 +3953,7 @@
       "width": 83,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3969,7 +3969,7 @@
       "width": 83,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -3985,7 +3985,7 @@
       "width": 161,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4001,7 +4001,7 @@
       "width": 161,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4017,7 +4017,7 @@
       "width": 83,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4033,7 +4033,7 @@
       "width": 83,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4049,7 +4049,7 @@
       "width": 161,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4065,7 +4065,7 @@
       "width": 161,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4081,7 +4081,7 @@
       "width": 120,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4097,7 +4097,7 @@
       "width": 120,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4113,7 +4113,7 @@
       "width": 233,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4129,7 +4129,7 @@
       "width": 233,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4145,7 +4145,7 @@
       "width": 120,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4161,7 +4161,7 @@
       "width": 120,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4177,7 +4177,7 @@
       "width": 233,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4193,7 +4193,7 @@
       "width": 233,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4209,7 +4209,7 @@
       "width": 120,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4225,7 +4225,7 @@
       "width": 120,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4241,7 +4241,7 @@
       "width": 233,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4257,7 +4257,7 @@
       "width": 233,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4273,7 +4273,7 @@
       "width": 234,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4289,7 +4289,7 @@
       "width": 234,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4305,7 +4305,7 @@
       "width": 455,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4321,7 +4321,7 @@
       "width": 455,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4337,7 +4337,7 @@
       "width": 234,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4353,7 +4353,7 @@
       "width": 234,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4369,7 +4369,7 @@
       "width": 455,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4385,7 +4385,7 @@
       "width": 455,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4401,7 +4401,7 @@
       "width": 234,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4417,7 +4417,7 @@
       "width": 234,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4433,7 +4433,7 @@
       "width": 455,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4449,7 +4449,7 @@
       "width": 455,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4657,7 +4657,7 @@
       "width": 254,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4673,7 +4673,7 @@
       "width": 254,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4689,7 +4689,7 @@
       "width": 496,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4705,7 +4705,7 @@
       "width": 496,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4721,7 +4721,7 @@
       "width": 254,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4737,7 +4737,7 @@
       "width": 254,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4753,7 +4753,7 @@
       "width": 496,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4769,7 +4769,7 @@
       "width": 496,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4785,7 +4785,7 @@
       "width": 254,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4801,7 +4801,7 @@
       "width": 254,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4817,7 +4817,7 @@
       "width": 496,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -4833,7 +4833,7 @@
       "width": 496,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5041,7 +5041,7 @@
       "width": 112,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5057,7 +5057,7 @@
       "width": 112,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5073,7 +5073,7 @@
       "width": 217,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5089,7 +5089,7 @@
       "width": 217,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5105,7 +5105,7 @@
       "width": 112,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5121,7 +5121,7 @@
       "width": 112,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5137,7 +5137,7 @@
       "width": 217,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5153,7 +5153,7 @@
       "width": 217,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5169,7 +5169,7 @@
       "width": 112,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5185,7 +5185,7 @@
       "width": 112,
       "height": 400,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5201,7 +5201,7 @@
       "width": 217,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5217,7 +5217,7 @@
       "width": 217,
       "height": 640,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "drop",
       "supersededBy": null
     },
     {
@@ -5841,7 +5841,7 @@
       "width": 832,
       "height": 1206,
       "hasAlpha": true,
-      "status": "keep",
+      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -15602,9 +15602,9 @@
       "references": 170
     },
     "byStatus": {
-      "keep": 555,
-      "regenerate": 8,
-      "drop": 0,
+      "keep": 409,
+      "regenerate": 16,
+      "drop": 138,
       "superseded": 15
     },
     "slots": {

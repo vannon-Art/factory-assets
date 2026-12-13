@@ -12,7 +12,8 @@
       "command",
       "sit",
       "guard",
-      "hero"
+      "hero",
+      "challenge"
     ],
     "emotions": [
       "neutral",
@@ -40,14 +41,14 @@
       "close",
       "full"
     ],
-    "cellsPerFraming": 117,
-    "slotsPerFraming": 585
+    "cellsPerFraming": 130,
+    "slotsPerFraming": 650
   },
   "cells": {
     "close": {
-      "filledCells": 11,
-      "emptyCells": 106,
-      "totalCells": 117,
+      "filledCells": 17,
+      "emptyCells": 113,
+      "totalCells": 130,
       "grid": {
         "stand": {
           "neutral": {
@@ -67,36 +68,6 @@
                 "angle": "front",
                 "path": "cutouts/vannon-close-wary.png",
                 "nameAngle": null
-              },
-              {
-                "angle": "unknown",
-                "path": "cutouts/tpl-vannon-wary-standard-close-a.png",
-                "nameAngle": "a"
-              },
-              {
-                "angle": "unknown",
-                "path": "cutouts/tpl-vannon-wary-standard-close-b.png",
-                "nameAngle": "b"
-              },
-              {
-                "angle": "unknown",
-                "path": "cutouts/tpl-vannon-wary-strong-close-a.png",
-                "nameAngle": "a"
-              },
-              {
-                "angle": "unknown",
-                "path": "cutouts/tpl-vannon-wary-strong-close-b.png",
-                "nameAngle": "b"
-              },
-              {
-                "angle": "unknown",
-                "path": "cutouts/tpl-vannon-wary-subtle-close-a.png",
-                "nameAngle": "a"
-              },
-              {
-                "angle": "unknown",
-                "path": "cutouts/tpl-vannon-wary-subtle-close-b.png",
-                "nameAngle": "b"
               }
             ]
           },
@@ -151,11 +122,6 @@
                 "angle": "front",
                 "path": "cutouts/vannon-close-angry-v2.png",
                 "nameAngle": null
-              },
-              {
-                "angle": "front",
-                "path": "cutouts/vannon-close-angry.png",
-                "nameAngle": null
               }
             ]
           },
@@ -208,11 +174,6 @@
                 "angle": "front",
                 "path": "cutouts/vannon-close-desk-focused-v2.png",
                 "nameAngle": null
-              },
-              {
-                "angle": "front",
-                "path": "cutouts/vannon-close-desk-focused.png",
-                "nameAngle": null
               }
             ]
           },
@@ -259,8 +220,14 @@
         },
         "lean": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-lean-close-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -313,8 +280,14 @@
         },
         "walk": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-walk-close-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -367,8 +340,14 @@
         },
         "arms-crossed": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-arms-crossed-close-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -421,8 +400,14 @@
         },
         "command": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-command-close-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -475,8 +460,14 @@
         },
         "sit": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-sit-close-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -529,8 +520,14 @@
         },
         "guard": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/vannon-guard-close-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -640,13 +637,67 @@
               }
             ]
           }
+        },
+        "challenge": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
+          }
         }
       }
     },
     "full": {
-      "filledCells": 12,
-      "emptyCells": 105,
-      "totalCells": 117,
+      "filledCells": 11,
+      "emptyCells": 119,
+      "totalCells": 130,
       "grid": {
         "stand": {
           "neutral": {
@@ -660,39 +711,8 @@
             ]
           },
           "wary": {
-            "filled": true,
-            "angles": [
-              {
-                "angle": "unknown",
-                "path": "cutouts/tpl-vannon-wary-standard-full-a.png",
-                "nameAngle": "a"
-              },
-              {
-                "angle": "unknown",
-                "path": "cutouts/tpl-vannon-wary-standard-full-b.png",
-                "nameAngle": "b"
-              },
-              {
-                "angle": "unknown",
-                "path": "cutouts/tpl-vannon-wary-strong-full-a.png",
-                "nameAngle": "a"
-              },
-              {
-                "angle": "unknown",
-                "path": "cutouts/tpl-vannon-wary-strong-full-b.png",
-                "nameAngle": "b"
-              },
-              {
-                "angle": "unknown",
-                "path": "cutouts/tpl-vannon-wary-subtle-full-a.png",
-                "nameAngle": "a"
-              },
-              {
-                "angle": "unknown",
-                "path": "cutouts/tpl-vannon-wary-subtle-full-b.png",
-                "nameAngle": "b"
-              }
-            ]
+            "filled": false,
+            "angles": []
           },
           "focused": {
             "filled": false,
@@ -904,11 +924,6 @@
               {
                 "angle": "front",
                 "path": "cutouts/vannon-walk-focused-v2.png",
-                "nameAngle": null
-              },
-              {
-                "angle": "front",
-                "path": "cutouts/vannon-walk-focused.png",
                 "nameAngle": null
               }
             ]
@@ -1235,6 +1250,60 @@
               }
             ]
           }
+        },
+        "challenge": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
+          }
         }
       }
     }
@@ -1242,56 +1311,56 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 8,
+        "front": 7,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 6
+        "unknown": 0
       },
       "desk": {
-        "front": 4,
+        "front": 3,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
         "unknown": 6
       },
       "lean": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
         "unknown": 0
       },
       "walk": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
         "unknown": 0
       },
       "arms-crossed": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
         "unknown": 0
       },
       "command": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
         "unknown": 0
       },
       "sit": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
         "unknown": 0
       },
       "guard": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1304,12 +1373,19 @@
         "back": 0,
         "unknown": 0
       },
+      "challenge": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
       "unknown": {
         "front": 0,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 13
+        "unknown": 7
       }
     },
     "full": {
@@ -1318,7 +1394,7 @@
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 6
+        "unknown": 0
       },
       "desk": {
         "front": 0,
@@ -1335,7 +1411,7 @@
         "unknown": 0
       },
       "walk": {
-        "front": 3,
+        "front": 2,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1376,25 +1452,32 @@
         "back": 0,
         "unknown": 0
       },
+      "challenge": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
       "unknown": {
         "front": 0,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 12
+        "unknown": 6
       }
     }
   },
   "counts": {
     "unframed": 2,
-    "assets": 76,
-    "unfiled": 39,
-    "filledCells": 23,
-    "emptyCells": 211,
-    "totalCombinations": 234,
-    "filledSlots": 24,
-    "emptySlots": 1146,
-    "totalSlots": 1170
+    "assets": 55,
+    "unfiled": 27,
+    "filledCells": 28,
+    "emptyCells": 232,
+    "totalCombinations": 260,
+    "filledSlots": 28,
+    "emptySlots": 1272,
+    "totalSlots": 1300
   },
   "gaps": [
     {
@@ -1413,20 +1496,6 @@
     },
     {
       "framing": "close",
-      "pose": "lean",
-      "missingCells": 13,
-      "totalCells": 13,
-      "score": 910
-    },
-    {
-      "framing": "close",
-      "pose": "arms-crossed",
-      "missingCells": 13,
-      "totalCells": 13,
-      "score": 910
-    },
-    {
-      "framing": "close",
       "pose": "desk",
       "missingCells": 10,
       "totalCells": 13,
@@ -1434,7 +1503,21 @@
     },
     {
       "framing": "close",
-      "pose": "command",
+      "pose": "lean",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 840
+    },
+    {
+      "framing": "close",
+      "pose": "arms-crossed",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 840
+    },
+    {
+      "framing": "close",
+      "pose": "challenge",
       "missingCells": 13,
       "totalCells": 13,
       "score": 780
@@ -1462,15 +1545,29 @@
     },
     {
       "framing": "close",
-      "pose": "walk",
+      "pose": "command",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 720
+    },
+    {
+      "framing": "full",
+      "pose": "challenge",
       "missingCells": 13,
       "totalCells": 13,
-      "score": 650
+      "score": 624
     },
     {
       "framing": "close",
       "pose": "stand",
       "missingCells": 6,
+      "totalCells": 13,
+      "score": 600
+    },
+    {
+      "framing": "close",
+      "pose": "walk",
+      "missingCells": 12,
       "totalCells": 13,
       "score": 600
     },
@@ -1484,9 +1581,16 @@
     {
       "framing": "close",
       "pose": "sit",
-      "missingCells": 13,
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 520
+      "score": 480
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
+      "missingCells": 6,
+      "totalCells": 13,
+      "score": 480
     },
     {
       "framing": "full",
@@ -1503,18 +1607,11 @@
       "score": 416
     },
     {
-      "framing": "full",
-      "pose": "stand",
-      "missingCells": 5,
-      "totalCells": 13,
-      "score": 400
-    },
-    {
       "framing": "close",
       "pose": "guard",
-      "missingCells": 13,
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 390
+      "score": 360
     },
     {
       "framing": "full",
@@ -1563,6 +1660,13 @@
     {
       "framing": "full",
       "pose": "stand",
+      "emotion": "wary",
+      "angle": "front",
+      "score": 7200
+    },
+    {
+      "framing": "full",
+      "pose": "stand",
       "emotion": "focused",
       "angle": "front",
       "score": 7200
@@ -1582,18 +1686,11 @@
       "score": 7000
     },
     {
-      "framing": "close",
-      "pose": "lean",
-      "emotion": "neutral",
+      "framing": "full",
+      "pose": "desk",
+      "emotion": "wary",
       "angle": "front",
-      "score": 7000
-    },
-    {
-      "framing": "close",
-      "pose": "arms-crossed",
-      "emotion": "neutral",
-      "angle": "front",
-      "score": 7000
+      "score": 6480
     }
   ],
   "unfiled": [
@@ -1698,78 +1795,6 @@
       "reasons": [
         "pose unknown",
         "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-vannon-defensive-standard-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-vannon-defensive-standard-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-vannon-defensive-standard-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-vannon-defensive-standard-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-vannon-defensive-strong-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-vannon-defensive-strong-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-vannon-defensive-strong-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-vannon-defensive-strong-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-vannon-defensive-subtle-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-vannon-defensive-subtle-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-vannon-defensive-subtle-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-vannon-defensive-subtle-full-b.png",
-      "reasons": [
-        "pose unknown"
       ]
     },
     {

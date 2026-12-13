@@ -647,7 +647,7 @@
     "sha256": "bf0906a90710fb215621c8724bf3e455e00a18113cacbfd94becd22d55551251",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
+    "status": "regenerate",
     "notes": "lhytaria stand challenged, key green, coverage 35.95%, soft edge 3740 px, bbox 64,36 703x1212, none",
     "hasText": false,
     "character": "lhytaria",
@@ -673,7 +673,7 @@
     "sha256": "7e9b909d8bd5611efaab8af23a2d3c412cb1e3470b89fbd9460355356034519f",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
+    "status": "regenerate",
     "notes": "lhytaria stand embarrassed, coverage 56.49%, soft edge 4536 px, bbox 227,36 423x1212, none",
     "hasText": false,
     "character": "lhytaria",
@@ -855,7 +855,7 @@
     "sha256": "46a2030b921075f68ba9802bdd2d3f3e1619648288c365164df4911d39d5e8a8",
     "license": "internal",
     "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
-    "status": "regenerate",
+    "status": "drop",
     "notes": "walk, key green, coverage 48.27%, soft edge 758 px, bbox 234,61 355x1143. Regenerate: the pose reads as a stand, both feet stay together with no stride and no gap between the legs after three shots. Keying is clean, neutral face, mouth closed. Needs a re-shoot with a clear stride.",
     "hasText": false,
     "character": "lhytaria",
@@ -1389,7 +1389,7 @@
     "sha256": "0c8fa64c409001e54b09c6fa0372a179ae04efd3a2fb40fdd11c7a4704d89212",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "regenerate",
+    "status": "drop",
     "notes": "lillith lean amused, key green, coverage 83.04%, soft edge 1432 px, bbox 0,0 711x1248, FAIL: the wall she leans on is part of the cutout. The left third of the file is opaque grey wall and floor shadow, so pasting it drops a grey slab into a panel. This is a portrait against a plate, not a cutout. Angle is a real three-quarter and the amused face is good, so it is worth re-cutting on a flat plate or re-shooting on green The bleed flag is set because the opaque corner here is the wall running off the left edge, not a body; the corner rule skips the file and the status stays regenerate. Superseded 2026-12-10 by cutouts/lillith-lean-amused-v2.png. The baked wall could not be keyed off without cutting her coat, so the scene was re-rendered with no wall in frame.",
     "hasText": false,
     "character": "lillith",
@@ -1521,7 +1521,7 @@
     "sha256": "d49bbb70da772071895368c1a62299b0f0608e3c81f23c548a6a77cf930de771",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
+    "status": "regenerate",
     "notes": "lillith stand challenged, key green, coverage 38.52%, soft edge 3171 px, bbox 41,66 746x1182, none",
     "hasText": false,
     "character": "lillith",
@@ -1547,7 +1547,7 @@
     "sha256": "5e88b119c1f53ea71ec1e6d98a9cd28f21c0a554c86d717a4e501be6f58fd242",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
+    "status": "regenerate",
     "notes": "lillith stand embarrassed, coverage 65.09%, soft edge 1736 px, bbox 197,67 445x1181, none",
     "hasText": false,
     "character": "lillith",
@@ -2422,7 +2422,7 @@
     "sha256": "981231ca5008b9279c67f9a7dd2a84ec4808b9b72b4724e6b7a48215b4eca88c",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
+    "status": "drop",
     "notes": "Superseded by cutouts/shinon-stand-embarrassed.png, the same emotion re-shot on an orange backdrop. Measured on this green cut: 37 green-hue px, largest 3, and at 430 px the hair and the cyan piping are intact, so the \"green key ate the silver hair\" reason that started the orange batch does not hold: what was counted as green was the cyan suit trim. Kept as history.",
     "hasText": false,
     "character": "shinon",
@@ -2449,7 +2449,7 @@
     "sha256": "3cd047bb70d90a8d745143cd4aa7053104ccca75e82f23939ea5605fff2ed42b",
     "license": "internal",
     "origin": "Freebuff image model, orange-bright (#ff9a2a backdrop) chroma keyed by scripts/key.mjs",
-    "status": "keep",
+    "status": "regenerate",
     "notes": "shinon stand embarrassed, orange-bright key, coverage 57.28%, soft edge 2275 px, bbox 227,31 409x1217; hair and piping intact, gaze left",
     "hasText": false,
     "character": "shinon",
@@ -2553,7 +2553,7 @@
     "sha256": "4771b791ee16232c42f6c3250d518752a158853fd601a15ed2b0fa0da868ffd3",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
+    "status": "drop",
     "notes": "Superseded by cutouts/shinon-stand-neutral.png, the same emotion re-shot on an orange backdrop. Measured on this green cut: 65 green-hue px, largest 5, and at 430 px the hair and the cyan piping are intact, so the \"green key ate the silver hair\" reason that started the orange batch does not hold: what was counted as green was the cyan suit trim. Kept as history.",
     "hasText": false,
     "character": "shinon",
@@ -2606,7 +2606,7 @@
     "sha256": "37b3a0747ab18d5a221e8866154e4bb8abce59df07aff421cfe105912c37795f",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
+    "status": "drop",
     "notes": "Superseded by cutouts/shinon-stand-shocked.png, the same emotion re-shot on an orange backdrop. Measured on this green cut: 228 green-hue px, largest 7, and at 430 px the hair and the cyan piping are intact, so the \"green key ate the silver hair\" reason that started the orange batch does not hold: what was counted as green was the cyan suit trim. Kept as history.",
     "hasText": false,
     "character": "shinon",
@@ -2790,7 +2790,7 @@
     "sha256": "822788599f29eb408183e2b81ce786071f1c0a9666832089195cf3445958e20b",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "regenerate",
+    "status": "drop",
     "notes": "vannon close stand angry, key green, coverage 69.23%, soft edge 2278 px, bbox 0,27 832x1221. The anger is right: brows down, jaw set, amber eyes narrowed. The face is not. There is drawn stubble hatched over the jaw, chin and upper lip, and no other Vannon file in the store has any. Two close-ups of the same man in one scene would show a clean chin in one panel and a beard in the next, so the file fails on identity drift, not on acting. Superseded 2026-12-10 by cutouts/vannon-close-angry-v2.png. The reason given for this entry said no other Vannon file had stubble; that was wrong, cutouts/vannon-close-concerned.png is keep with the same beard. The v2 render keeps the acting and the beard.",
     "hasText": false,
     "character": "vannon",
@@ -2925,7 +2925,7 @@
     "sha256": "198b5856bda54bcf7279b4772ddaa58c054e5313e08fd88c66d5c7e25ed5ef43",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "regenerate",
+    "status": "drop",
     "notes": "vannon close desk focused, key green, coverage 73.29%, soft edge 2074 px, bbox 0,38 832x1210, FAIL: the keyer cut a thin hair strand above the head where a narrow green sliver ran between two hair edges, leaving one detached 27 px piece at 561,81. Hands on the desk, keyboard corner at the lower left is part of the plate. Re-shoot or re-key with a wider hair margin. Bust and desk run off the bottom edge by design SUPERSEDED by vannon-close-desk-focused-v2: detached hair sliver above the head, 27 px piece at 561,81.",
     "cornerRule": "bleed",
     "hasText": false,
@@ -3587,7 +3587,7 @@
     "sha256": "a9d8363a0f3b2dad69be0c56ffae31aa7d8f2de510954a924e33230f4636fbf8",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "regenerate",
+    "status": "drop",
     "notes": "vannon walk focused, key green, coverage 51.12%, soft edge 2607 px, bbox 227,52 393x1160, FAIL: two opaque parts. An ahoge rises from his hair and its tip is cut at the top edge, leaving a detached 34 px piece at 177,4. The pose is right and the hands are empty, so this is a key and crop problem, not a re-shoot. Re-key with a wider top margin. All four corners transparent Superseded 2026-12-10 by cutouts/vannon-walk-focused-v2.png. Re-keying here never could have worked: the hair strand was too thin for the alpha ramp, so the file was replaced by a render with flat short hair that keys as one part.",
     "hasText": false,
     "character": "vannon",
@@ -3748,7 +3748,7 @@
     "sha256": "792dddae78c48c6f9dba05e318db79ef5eefdfa97520e767c289ab424dfab564",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
+    "status": "regenerate",
     "notes": "vex close stand defensive, key green, coverage 69.28%, soft edge 1201 px, bbox 0,46 832x1202, none; palm raised to the camera in a stop, brow down, mouth tight. One opaque part, the raised hand is attached. Bust runs off the bottom edge by design",
     "cornerRule": "bleed",
     "hasText": false,
@@ -3908,7 +3908,7 @@
     "sha256": "301b1fe90f4bd1dece2fbbd957f9e9ed928bcd1e6a7ec9dc8c98dee786ef964d",
     "license": "internal",
     "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "regenerate",
+    "status": "drop",
     "notes": "vex stand, coverage 53.12%, soft edge 3505 px, bbox 240,58 385x1147, regenerate: three detached specks of 43-59 px float beside the shoes (ground shadow fragments), silhouette otherwise clean. Name says cold, the matrix has no such emotion, so emotion is unknown Superseded by cutouts/vex-stand-cold-v2.png: detached ground shadow fragments beside the shoes.",
     "hasText": false,
     "character": "vex",
@@ -4038,7 +4038,7 @@
     "sha256": "c2871241d8248a24b1a4af9406597093d5b5e137867bdfe019b8455cf93be2ed",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-critical-standard-close-a.png (copied as-is on 2026-12-10). Slot lhytaria-critical-standard-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: source: official cast variant lhytaria-arms-crossed; framing close derived from full source; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion critical (official), state Standard, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4063,7 +4063,7 @@
     "sha256": "42575dcfa6b609702c2cec3bb23d6163286cf276e6c8480f44a2f80da323838f",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-critical-standard-close-b.png (copied as-is on 2026-12-10). Slot lhytaria-critical-standard-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: source: official cast variant lhytaria-arms-crossed; framing close derived from full source; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion critical (official), state Standard, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4088,7 +4088,7 @@
     "sha256": "f8cf45dffe9b5d07f8a9f93010f1701d1a667dc3a119ac6ba6a3b4bb88f9d51f",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-critical-standard-full-a.png (copied as-is on 2026-12-10). Slot lhytaria-critical-standard-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: source: official cast variant lhytaria-arms-crossed; framing full = source framing; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion critical (official), state Standard, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4113,7 +4113,7 @@
     "sha256": "1f29c8564a6c9eba275c6c08a66cef4956a3bc829d96be0db4f89c9696d207b7",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-critical-standard-full-b.png (copied as-is on 2026-12-10). Slot lhytaria-critical-standard-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: source: official cast variant lhytaria-arms-crossed; framing full = source framing; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion critical (official), state Standard, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4138,7 +4138,7 @@
     "sha256": "9ca6fffd755839c085f14ef2cb4d7b3f658763e5ce9d850d7d4faabc3e0ca09b",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-critical-strong-close-a.png (copied as-is on 2026-12-10). Slot lhytaria-critical-strong-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: source: official cast variant lhytaria-arms-crossed; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion critical (official), state Stark, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4163,7 +4163,7 @@
     "sha256": "4f6d256119dafa4b611cf9ee64b6a285cac902b4085e0e84c2a7d600424045ea",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-critical-strong-close-b.png (copied as-is on 2026-12-10). Slot lhytaria-critical-strong-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: source: official cast variant lhytaria-arms-crossed; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion critical (official), state Stark, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4188,7 +4188,7 @@
     "sha256": "cf17da635cedd235f9b8cfebd52dfc185e88e059bb9871fa8a308062448d026f",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-critical-strong-full-a.png (copied as-is on 2026-12-10). Slot lhytaria-critical-strong-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: source: official cast variant lhytaria-arms-crossed; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion critical (official), state Stark, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4213,7 +4213,7 @@
     "sha256": "1596b885e9bd29570c20d0aa4267f781711a8a263cd6ecf612e334d1d1f54d0c",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-critical-strong-full-b.png (copied as-is on 2026-12-10). Slot lhytaria-critical-strong-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: source: official cast variant lhytaria-arms-crossed; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion critical (official), state Stark, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4238,7 +4238,7 @@
     "sha256": "09100c57e1d2881888d3443a195c1dc12e1bf2dbd74dc4438f422ec6cbca2dd3",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-critical-subtle-close-a.png (copied as-is on 2026-12-10). Slot lhytaria-critical-subtle-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: source: official cast variant lhytaria-arms-crossed; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion critical (official), state Dezent, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4263,7 +4263,7 @@
     "sha256": "995b75ae9934cf1dec70ae676c83413318672ac1b127999b7505cabd6e7f391e",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-critical-subtle-close-b.png (copied as-is on 2026-12-10). Slot lhytaria-critical-subtle-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: source: official cast variant lhytaria-arms-crossed; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion critical (official), state Dezent, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4288,7 +4288,7 @@
     "sha256": "72754c8d25d18e7073015f06060b61fc99c5c4001766f38a8fbb3b59ce9ea394",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-critical-subtle-full-a.png (copied as-is on 2026-12-10). Slot lhytaria-critical-subtle-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: source: official cast variant lhytaria-arms-crossed; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion critical (official), state Dezent, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4313,7 +4313,7 @@
     "sha256": "74be81cbf72a44c19a68d5105ffe192f4f8a47b3a5c94c5b7debbe09df2fffb0",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-critical-subtle-full-b.png (copied as-is on 2026-12-10). Slot lhytaria-critical-subtle-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: source: official cast variant lhytaria-arms-crossed; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion critical (official), state Dezent, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4338,7 +4338,7 @@
     "sha256": "945ec7ab41630aa0eb67292477d9837a8afc6a3ffad09c62a1460d60281ca724",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-focused-standard-close-a.png (copied as-is on 2026-12-10). Slot lhytaria-focused-standard-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-edit-focused: source: official cast variant lhytaria-edit-focused; framing close derived from full source; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion focused (official), state Standard, framing close, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4363,7 +4363,7 @@
     "sha256": "4007c283f6ecf5e1861225f21710b6d4c6def84f1bd05e051d84621d368f69d5",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-focused-standard-close-b.png (copied as-is on 2026-12-10). Slot lhytaria-focused-standard-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-edit-focused: source: official cast variant lhytaria-edit-focused; framing close derived from full source; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion focused (official), state Standard, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4388,7 +4388,7 @@
     "sha256": "22ccc78c7dcfe61d764d9abf8a41aad198f37347bb5a8885dfdbc497bb779718",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-focused-standard-full-a.png (copied as-is on 2026-12-10). Slot lhytaria-focused-standard-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-edit-focused: source: official cast variant lhytaria-edit-focused; framing full = source framing; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion focused (official), state Standard, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4413,7 +4413,7 @@
     "sha256": "59e58cdae707d519cbf126759a29c238815d2d06e63ac3bf1b92f4c94e50f041",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-focused-standard-full-b.png (copied as-is on 2026-12-10). Slot lhytaria-focused-standard-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-edit-focused: source: official cast variant lhytaria-edit-focused; framing full = source framing; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion focused (official), state Standard, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4438,7 +4438,7 @@
     "sha256": "c44d1cff49d7506facc4df3becfdf922e85ee1502bb7552239df603fff3550eb",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-focused-strong-close-a.png (copied as-is on 2026-12-10). Slot lhytaria-focused-strong-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-edit-focused: source: official cast variant lhytaria-edit-focused; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion focused (official), state Stark, framing close, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4463,7 +4463,7 @@
     "sha256": "5fe05b0f8715f1b3b4e4ce4416e98847c743116a456bf298950feb8e368184ba",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-focused-strong-close-b.png (copied as-is on 2026-12-10). Slot lhytaria-focused-strong-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-edit-focused: source: official cast variant lhytaria-edit-focused; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion focused (official), state Stark, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4488,7 +4488,7 @@
     "sha256": "7197982bb226ad5582ce04a4e96e3d22441a1a7dcccf0660fbbc67a3df8ba5fd",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-focused-strong-full-a.png (copied as-is on 2026-12-10). Slot lhytaria-focused-strong-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-edit-focused: source: official cast variant lhytaria-edit-focused; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion focused (official), state Stark, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4513,7 +4513,7 @@
     "sha256": "fbccf6f4fbe7fa95c43dd9a4b5e60d1a98840b8e405992fdbc283d16fd151bbd",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-focused-strong-full-b.png (copied as-is on 2026-12-10). Slot lhytaria-focused-strong-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-edit-focused: source: official cast variant lhytaria-edit-focused; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion focused (official), state Stark, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4538,7 +4538,7 @@
     "sha256": "cd9ee210241daa5d196b56db5d3398f1d507da842dc9d83b35292bf5f049f93e",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-focused-subtle-close-a.png (copied as-is on 2026-12-10). Slot lhytaria-focused-subtle-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-edit-focused: source: official cast variant lhytaria-edit-focused; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion focused (official), state Dezent, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4563,7 +4563,7 @@
     "sha256": "a676c979124a1340b54d61da9bec9d990349730baf2c26d4b3524c65a35b25c2",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-focused-subtle-close-b.png (copied as-is on 2026-12-10). Slot lhytaria-focused-subtle-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-edit-focused: source: official cast variant lhytaria-edit-focused; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion focused (official), state Dezent, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4588,7 +4588,7 @@
     "sha256": "e3dfe4333a90ef18eca96bdd34e88bfe2a44b5e543049351e27f6c8936d42003",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-focused-subtle-full-a.png (copied as-is on 2026-12-10). Slot lhytaria-focused-subtle-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-edit-focused: source: official cast variant lhytaria-edit-focused; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion focused (official), state Dezent, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4613,7 +4613,7 @@
     "sha256": "c9f9c1315920fe18f77d91ed8593d47672994a202248506863f10529a94d03b6",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-focused-subtle-full-b.png (copied as-is on 2026-12-10). Slot lhytaria-focused-subtle-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-edit-focused: source: official cast variant lhytaria-edit-focused; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion focused (official), state Dezent, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4638,7 +4638,7 @@
     "sha256": "283dc449943a63f7179da2e84ffbbaeaf2cb07276aa93d34cc52067a79d6c52c",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-neutral-derived-standard-close-a.png (copied as-is on 2026-12-10). Slot lhytaria-neutral-derived-standard-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: 4th emotion: grade derivation of the action variant (saturation 0.9, brightness 1.02) — NO official cast recording; framing close derived from full source; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion Neutral (abgeleitet, keine offizielle Variante) (marked derivation), state Standard, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4663,7 +4663,7 @@
     "sha256": "3200c384da71c84a2d4f2a29c8712c0621f7553e1e141dc12ded1f75170e3efd",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-neutral-derived-standard-close-b.png (copied as-is on 2026-12-10). Slot lhytaria-neutral-derived-standard-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: 4th emotion: grade derivation of the action variant (saturation 0.9, brightness 1.02) — NO official cast recording; framing close derived from full source; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion Neutral (abgeleitet, keine offizielle Variante) (marked derivation), state Standard, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4738,7 +4738,7 @@
     "sha256": "84ae81a639c03d05ece86a1bb0129d60f3d58cdf8da76f0cbdbc147df775aaee",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-neutral-derived-strong-close-a.png (copied as-is on 2026-12-10). Slot lhytaria-neutral-derived-strong-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: 4th emotion: grade derivation of the action variant (saturation 0.9, brightness 1.02) — NO official cast recording; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion Neutral (abgeleitet, keine offizielle Variante) (marked derivation), state Stark, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4763,7 +4763,7 @@
     "sha256": "9a3580f871f7fe153db4a74908f4bb8504d7a496ff66adf851c3df6089c5fc6b",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-neutral-derived-strong-close-b.png (copied as-is on 2026-12-10). Slot lhytaria-neutral-derived-strong-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: 4th emotion: grade derivation of the action variant (saturation 0.9, brightness 1.02) — NO official cast recording; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion Neutral (abgeleitet, keine offizielle Variante) (marked derivation), state Stark, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4838,7 +4838,7 @@
     "sha256": "5736b27509cd9b3ea547f7d1de870e2632d1cc958a1fca6d9ea351d4f31b5e65",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-neutral-derived-subtle-close-a.png (copied as-is on 2026-12-10). Slot lhytaria-neutral-derived-subtle-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: 4th emotion: grade derivation of the action variant (saturation 0.9, brightness 1.02) — NO official cast recording; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion Neutral (abgeleitet, keine offizielle Variante) (marked derivation), state Dezent, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4863,7 +4863,7 @@
     "sha256": "e0ab9a17c26a0f29c7121b36e3ad380380c4b6be9722aa320148ec38946f7ff4",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-neutral-derived-subtle-close-b.png (copied as-is on 2026-12-10). Slot lhytaria-neutral-derived-subtle-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-arms-crossed: 4th emotion: grade derivation of the action variant (saturation 0.9, brightness 1.02) — NO official cast recording; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion Neutral (abgeleitet, keine offizielle Variante) (marked derivation), state Dezent, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4938,7 +4938,7 @@
     "sha256": "558307f29f1acaa7d05aa53e8b05f9708957c70bb1ff3da182c6ce879a1b8801",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-skeptical-standard-close-a.png (copied as-is on 2026-12-10). Slot lhytaria-skeptical-standard-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-close-skeptical: source: official cast variant lhytaria-close-skeptical; framing close = source framing; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion skeptical (official), state Standard, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4963,7 +4963,7 @@
     "sha256": "449d87448685ffa80478306042542a851849bb576ac1bebd809f58a26c868272",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-skeptical-standard-close-b.png (copied as-is on 2026-12-10). Slot lhytaria-skeptical-standard-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-close-skeptical: source: official cast variant lhytaria-close-skeptical; framing close = source framing; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion skeptical (official), state Standard, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -4988,7 +4988,7 @@
     "sha256": "2316632397aa4581e30cc488835a66c18c5eabfa3c25f972417b40be82dbecd8",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-skeptical-standard-full-a.png (copied as-is on 2026-12-10). Slot lhytaria-skeptical-standard-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-close-skeptical: source: official cast variant lhytaria-close-skeptical; framing full derived from close source; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion skeptical (official), state Standard, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5013,7 +5013,7 @@
     "sha256": "2e34da57bf480bec5fd5d1bc83a99fb9434c758b840fa0d55571191bfe28bbad",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-skeptical-standard-full-b.png (copied as-is on 2026-12-10). Slot lhytaria-skeptical-standard-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-close-skeptical: source: official cast variant lhytaria-close-skeptical; framing full derived from close source; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion skeptical (official), state Standard, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5038,7 +5038,7 @@
     "sha256": "6563ea51402f9aee2d8c70effc191bb9a73bcc4054fdf04d270a63301f58739a",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-skeptical-strong-close-a.png (copied as-is on 2026-12-10). Slot lhytaria-skeptical-strong-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-close-skeptical: source: official cast variant lhytaria-close-skeptical; framing close = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion skeptical (official), state Stark, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5063,7 +5063,7 @@
     "sha256": "a4d6c45b8e79beae0b108a3d4ec356fe4f2d50c56391cc382d82f020b46a3162",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-skeptical-strong-close-b.png (copied as-is on 2026-12-10). Slot lhytaria-skeptical-strong-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-close-skeptical: source: official cast variant lhytaria-close-skeptical; framing close = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion skeptical (official), state Stark, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5088,7 +5088,7 @@
     "sha256": "e83212f0999753c60ec2cf0c9d50dec8d8d6749a7f56d0a175785dbdbae58609",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-skeptical-strong-full-a.png (copied as-is on 2026-12-10). Slot lhytaria-skeptical-strong-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-close-skeptical: source: official cast variant lhytaria-close-skeptical; framing full derived from close source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion skeptical (official), state Stark, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5113,7 +5113,7 @@
     "sha256": "5e4c5ace8a18e9e4fb07c9e129fa0ad6f0403fab66a7a438054c5e154f8d7011",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-skeptical-strong-full-b.png (copied as-is on 2026-12-10). Slot lhytaria-skeptical-strong-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-close-skeptical: source: official cast variant lhytaria-close-skeptical; framing full derived from close source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion skeptical (official), state Stark, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5138,7 +5138,7 @@
     "sha256": "ba4ee3616aecfb8c9a2f2f3745f1eae4f88da4ef060a6ca2390711a4dd72c817",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-skeptical-subtle-close-a.png (copied as-is on 2026-12-10). Slot lhytaria-skeptical-subtle-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-close-skeptical: source: official cast variant lhytaria-close-skeptical; framing close = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion skeptical (official), state Dezent, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5163,7 +5163,7 @@
     "sha256": "79f23d661fb4fdc2a5c475a087fa5ecca7762a1cef26ad8f6bae8a1c6b02dc9e",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-skeptical-subtle-close-b.png (copied as-is on 2026-12-10). Slot lhytaria-skeptical-subtle-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-close-skeptical: source: official cast variant lhytaria-close-skeptical; framing close = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion skeptical (official), state Dezent, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5188,7 +5188,7 @@
     "sha256": "3f127f0f5b6e23a299754773d8fa194310ac59f883e74c1d439489052a713d5c",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-skeptical-subtle-full-a.png (copied as-is on 2026-12-10). Slot lhytaria-skeptical-subtle-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-close-skeptical: source: official cast variant lhytaria-close-skeptical; framing full derived from close source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion skeptical (official), state Dezent, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5213,7 +5213,7 @@
     "sha256": "56eecd5af686c530bad50f84d8d5eb574eb182b6f3d73513c26290de5a0b1f0f",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lhytaria-skeptical-subtle-full-b.png (copied as-is on 2026-12-10). Slot lhytaria-skeptical-subtle-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lhytaria-close-skeptical: source: official cast variant lhytaria-close-skeptical; framing full derived from close source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion skeptical (official), state Dezent, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5238,7 +5238,7 @@
     "sha256": "b92c8d52d51b55ce2fa8efbae149d7367b2037e173b234df7096aaacfad99c01",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-aggressive-standard-close-a.png (copied as-is on 2026-12-10). Slot lillith-aggressive-standard-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-challenge: source: official cast variant lillith-challenge; framing close derived from full source; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion aggressive (official), state Standard, framing close, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5263,7 +5263,7 @@
     "sha256": "4964b55a8e41e9ed1e36a123bc0a51b76aaf77d4daf677bda786b54e2ec1531c",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-aggressive-standard-close-b.png (copied as-is on 2026-12-10). Slot lillith-aggressive-standard-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-challenge: source: official cast variant lillith-challenge; framing close derived from full source; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion aggressive (official), state Standard, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5288,7 +5288,7 @@
     "sha256": "eab78b9c86429105a8d5a83667aa9389ee2ceab19063ddf3a53537b0f84782d4",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-aggressive-standard-full-a.png (copied as-is on 2026-12-10). Slot lillith-aggressive-standard-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-challenge: source: official cast variant lillith-challenge; framing full = source framing; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion aggressive (official), state Standard, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5313,7 +5313,7 @@
     "sha256": "b95b0f58b8b5609e0e8b809ce10df8f29aabf023be1e86e45ec33677f5926c51",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-aggressive-standard-full-b.png (copied as-is on 2026-12-10). Slot lillith-aggressive-standard-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-challenge: source: official cast variant lillith-challenge; framing full = source framing; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion aggressive (official), state Standard, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5338,7 +5338,7 @@
     "sha256": "2d78c45d4d70ff46a00fec533320a50858e089c0bb0f4e98780226984b4985a6",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-aggressive-strong-close-a.png (copied as-is on 2026-12-10). Slot lillith-aggressive-strong-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-challenge: source: official cast variant lillith-challenge; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion aggressive (official), state Stark, framing close, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5363,7 +5363,7 @@
     "sha256": "f4829755e1f44e7f071dfe4c7a4ec89519138cf2cc12ff8aae89789644d0277a",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-aggressive-strong-close-b.png (copied as-is on 2026-12-10). Slot lillith-aggressive-strong-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-challenge: source: official cast variant lillith-challenge; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion aggressive (official), state Stark, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5388,7 +5388,7 @@
     "sha256": "03c8dfd5d58ae790a45ee0025ff4869709c7abb9debe6abb38cd32171224c581",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-aggressive-strong-full-a.png (copied as-is on 2026-12-10). Slot lillith-aggressive-strong-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-challenge: source: official cast variant lillith-challenge; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion aggressive (official), state Stark, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5413,7 +5413,7 @@
     "sha256": "cd0e25adf8a72ddaa600b304172bd3710dd9f47f94611f989e431580c09a314d",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-aggressive-strong-full-b.png (copied as-is on 2026-12-10). Slot lillith-aggressive-strong-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-challenge: source: official cast variant lillith-challenge; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion aggressive (official), state Stark, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5438,7 +5438,7 @@
     "sha256": "1459a7f44ba1dbc45fc36092d0f8e8fa7fbcb8c0ca4977b4063f1280dea3906b",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-aggressive-subtle-close-a.png (copied as-is on 2026-12-10). Slot lillith-aggressive-subtle-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-challenge: source: official cast variant lillith-challenge; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion aggressive (official), state Dezent, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5463,7 +5463,7 @@
     "sha256": "421a18b603f4549f7bbfc659fb38d064acf18bd90dc75f5ca99f2e178e82f4ff",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-aggressive-subtle-close-b.png (copied as-is on 2026-12-10). Slot lillith-aggressive-subtle-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-challenge: source: official cast variant lillith-challenge; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion aggressive (official), state Dezent, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5488,7 +5488,7 @@
     "sha256": "3c742d3aba535cd2fa5d65ec5f6dc3b99b575cc5d0aa7c0475851af4b1b170d1",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-aggressive-subtle-full-a.png (copied as-is on 2026-12-10). Slot lillith-aggressive-subtle-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-challenge: source: official cast variant lillith-challenge; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion aggressive (official), state Dezent, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5513,7 +5513,7 @@
     "sha256": "0653be3a9e12dbeabb05e9f1d7a1a0d26c4a4f9b2dfb747cb606a2438f310596",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-aggressive-subtle-full-b.png (copied as-is on 2026-12-10). Slot lillith-aggressive-subtle-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-challenge: source: official cast variant lillith-challenge; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion aggressive (official), state Dezent, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5538,7 +5538,7 @@
     "sha256": "18365bf896880897dec600d24119d14ae3c4711fa5ad0f8c93ccd175e3411a8d",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-amused-standard-close-a.png (copied as-is on 2026-12-10). Slot lillith-amused-standard-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-close-amused: source: official cast variant lillith-close-amused; framing close = source framing; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion amused (official), state Standard, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5563,7 +5563,7 @@
     "sha256": "47eb35690201e3b37a64d8fd500a183d2f098458d3cdcfd343da5127000bb4b7",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-amused-standard-close-b.png (copied as-is on 2026-12-10). Slot lillith-amused-standard-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-close-amused: source: official cast variant lillith-close-amused; framing close = source framing; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion amused (official), state Standard, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5588,7 +5588,7 @@
     "sha256": "593075193d21002a197cab2221629201bd6e82763b5e6f60489d69f3ba4df3be",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-amused-standard-full-a.png (copied as-is on 2026-12-10). Slot lillith-amused-standard-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-close-amused: source: official cast variant lillith-close-amused; framing full derived from close source; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion amused (official), state Standard, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5613,7 +5613,7 @@
     "sha256": "1d66bf514d82e164deeccb5b0879cdcf4bfc81e928e83b168ab1c6382e60bd61",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-amused-standard-full-b.png (copied as-is on 2026-12-10). Slot lillith-amused-standard-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-close-amused: source: official cast variant lillith-close-amused; framing full derived from close source; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion amused (official), state Standard, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5638,7 +5638,7 @@
     "sha256": "9509123ea7183f8b54d3a0ad39f48a72589c63fdfc90412cd9584e6e261195bd",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-amused-strong-close-a.png (copied as-is on 2026-12-10). Slot lillith-amused-strong-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-close-amused: source: official cast variant lillith-close-amused; framing close = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion amused (official), state Stark, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5663,7 +5663,7 @@
     "sha256": "bb0ac2c607ac12b89612f06c4eaa68384b8d7fe573d627c7e64e24e3036d7553",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-amused-strong-close-b.png (copied as-is on 2026-12-10). Slot lillith-amused-strong-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-close-amused: source: official cast variant lillith-close-amused; framing close = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion amused (official), state Stark, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5688,7 +5688,7 @@
     "sha256": "22a8641ef11ce9b45a5592ef67617b7dedf04d587ff20fd4f0860fef4a7631bc",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-amused-strong-full-a.png (copied as-is on 2026-12-10). Slot lillith-amused-strong-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-close-amused: source: official cast variant lillith-close-amused; framing full derived from close source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion amused (official), state Stark, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5713,7 +5713,7 @@
     "sha256": "7e70714b1bcb035d3ed3e3ce43281a26a4e621a4fbbdd1121aee05781b90cea4",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-amused-strong-full-b.png (copied as-is on 2026-12-10). Slot lillith-amused-strong-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-close-amused: source: official cast variant lillith-close-amused; framing full derived from close source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion amused (official), state Stark, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5738,7 +5738,7 @@
     "sha256": "09d3f7bbf770f1833879d8de8f6feb6de0bdbc1834aed1ac25f5e4f6836a41a1",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-amused-subtle-close-a.png (copied as-is on 2026-12-10). Slot lillith-amused-subtle-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-close-amused: source: official cast variant lillith-close-amused; framing close = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion amused (official), state Dezent, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5763,7 +5763,7 @@
     "sha256": "e779636cb306859eef062d33ffa4325ffb97e80c9f71568e9e51a47506710997",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-amused-subtle-close-b.png (copied as-is on 2026-12-10). Slot lillith-amused-subtle-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-close-amused: source: official cast variant lillith-close-amused; framing close = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion amused (official), state Dezent, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5788,7 +5788,7 @@
     "sha256": "d9345c5f9b49f5eb51d5b17a6fd336191c42fd4feda4fbdc7c1ed781215bab88",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-amused-subtle-full-a.png (copied as-is on 2026-12-10). Slot lillith-amused-subtle-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-close-amused: source: official cast variant lillith-close-amused; framing full derived from close source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion amused (official), state Dezent, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -5813,7 +5813,7 @@
     "sha256": "637c1478e8c2f9bb233b533b8a592a6b671e592d5452082f96b3ba645f008eab",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-amused-subtle-full-b.png (copied as-is on 2026-12-10). Slot lillith-amused-subtle-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-close-amused: source: official cast variant lillith-close-amused; framing full derived from close source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion amused (official), state Dezent, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6138,7 +6138,7 @@
     "sha256": "946ae83b8521ccb65843259127fab4eb08e9bc7bb836bb4848c344feaf415719",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-smug-standard-close-a.png (copied as-is on 2026-12-10). Slot lillith-smug-standard-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-lean-smirk: source: official cast variant lillith-lean-smirk; framing close derived from full source; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion smug (official), state Standard, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6163,7 +6163,7 @@
     "sha256": "a916dd938479b3d068176014c6a646697aed61891cebc4bd45f530418b6fced4",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-smug-standard-close-b.png (copied as-is on 2026-12-10). Slot lillith-smug-standard-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-lean-smirk: source: official cast variant lillith-lean-smirk; framing close derived from full source; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion smug (official), state Standard, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6188,7 +6188,7 @@
     "sha256": "4ef254f57de8aa89eae73392e055358f66ebb2b4303d8aad2859c1c8fc8dc296",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-smug-standard-full-a.png (copied as-is on 2026-12-10). Slot lillith-smug-standard-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-lean-smirk: source: official cast variant lillith-lean-smirk; framing full = source framing; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion smug (official), state Standard, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6213,7 +6213,7 @@
     "sha256": "1207cff3896bf033f7b8d0eec1884f12a005a731b623a2946d8c237ce783e13a",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-smug-standard-full-b.png (copied as-is on 2026-12-10). Slot lillith-smug-standard-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-lean-smirk: source: official cast variant lillith-lean-smirk; framing full = source framing; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion smug (official), state Standard, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6238,7 +6238,7 @@
     "sha256": "027c343ef6fa71bebfde580b69a8b05957f2c49dd192f05bf04f462e88252e67",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-smug-strong-close-a.png (copied as-is on 2026-12-10). Slot lillith-smug-strong-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-lean-smirk: source: official cast variant lillith-lean-smirk; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion smug (official), state Stark, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6263,7 +6263,7 @@
     "sha256": "8fef271231ec8b16889f1c62d87d3d06a7322668f7f1bb9ee696c23b2f9f6456",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-smug-strong-close-b.png (copied as-is on 2026-12-10). Slot lillith-smug-strong-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-lean-smirk: source: official cast variant lillith-lean-smirk; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion smug (official), state Stark, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6288,7 +6288,7 @@
     "sha256": "4053b0fbe64642806bc2ec96d43b82841154824a6a7c21bd5b95689589bab21c",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-smug-strong-full-a.png (copied as-is on 2026-12-10). Slot lillith-smug-strong-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-lean-smirk: source: official cast variant lillith-lean-smirk; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion smug (official), state Stark, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6313,7 +6313,7 @@
     "sha256": "0b24954a299eec042d73d6e83cad905f76b240b9516bfe27606a8e91cca868f6",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-smug-strong-full-b.png (copied as-is on 2026-12-10). Slot lillith-smug-strong-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-lean-smirk: source: official cast variant lillith-lean-smirk; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion smug (official), state Stark, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6338,7 +6338,7 @@
     "sha256": "5bdc4a02e3a159cc70b80f9453179f8f7bf0519ce591df41134efe50bff01644",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-smug-subtle-close-a.png (copied as-is on 2026-12-10). Slot lillith-smug-subtle-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-lean-smirk: source: official cast variant lillith-lean-smirk; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion smug (official), state Dezent, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6363,7 +6363,7 @@
     "sha256": "22af01f769ecdf22d5360db43dc4e59a2c6045c2a124a467002b10861553a463",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-smug-subtle-close-b.png (copied as-is on 2026-12-10). Slot lillith-smug-subtle-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-lean-smirk: source: official cast variant lillith-lean-smirk; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion smug (official), state Dezent, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6388,7 +6388,7 @@
     "sha256": "74e70c92c4d653c416a2310a62b6d1301f9583bf34093f15235c7e707de2311f",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-smug-subtle-full-a.png (copied as-is on 2026-12-10). Slot lillith-smug-subtle-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-lean-smirk: source: official cast variant lillith-lean-smirk; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion smug (official), state Dezent, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6413,7 +6413,7 @@
     "sha256": "f327ffc4cb710f18d5dfa79a3c047c1d24a87ec42060ebbea352ae545c8de2ef",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/lillith-smug-subtle-full-b.png (copied as-is on 2026-12-10). Slot lillith-smug-subtle-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout lillith-lean-smirk: source: official cast variant lillith-lean-smirk; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion smug (official), state Dezent, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6738,7 +6738,7 @@
     "sha256": "5c0aea3dd83100a3176b130b3fb306869c57a6b19cf0c9e64b700c9c5fd5ab13",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-calm-standard-close-a.png (copied as-is on 2026-12-10). Slot shinon-calm-standard-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-terminal-neutral: source: official cast variant shinon-terminal-neutral; framing close derived from full source; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion calm (official), state Standard, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6763,7 +6763,7 @@
     "sha256": "cabf0a54a4af846d3e8338bffcf429440fe47db8ce4c863e2a47da1fc3b53b73",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-calm-standard-close-b.png (copied as-is on 2026-12-10). Slot shinon-calm-standard-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-terminal-neutral: source: official cast variant shinon-terminal-neutral; framing close derived from full source; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion calm (official), state Standard, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6788,7 +6788,7 @@
     "sha256": "fa08540e61e80a5f141d83565409eb3c30d1fc42ef4348d16504413b7b69cc10",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-calm-standard-full-a.png (copied as-is on 2026-12-10). Slot shinon-calm-standard-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-terminal-neutral: source: official cast variant shinon-terminal-neutral; framing full = source framing; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion calm (official), state Standard, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6813,7 +6813,7 @@
     "sha256": "f6998e2b876d6325dbd273c4931e8064ec83c8fef58ffcb43fbc61334b8a17ca",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-calm-standard-full-b.png (copied as-is on 2026-12-10). Slot shinon-calm-standard-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-terminal-neutral: source: official cast variant shinon-terminal-neutral; framing full = source framing; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion calm (official), state Standard, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6838,7 +6838,7 @@
     "sha256": "0cf8cfefffee0365d6cb9d9f64e17c311aaa4fffdb3acf4ec088c51257862aee",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-calm-strong-close-a.png (copied as-is on 2026-12-10). Slot shinon-calm-strong-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-terminal-neutral: source: official cast variant shinon-terminal-neutral; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion calm (official), state Stark, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6863,7 +6863,7 @@
     "sha256": "5dd52d1d6147b59bec7ac7a3f2e38ad017dba2fabd84a0b352ed13df7c9cd9a3",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-calm-strong-close-b.png (copied as-is on 2026-12-10). Slot shinon-calm-strong-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-terminal-neutral: source: official cast variant shinon-terminal-neutral; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion calm (official), state Stark, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6888,7 +6888,7 @@
     "sha256": "6a9f23d8b369da7fb75004b45682d3e4f35a221aedbdb86fcfb543d02f6491b7",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-calm-strong-full-a.png (copied as-is on 2026-12-10). Slot shinon-calm-strong-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-terminal-neutral: source: official cast variant shinon-terminal-neutral; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion calm (official), state Stark, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6913,7 +6913,7 @@
     "sha256": "38a71bded5e3c61c021f885b315c878c6053f3737afd23971906272289529ff2",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-calm-strong-full-b.png (copied as-is on 2026-12-10). Slot shinon-calm-strong-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-terminal-neutral: source: official cast variant shinon-terminal-neutral; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion calm (official), state Stark, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6938,7 +6938,7 @@
     "sha256": "ce2cc6fabee80fb6a3436743de2fa906b3deebf3293628d651ddda9d5e5bf535",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-calm-subtle-close-a.png (copied as-is on 2026-12-10). Slot shinon-calm-subtle-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-terminal-neutral: source: official cast variant shinon-terminal-neutral; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion calm (official), state Dezent, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6963,7 +6963,7 @@
     "sha256": "2ac0a03b4a996317d85a62c61713f89ef2fc61bab5ed28751d114ad8ae551f5a",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-calm-subtle-close-b.png (copied as-is on 2026-12-10). Slot shinon-calm-subtle-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-terminal-neutral: source: official cast variant shinon-terminal-neutral; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion calm (official), state Dezent, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -6988,7 +6988,7 @@
     "sha256": "3de86b79332587784b254d6a30493c87a69132e1fe636eb259e067bfb420a7e3",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-calm-subtle-full-a.png (copied as-is on 2026-12-10). Slot shinon-calm-subtle-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-terminal-neutral: source: official cast variant shinon-terminal-neutral; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion calm (official), state Dezent, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7013,7 +7013,7 @@
     "sha256": "52b8659471b83a526e0ebe0ff516be94b4fce1083fa0ed2085b80fe8c35465ba",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-calm-subtle-full-b.png (copied as-is on 2026-12-10). Slot shinon-calm-subtle-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-terminal-neutral: source: official cast variant shinon-terminal-neutral; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion calm (official), state Dezent, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7038,7 +7038,7 @@
     "sha256": "c8c53e93e3d498339f787525b0f912d1740ce95e6f21d8617893d980e8413c8b",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-commanding-standard-close-a.png (copied as-is on 2026-12-10). Slot shinon-commanding-standard-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-command: source: official cast variant shinon-command; framing close derived from full source; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion commanding (official), state Standard, framing close, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7063,7 +7063,7 @@
     "sha256": "30ffa5348aeeddec7e47d2cb4226899eca119601aa8ce91ef6cb8fc826ff63ff",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-commanding-standard-close-b.png (copied as-is on 2026-12-10). Slot shinon-commanding-standard-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-command: source: official cast variant shinon-command; framing close derived from full source; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion commanding (official), state Standard, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7088,7 +7088,7 @@
     "sha256": "25736e059925395d03da5a415f9000af64e0b13333042dcda34aa3de4a4389ae",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-commanding-standard-full-a.png (copied as-is on 2026-12-10). Slot shinon-commanding-standard-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-command: source: official cast variant shinon-command; framing full = source framing; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion commanding (official), state Standard, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7113,7 +7113,7 @@
     "sha256": "9f1b5b861398a7b04a2bda3e8b435627189b7cbdc18287a14c2efb052094f6f5",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-commanding-standard-full-b.png (copied as-is on 2026-12-10). Slot shinon-commanding-standard-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-command: source: official cast variant shinon-command; framing full = source framing; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion commanding (official), state Standard, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7138,7 +7138,7 @@
     "sha256": "58e23a8b8d528f6e9cfaae8491e59ff0f872d32a72d0e89efad49219d750fb0b",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-commanding-strong-close-a.png (copied as-is on 2026-12-10). Slot shinon-commanding-strong-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-command: source: official cast variant shinon-command; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion commanding (official), state Stark, framing close, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7163,7 +7163,7 @@
     "sha256": "72feffa1ac26c6aec2b01a1a7749a48c8a46d7aee822825ad829267ad0f3875f",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-commanding-strong-close-b.png (copied as-is on 2026-12-10). Slot shinon-commanding-strong-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-command: source: official cast variant shinon-command; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion commanding (official), state Stark, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7188,7 +7188,7 @@
     "sha256": "27dfab28cab72b3d42efbbe6c0b80568846dd496edb939b6ed7c2913e848fe5d",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-commanding-strong-full-a.png (copied as-is on 2026-12-10). Slot shinon-commanding-strong-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-command: source: official cast variant shinon-command; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion commanding (official), state Stark, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7213,7 +7213,7 @@
     "sha256": "a11be52c9f9a96b52bec6d3363ab9739aeb0c77094ffb12820a2d5b15017a834",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-commanding-strong-full-b.png (copied as-is on 2026-12-10). Slot shinon-commanding-strong-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-command: source: official cast variant shinon-command; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion commanding (official), state Stark, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7238,7 +7238,7 @@
     "sha256": "ed8abe67890b33c301cc5a8997c7c654f561cddf7e84fe7134d38cb2b55e1603",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-commanding-subtle-close-a.png (copied as-is on 2026-12-10). Slot shinon-commanding-subtle-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-command: source: official cast variant shinon-command; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion commanding (official), state Dezent, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7263,7 +7263,7 @@
     "sha256": "64c9772cbc512ce0a3983b5154ce8e6a2574ad22a3bfc637d9670cef539e19d8",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-commanding-subtle-close-b.png (copied as-is on 2026-12-10). Slot shinon-commanding-subtle-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-command: source: official cast variant shinon-command; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion commanding (official), state Dezent, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7288,7 +7288,7 @@
     "sha256": "4aa0b645952ace91d3bfcbf17877cff5cbf3d294e49225ce27cbf8dca0c7ec05",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-commanding-subtle-full-a.png (copied as-is on 2026-12-10). Slot shinon-commanding-subtle-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-command: source: official cast variant shinon-command; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion commanding (official), state Dezent, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7313,7 +7313,7 @@
     "sha256": "c5f2d9a1caec936f355c59078a2fa62bcc3c80e343c7031e2444e9d749cde9f1",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-commanding-subtle-full-b.png (copied as-is on 2026-12-10). Slot shinon-commanding-subtle-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-command: source: official cast variant shinon-command; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion commanding (official), state Dezent, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7338,7 +7338,7 @@
     "sha256": "8956e13a88d65cfcead97c22db34e9ca03c70efc4dec4387c3204a77cb8bcf34",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-concerned-standard-close-a.png (copied as-is on 2026-12-10). Slot shinon-concerned-standard-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-close-concerned: source: official cast variant shinon-close-concerned; framing close = source framing; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion concerned (official), state Standard, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7363,7 +7363,7 @@
     "sha256": "066e6215d5546fe81e1c916a4f6fd789b37d260fed98a131feb5688dba786934",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-concerned-standard-close-b.png (copied as-is on 2026-12-10). Slot shinon-concerned-standard-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-close-concerned: source: official cast variant shinon-close-concerned; framing close = source framing; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion concerned (official), state Standard, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7388,7 +7388,7 @@
     "sha256": "0a3e9913a99889e0cca104e8b7a16bbeb30d07f58b231eed859ce3c5b8c89b35",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-concerned-standard-full-a.png (copied as-is on 2026-12-10). Slot shinon-concerned-standard-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-close-concerned: source: official cast variant shinon-close-concerned; framing full derived from close source; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion concerned (official), state Standard, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7413,7 +7413,7 @@
     "sha256": "49ca5ef50e979e59ffc7bfb46455546a1c30a9b552948ce8851507dbc0698e43",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-concerned-standard-full-b.png (copied as-is on 2026-12-10). Slot shinon-concerned-standard-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-close-concerned: source: official cast variant shinon-close-concerned; framing full derived from close source; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion concerned (official), state Standard, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7438,7 +7438,7 @@
     "sha256": "ae3447df7d07e69959c266636bb0cca51fbe0f07aa524892a5221500f40fe9c3",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-concerned-strong-close-a.png (copied as-is on 2026-12-10). Slot shinon-concerned-strong-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-close-concerned: source: official cast variant shinon-close-concerned; framing close = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion concerned (official), state Stark, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7463,7 +7463,7 @@
     "sha256": "cf3e6ec7f0430744d7d16d632cc392959798d2a62b639f69d98f7795fef48c03",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-concerned-strong-close-b.png (copied as-is on 2026-12-10). Slot shinon-concerned-strong-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-close-concerned: source: official cast variant shinon-close-concerned; framing close = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion concerned (official), state Stark, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7488,7 +7488,7 @@
     "sha256": "7ac1bd1e53f3edab2814a8e908f0e1837ebce034a78c1773559fefacaa79965a",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-concerned-strong-full-a.png (copied as-is on 2026-12-10). Slot shinon-concerned-strong-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-close-concerned: source: official cast variant shinon-close-concerned; framing full derived from close source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion concerned (official), state Stark, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7513,7 +7513,7 @@
     "sha256": "91a6ce0edc30c98606b0a2fa0f708fa96f72f1a726c56dff83b9c5889c341b5c",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-concerned-strong-full-b.png (copied as-is on 2026-12-10). Slot shinon-concerned-strong-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-close-concerned: source: official cast variant shinon-close-concerned; framing full derived from close source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion concerned (official), state Stark, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7538,7 +7538,7 @@
     "sha256": "e670559ff553b366d323459e2479941b9e704b33ae6283a9150ab6d37e578863",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-concerned-subtle-close-a.png (copied as-is on 2026-12-10). Slot shinon-concerned-subtle-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-close-concerned: source: official cast variant shinon-close-concerned; framing close = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion concerned (official), state Dezent, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7563,7 +7563,7 @@
     "sha256": "d29c205a298d50b689cf8aa7d90e1da5272517899d66e4c7cf0c62b3ad1d2544",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-concerned-subtle-close-b.png (copied as-is on 2026-12-10). Slot shinon-concerned-subtle-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-close-concerned: source: official cast variant shinon-close-concerned; framing close = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion concerned (official), state Dezent, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7588,7 +7588,7 @@
     "sha256": "6080333a72228ed2c5f82b4444fd060d95a9d7204ae059a187f434feac57e432",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-concerned-subtle-full-a.png (copied as-is on 2026-12-10). Slot shinon-concerned-subtle-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-close-concerned: source: official cast variant shinon-close-concerned; framing full derived from close source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion concerned (official), state Dezent, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7613,7 +7613,7 @@
     "sha256": "c75d324ad96a2b05ecd7e0989093a3c277630546b560d2b7d577ad31df0cdbec",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/shinon-concerned-subtle-full-b.png (copied as-is on 2026-12-10). Slot shinon-concerned-subtle-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout shinon-close-concerned: source: official cast variant shinon-close-concerned; framing full derived from close source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion concerned (official), state Dezent, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7938,7 +7938,7 @@
     "sha256": "34c6c3353198ca9a68c2289c65c6ccb633ac04416dbc75aed0375aa6f3e06960",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-defensive-standard-close-a.png (copied as-is on 2026-12-10). Slot vannon-defensive-standard-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-close-defensive: source: official cast variant vannon-close-defensive; framing close = source framing; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion defensive (official), state Standard, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7963,7 +7963,7 @@
     "sha256": "57296fc4ecb4eea964c10807cb430823e829a4ccd0e9942d095780f089b0f83b",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-defensive-standard-close-b.png (copied as-is on 2026-12-10). Slot vannon-defensive-standard-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-close-defensive: source: official cast variant vannon-close-defensive; framing close = source framing; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion defensive (official), state Standard, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -7988,7 +7988,7 @@
     "sha256": "1530c440a91b111ac467ff600d6cd06e2f5a5b3c94badb180014da7c6287e1ef",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-defensive-standard-full-a.png (copied as-is on 2026-12-10). Slot vannon-defensive-standard-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-close-defensive: source: official cast variant vannon-close-defensive; framing full derived from close source; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion defensive (official), state Standard, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8013,7 +8013,7 @@
     "sha256": "d6a72b3eeeaba6ba5c25cba816e48202bb748e4877c59a1b04ee308057a4e647",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-defensive-standard-full-b.png (copied as-is on 2026-12-10). Slot vannon-defensive-standard-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-close-defensive: source: official cast variant vannon-close-defensive; framing full derived from close source; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion defensive (official), state Standard, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8038,7 +8038,7 @@
     "sha256": "c6e08f61e901d3f8659cc273b55548fe8e398840e6f27ceb0bb7b60673588b37",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-defensive-strong-close-a.png (copied as-is on 2026-12-10). Slot vannon-defensive-strong-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-close-defensive: source: official cast variant vannon-close-defensive; framing close = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion defensive (official), state Stark, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8063,7 +8063,7 @@
     "sha256": "959134bfb08df46615a4fef0e25b2c3c8de71948dc5d9a3837e26cb8bec74f0e",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-defensive-strong-close-b.png (copied as-is on 2026-12-10). Slot vannon-defensive-strong-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-close-defensive: source: official cast variant vannon-close-defensive; framing close = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion defensive (official), state Stark, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8088,7 +8088,7 @@
     "sha256": "0aa70343dd65e1e79739d7c0a327cafdc1e675dd88890259ea2c1ce0279f1be4",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-defensive-strong-full-a.png (copied as-is on 2026-12-10). Slot vannon-defensive-strong-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-close-defensive: source: official cast variant vannon-close-defensive; framing full derived from close source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion defensive (official), state Stark, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8113,7 +8113,7 @@
     "sha256": "d948b382b5666df8d89eb5706f1e56ebe8ea12bd38c64f54fc176edca7bc19dd",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-defensive-strong-full-b.png (copied as-is on 2026-12-10). Slot vannon-defensive-strong-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-close-defensive: source: official cast variant vannon-close-defensive; framing full derived from close source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion defensive (official), state Stark, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8138,7 +8138,7 @@
     "sha256": "8e6dc3282047b48cd66c74d383c0d7c5eca34ba42009d59ebe11d359f4a2452b",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-defensive-subtle-close-a.png (copied as-is on 2026-12-10). Slot vannon-defensive-subtle-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-close-defensive: source: official cast variant vannon-close-defensive; framing close = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion defensive (official), state Dezent, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8163,7 +8163,7 @@
     "sha256": "6a36519a08ab4cc8986ab114b4bcc739fefe136f408c14b532ec02e8d13bbf94",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-defensive-subtle-close-b.png (copied as-is on 2026-12-10). Slot vannon-defensive-subtle-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-close-defensive: source: official cast variant vannon-close-defensive; framing close = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion defensive (official), state Dezent, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8188,7 +8188,7 @@
     "sha256": "3a71b90f730343521252aeff1d4451bfec44372149458c4fb3feecc5350da6fb",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-defensive-subtle-full-a.png (copied as-is on 2026-12-10). Slot vannon-defensive-subtle-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-close-defensive: source: official cast variant vannon-close-defensive; framing full derived from close source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion defensive (official), state Dezent, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8213,7 +8213,7 @@
     "sha256": "3d0f0147026cd2a380b01d0980332403d92211ef0cb2895a75ec48a1b368c08a",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-defensive-subtle-full-b.png (copied as-is on 2026-12-10). Slot vannon-defensive-subtle-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-close-defensive: source: official cast variant vannon-close-defensive; framing full derived from close source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion defensive (official), state Dezent, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8538,7 +8538,7 @@
     "sha256": "805b5f57ee61d0c7bee0b66fbdcb7dceebe14cacffc6d92369f1c52065926d1c",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-wary-standard-close-a.png (copied as-is on 2026-12-10). Slot vannon-wary-standard-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-stand-wary: source: official cast variant vannon-stand-wary; framing close derived from full source; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion wary (official), state Standard, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8563,7 +8563,7 @@
     "sha256": "214f3d4b26bc588e6653a41441ca61ac98d8d33ba8162ea2bcf46e06316d2484",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-wary-standard-close-b.png (copied as-is on 2026-12-10). Slot vannon-wary-standard-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-stand-wary: source: official cast variant vannon-stand-wary; framing close derived from full source; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion wary (official), state Standard, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8588,7 +8588,7 @@
     "sha256": "60bdc5aa2ece44d5c5622fe3ee700c02b7f7dc31c789e55f01d24fbc740e742a",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-wary-standard-full-a.png (copied as-is on 2026-12-10). Slot vannon-wary-standard-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-stand-wary: source: official cast variant vannon-stand-wary; framing full = source framing; unmodified except framing resize/crop; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion wary (official), state Standard, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8613,7 +8613,7 @@
     "sha256": "d9119239d431298d21dc89abcfe0795ca4cc03683b9c242683f01bb1e30b76fa",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-wary-standard-full-b.png (copied as-is on 2026-12-10). Slot vannon-wary-standard-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-stand-wary: source: official cast variant vannon-stand-wary; framing full = source framing; unmodified except framing resize/crop; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion wary (official), state Standard, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8638,7 +8638,7 @@
     "sha256": "0eb65d29877e3bee517f73c0a38aa09e2686920576c1306006fbdaf44dd40d28",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-wary-strong-close-a.png (copied as-is on 2026-12-10). Slot vannon-wary-strong-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-stand-wary: source: official cast variant vannon-stand-wary; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion wary (official), state Stark, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8663,7 +8663,7 @@
     "sha256": "37eec2a314682e9e5e62a1f4ef7c5191194f668bacfd82c2ce9d7070059f7010",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-wary-strong-close-b.png (copied as-is on 2026-12-10). Slot vannon-wary-strong-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-stand-wary: source: official cast variant vannon-stand-wary; framing close derived from full source; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion wary (official), state Stark, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8688,7 +8688,7 @@
     "sha256": "98ade3830a8b5ab295f7b5b956db57955d2fd75acf534cc1e5f1a6d95bb58be1",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-wary-strong-full-a.png (copied as-is on 2026-12-10). Slot vannon-wary-strong-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-stand-wary: source: official cast variant vannon-stand-wary; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion wary (official), state Stark, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8713,7 +8713,7 @@
     "sha256": "c5cb653cb59391110ff564025c53dcfd1d9f084b045dcb2f7be756ac7c4ad41c",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-wary-strong-full-b.png (copied as-is on 2026-12-10). Slot vannon-wary-strong-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-stand-wary: source: official cast variant vannon-stand-wary; framing full = source framing; grade: linear 1.14/-10, saturation 1.28, sharpen; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion wary (official), state Stark, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8738,7 +8738,7 @@
     "sha256": "47b10a79d2efc3eb39f4b96e48acd31b6c0b9c06ddd80e484d0bb42244785c75",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-wary-subtle-close-a.png (copied as-is on 2026-12-10). Slot vannon-wary-subtle-close-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-stand-wary: source: official cast variant vannon-stand-wary; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion wary (official), state Dezent, framing close, Winkel A (Original). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8763,7 +8763,7 @@
     "sha256": "e7fbd38fd0a40a563dc9127d8cd693b84f28f36b8c5e2940de18a04d50d65c06",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-wary-subtle-close-b.png (copied as-is on 2026-12-10). Slot vannon-wary-subtle-close-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-stand-wary: source: official cast variant vannon-stand-wary; framing close derived from full source; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion wary (official), state Dezent, framing close, Winkel B (Spiegel-Ableitung). Alpha channel present, corners not all transparent because the crop fills the frame. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8788,7 +8788,7 @@
     "sha256": "0e8952374608f54c42ab4babc24b860a0b670c7c2102d43730122b1f0b2d44f5",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-wary-subtle-full-a.png (copied as-is on 2026-12-10). Slot vannon-wary-subtle-full-a of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-stand-wary: source: official cast variant vannon-stand-wary; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle a (original).",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion wary (official), state Dezent, framing full, Winkel A (Original). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,
@@ -8813,7 +8813,7 @@
     "sha256": "f665ef7abae3f01d260a31758d38e60702ecc78db175510f8882eb364d1598fc",
     "license": "internal",
     "origin": "Webkit-Factory assets/templates/characters/vannon-wary-subtle-full-b.png (copied as-is on 2026-12-10). Slot vannon-wary-subtle-full-b of the 192-slot template matrix (assets/templates/templates.json), derived from the official cast cutout vannon-stand-wary: source: official cast variant vannon-stand-wary; framing full = source framing; grade: saturation 0.82, brightness 1.04, blur 0.7; angle b = mirror of angle a.",
-    "status": "keep",
+    "status": "drop",
     "notes": "Template sheet, not a page cutout. Emotion wary (official), state Dezent, framing full, Winkel B (Spiegel-Ableitung). Alpha channel present, all four corners transparent. Kind is reference for that reason: the cutout corner rule fits a cut-out body, not a sheet of the pose matrix.",
     "alpha": {
       "hasAlpha": true,

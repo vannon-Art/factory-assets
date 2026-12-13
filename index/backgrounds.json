@@ -291,7 +291,7 @@
       "sha256": "2e065d167bcf463a1cd6b714b64f8202971656aa94703a8b9947fedb1eee2ef5",
       "license": "internal",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
-      "status": "keep",
+      "status": "regenerate",
       "notes": "scene stairwell, weather night. Concrete steps up to a door with a bright gap of light, one bare bulb, graffiti and cracked treads. Clean steps: no litter, unlike stairwell-night-legacy.jpg."
     },
     {
@@ -370,7 +370,7 @@
       "sha256": "2481d95f0596ba46a88802ce8cb9545dfb2e1f05acd5393812884a4725ad7c7e",
       "license": "internal",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
-      "status": "keep",
+      "status": "regenerate",
       "notes": "scene workshop, weather night. Tool bench, shelves of cardboard boxes, hanging lamps, a large motor with cables on the floor and a window onto the night street. A repair workshop, not the monitor desk of workshop-desk-close.jpg."
     }
   ]

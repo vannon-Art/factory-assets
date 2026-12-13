@@ -16,7 +16,9 @@ export function readCutoutEntries(root) {
 }
 
 export function buildCast(root) {
-  const entries = readCutoutEntries(root);
+  // A dropped cutout or a superseded one is not cast material: the audit marks
+  // them in the index and the pack must not offer them as a filled cell.
+  const entries = readCutoutEntries(root).filter((entry) => entry.status !== 'drop' && !entry.supersededBy);
   return CHARACTERS.map((character) => castForCharacter(character, entries));
 }
 

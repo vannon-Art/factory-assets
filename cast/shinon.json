@@ -12,7 +12,8 @@
       "command",
       "sit",
       "guard",
-      "hero"
+      "hero",
+      "challenge"
     ],
     "emotions": [
       "neutral",
@@ -40,14 +41,14 @@
       "close",
       "full"
     ],
-    "cellsPerFraming": 117,
-    "slotsPerFraming": 585
+    "cellsPerFraming": 130,
+    "slotsPerFraming": 650
   },
   "cells": {
     "close": {
       "filledCells": 11,
-      "emptyCells": 106,
-      "totalCells": 117,
+      "emptyCells": 119,
+      "totalCells": 130,
       "grid": {
         "stand": {
           "neutral": {
@@ -86,11 +87,6 @@
               {
                 "angle": "front",
                 "path": "cutouts/shinon-close-skeptical-v2.png",
-                "nameAngle": null
-              },
-              {
-                "angle": "front",
-                "path": "cutouts/shinon-close-skeptical.png",
                 "nameAngle": null
               }
             ]
@@ -161,11 +157,6 @@
               {
                 "angle": "front",
                 "path": "cutouts/shinon-close-desk-wary-v2.png",
-                "nameAngle": null
-              },
-              {
-                "angle": "front",
-                "path": "cutouts/shinon-close-desk-wary.png",
                 "nameAngle": null
               }
             ]
@@ -610,13 +601,67 @@
               }
             ]
           }
+        },
+        "challenge": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
+          }
         }
       }
     },
     "full": {
-      "filledCells": 11,
-      "emptyCells": 106,
-      "totalCells": 117,
+      "filledCells": 14,
+      "emptyCells": 116,
+      "totalCells": 130,
       "grid": {
         "stand": {
           "neutral": {
@@ -624,12 +669,22 @@
             "angles": [
               {
                 "angle": "front",
-                "path": "cutouts/shinon-stand-neutral-green.png",
+                "path": "cutouts/shinon-stand-neutral.png",
                 "nameAngle": null
               },
               {
-                "angle": "front",
-                "path": "cutouts/shinon-stand-neutral.png",
+                "angle": "three-quarter",
+                "path": "cutouts/shinon-stand-full-three-quarter.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "profile",
+                "path": "cutouts/shinon-stand-full-profile.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "back",
+                "path": "cutouts/shinon-stand-full-back.png",
                 "nameAngle": null
               }
             ]
@@ -653,11 +708,6 @@
           "challenged": {
             "filled": true,
             "angles": [
-              {
-                "angle": "front",
-                "path": "cutouts/shinon-stand-challenged-orange.png",
-                "nameAngle": null
-              },
               {
                 "angle": "front",
                 "path": "cutouts/shinon-stand-challenged-red.png",
@@ -684,11 +734,6 @@
             "angles": [
               {
                 "angle": "front",
-                "path": "cutouts/shinon-stand-afraid-green.png",
-                "nameAngle": null
-              },
-              {
-                "angle": "front",
                 "path": "cutouts/shinon-stand-afraid.png",
                 "nameAngle": null
               }
@@ -703,11 +748,6 @@
             "angles": [
               {
                 "angle": "front",
-                "path": "cutouts/shinon-stand-shocked-green.png",
-                "nameAngle": null
-              },
-              {
-                "angle": "front",
                 "path": "cutouts/shinon-stand-shocked.png",
                 "nameAngle": null
               }
@@ -716,11 +756,6 @@
           "embarrassed": {
             "filled": true,
             "angles": [
-              {
-                "angle": "front",
-                "path": "cutouts/shinon-stand-embarrassed-green.png",
-                "nameAngle": null
-              },
               {
                 "angle": "front",
                 "path": "cutouts/shinon-stand-embarrassed.png",
@@ -789,8 +824,14 @@
         },
         "lean": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-lean-full-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -909,8 +950,14 @@
         },
         "arms-crossed": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-arms-crossed-full-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -1023,8 +1070,14 @@
         },
         "sit": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/shinon-sit-full-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -1194,6 +1247,60 @@
               }
             ]
           }
+        },
+        "challenge": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
+          }
         }
       }
     }
@@ -1201,14 +1308,14 @@
   "byPoseAngle": {
     "close": {
       "stand": {
-        "front": 7,
+        "front": 6,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
         "unknown": 0
       },
       "desk": {
-        "front": 4,
+        "front": 3,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1240,7 +1347,7 @@
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 6
+        "unknown": 0
       },
       "sit": {
         "front": 0,
@@ -1263,20 +1370,27 @@
         "back": 0,
         "unknown": 0
       },
+      "challenge": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
       "unknown": {
         "front": 0,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 19
+        "unknown": 6
       }
     },
     "full": {
       "stand": {
-        "front": 11,
-        "three-quarter": 0,
-        "profile": 0,
-        "back": 0,
+        "front": 6,
+        "three-quarter": 1,
+        "profile": 1,
+        "back": 1,
         "unknown": 0
       },
       "desk": {
@@ -1287,7 +1401,7 @@
         "unknown": 0
       },
       "lean": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1301,7 +1415,7 @@
         "unknown": 0
       },
       "arms-crossed": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1312,10 +1426,10 @@
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 6
+        "unknown": 0
       },
       "sit": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1335,25 +1449,32 @@
         "back": 0,
         "unknown": 0
       },
+      "challenge": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
       "unknown": {
         "front": 0,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 18
+        "unknown": 6
       }
     }
   },
   "counts": {
     "unframed": 2,
-    "assets": 80,
-    "unfiled": 51,
-    "filledCells": 22,
-    "emptyCells": 212,
-    "totalCombinations": 234,
-    "filledSlots": 22,
-    "emptySlots": 1148,
-    "totalSlots": 1170
+    "assets": 42,
+    "unfiled": 14,
+    "filledCells": 25,
+    "emptyCells": 235,
+    "totalCombinations": 260,
+    "filledSlots": 28,
+    "emptySlots": 1272,
+    "totalSlots": 1300
   },
   "gaps": [
     {
@@ -1399,25 +1520,18 @@
       "score": 780
     },
     {
+      "framing": "close",
+      "pose": "challenge",
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 780
+    },
+    {
       "framing": "full",
       "pose": "hero",
       "missingCells": 12,
       "totalCells": 13,
       "score": 768
-    },
-    {
-      "framing": "full",
-      "pose": "lean",
-      "missingCells": 13,
-      "totalCells": 13,
-      "score": 728
-    },
-    {
-      "framing": "full",
-      "pose": "arms-crossed",
-      "missingCells": 13,
-      "totalCells": 13,
-      "score": 728
     },
     {
       "framing": "close",
@@ -1427,11 +1541,32 @@
       "score": 700
     },
     {
+      "framing": "full",
+      "pose": "lean",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 672
+    },
+    {
+      "framing": "full",
+      "pose": "arms-crossed",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 672
+    },
+    {
       "framing": "close",
       "pose": "walk",
       "missingCells": 13,
       "totalCells": 13,
       "score": 650
+    },
+    {
+      "framing": "full",
+      "pose": "challenge",
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 624
     },
     {
       "framing": "full",
@@ -1462,18 +1597,18 @@
       "score": 440
     },
     {
-      "framing": "full",
-      "pose": "sit",
-      "missingCells": 13,
-      "totalCells": 13,
-      "score": 416
-    },
-    {
       "framing": "close",
       "pose": "guard",
       "missingCells": 13,
       "totalCells": 13,
       "score": 390
+    },
+    {
+      "framing": "full",
+      "pose": "sit",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 384
     },
     {
       "framing": "full",
@@ -1556,12 +1691,6 @@
     }
   ],
   "unfiled": [
-    {
-      "path": "cutouts/shinon-close-concerned.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
     {
       "path": "cutouts/shinon-command.png",
       "reasons": [
@@ -1658,234 +1787,6 @@
       "reasons": [
         "pose unknown",
         "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-calm-standard-close-a.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-calm-standard-close-b.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-calm-standard-full-a.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-calm-standard-full-b.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-calm-strong-close-a.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-calm-strong-close-b.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-calm-strong-full-a.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-calm-strong-full-b.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-calm-subtle-close-a.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-calm-subtle-close-b.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-calm-subtle-full-a.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-calm-subtle-full-b.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-commanding-standard-close-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-commanding-standard-close-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-commanding-standard-full-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-commanding-standard-full-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-commanding-strong-close-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-commanding-strong-close-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-commanding-strong-full-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-commanding-strong-full-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-commanding-subtle-close-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-commanding-subtle-close-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-commanding-subtle-full-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-commanding-subtle-full-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-concerned-standard-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-concerned-standard-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-concerned-standard-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-concerned-standard-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-concerned-strong-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-concerned-strong-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-concerned-strong-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-concerned-strong-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-concerned-subtle-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-concerned-subtle-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-concerned-subtle-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-shinon-concerned-subtle-full-b.png",
-      "reasons": [
-        "pose unknown"
       ]
     }
   ]
