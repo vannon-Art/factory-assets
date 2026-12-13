@@ -18,9 +18,15 @@ function familySection(family, standard) {
   const lines = [];
   const entries = [...family.entries];
   lines.push(`## ${family.name}`, '');
+  // A family whose entries all carry `canvas: "own"` has no family canvas by
+  // construction (the proto family: prototypes and one-offs). Printing a
+  // measured "standard" for it would contradict its own index and the check.
+  const ownCanvasOnly = entries.length > 0 && entries.every((entry) => entry.canvas === 'own');
   const canvasLine = family.canvases
     ? `Declared canvases: ${family.canvases.map((canvas) => `\`${canvas}\``).join(', ')}.`
-    : `Family standard: ${standardText(standard)}.`;
+    : ownCanvasOnly
+      ? 'No family canvas: every entry carries `canvas: "own"`.'
+      : `Family standard: ${standardText(standard)}.`;
   lines.push(`${entries.length} file(s) in \`${family.name}/\`. ${canvasLine}`, '');
   if (!entries.length) {
     lines.push('No entries in this family yet.', '');

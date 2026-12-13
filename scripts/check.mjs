@@ -33,7 +33,9 @@ const DEFAULT_KIND = {
 // render can save: the file stays on disk, the index says so, and the composer
 // skips it (see compose.mjs). It is not a work order, so a check violation must
 // not overwrite it with `regenerate`.
-export const STATUSES = new Set(['keep', 'regenerate', 'drop']);
+// `prototype` is the status of the `proto` family: a candidate, not a verdict.
+// Promoting one means a new file under the real family, not a rename.
+export const STATUSES = new Set(['keep', 'regenerate', 'drop', 'prototype']);
 
 // The licences the store allows. LICENSING.md is the prose; this is the gate.
 // Images are CC BY 4.0, fonts are SIL OFL 1.1. `internal` was the placeholder of

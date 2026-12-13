@@ -27,7 +27,7 @@ import {
 // `unknown` names a missing fact. It is not an angle the contract asks for, so it
 // is not a slot a file can fill and never appears in `gaps`.
 const REQUIRED_ANGLES = ANGLES.filter((angle) => angle !== UNKNOWN);
-const STATUSES = ['keep', 'regenerate', 'drop', 'superseded'];
+const STATUSES = ['keep', 'regenerate', 'drop', 'superseded', 'prototype'];
 
 // Plain code unit compare. No locale, no Intl: "ä" and "a" never swap places.
 function cmp(a, b) {

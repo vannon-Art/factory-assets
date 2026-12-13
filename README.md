@@ -467,7 +467,7 @@ The family standard is measured, never chosen: it is the most common `width x he
 
 ## extras
 
-8 file(s) in `extras/`. Family standard: none yet, all sizes differ.
+8 file(s) in `extras/`. No family canvas: every entry carries `canvas: "own"`.
 
 | Image | Path | Kind | Size | Status |
 | --- | --- | --- | --- | --- |
@@ -528,7 +528,7 @@ The family standard is measured, never chosen: it is the most common `width x he
 
 ## props
 
-15 file(s) in `props/`. Family standard: none yet, all sizes differ.
+15 file(s) in `props/`. No family canvas: every entry carries `canvas: "own"`.
 
 | Image | Path | Kind | Size | Status |
 | --- | --- | --- | --- | --- |
@@ -547,6 +547,140 @@ The family standard is measured, never chosen: it is the most common `width x he
 | <img src="props/prop-vannon-desk-desk.png" width="240"> | `props/prop-vannon-desk-desk.png` | prop | 436x417 | keep |
 | <img src="props/prop-workshop-bench.png" width="240"> | `props/prop-workshop-bench.png` | prop | 645x413 | keep |
 | <img src="props/prop-workshop-monitors.png" width="240"> | `props/prop-workshop-monitors.png` | prop | 346x513 | keep |
+
+## proto
+
+127 file(s) in `proto/`. No family canvas: every entry carries `canvas: "own"`.
+
+| Image | Path | Kind | Size | Status |
+| --- | --- | --- | --- | --- |
+| <img src="proto/proto-bg-ad-face.jpg" width="240"> | `proto/proto-bg-ad-face.jpg` | proto | 880x1184 | prototype |
+| <img src="proto/proto-bg-amb-backstreet.png" width="240"> | `proto/proto-bg-amb-backstreet.png` | proto | 550x740 | prototype |
+| <img src="proto/proto-bg-amb-city-street.png" width="240"> | `proto/proto-bg-amb-city-street.png` | proto | 550x740 | prototype |
+| <img src="proto/proto-bg-amb-door.png" width="240"> | `proto/proto-bg-amb-door.png` | proto | 550x740 | prototype |
+| <img src="proto/proto-bg-amb-robot-rain.png" width="240"> | `proto/proto-bg-amb-robot-rain.png` | proto | 550x740 | prototype |
+| <img src="proto/proto-bg-amb-server-room.png" width="240"> | `proto/proto-bg-amb-server-room.png` | proto | 550x740 | prototype |
+| <img src="proto/proto-bg-amb-stairwell.png" width="240"> | `proto/proto-bg-amb-stairwell.png` | proto | 550x740 | prototype |
+| <img src="proto/proto-bg-amb-workshop.png" width="240"> | `proto/proto-bg-amb-workshop.png` | proto | 550x740 | prototype |
+| <img src="proto/proto-bg-door.jpg" width="240"> | `proto/proto-bg-door.jpg` | proto | 880x1184 | prototype |
+| <img src="proto/proto-bg-robot-rain.jpg" width="240"> | `proto/proto-bg-robot-rain.jpg` | proto | 880x1184 | prototype |
+| <img src="proto/proto-bg-vannon-desk-2.jpg" width="240"> | `proto/proto-bg-vannon-desk-2.jpg` | proto | 880x1184 | prototype |
+| <img src="proto/proto-bg-vannon-street-2.jpg" width="240"> | `proto/proto-bg-vannon-street-2.jpg` | proto | 880x1184 | prototype |
+| <img src="proto/proto-bg-workshop-vertical.jpg" width="240"> | `proto/proto-bg-workshop-vertical.jpg` | proto | 880x1184 | prototype |
+| <img src="proto/proto-bg-workshop-wide.jpg" width="240"> | `proto/proto-bg-workshop-wide.jpg` | proto | 1392x752 | prototype |
+| <img src="proto/proto-cast-agent-atomizer-cut.png" width="240"> | `proto/proto-cast-agent-atomizer-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-atomizer.png" width="240"> | `proto/proto-cast-agent-atomizer.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-basher-cut.png" width="240"> | `proto/proto-cast-agent-basher-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-basher.png" width="240"> | `proto/proto-cast-agent-basher.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-code-researcher-cut.png" width="240"> | `proto/proto-cast-agent-code-researcher-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-code-researcher.png" width="240"> | `proto/proto-cast-agent-code-researcher.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-code-searcher-cut.png" width="240"> | `proto/proto-cast-agent-code-searcher-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-code-searcher.png" width="240"> | `proto/proto-cast-agent-code-searcher.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-compress-cut.png" width="240"> | `proto/proto-cast-agent-compress-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-compress.png" width="240"> | `proto/proto-cast-agent-compress.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-department-manager-cut.png" width="240"> | `proto/proto-cast-agent-department-manager-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-department-manager.png" width="240"> | `proto/proto-cast-agent-department-manager.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-distill-cut.png" width="240"> | `proto/proto-cast-agent-distill-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-distill.png" width="240"> | `proto/proto-cast-agent-distill.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-export-mapper-cut.png" width="240"> | `proto/proto-cast-agent-export-mapper-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-export-mapper.png" width="240"> | `proto/proto-cast-agent-export-mapper.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-file-picker-cut.png" width="240"> | `proto/proto-cast-agent-file-picker-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-file-picker.png" width="240"> | `proto/proto-cast-agent-file-picker.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-function-mapper-cut.png" width="240"> | `proto/proto-cast-agent-function-mapper-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-function-mapper.png" width="240"> | `proto/proto-cast-agent-function-mapper.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-gate-cut.png" width="240"> | `proto/proto-cast-agent-gate-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-gate.png" width="240"> | `proto/proto-cast-agent-gate.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-harden-cut.png" width="240"> | `proto/proto-cast-agent-harden-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-harden.png" width="240"> | `proto/proto-cast-agent-harden.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-harvest-cut.png" width="240"> | `proto/proto-cast-agent-harvest-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-harvest.png" width="240"> | `proto/proto-cast-agent-harvest.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-jenova-cut.png" width="240"> | `proto/proto-cast-agent-jenova-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-jenova.png" width="240"> | `proto/proto-cast-agent-jenova.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-kontext-cut.png" width="240"> | `proto/proto-cast-agent-kontext-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-kontext.png" width="240"> | `proto/proto-cast-agent-kontext.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-lhytaria-cut.png" width="240"> | `proto/proto-cast-agent-lhytaria-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-lhytaria.png" width="240"> | `proto/proto-cast-agent-lhytaria.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-lillith-cut.png" width="240"> | `proto/proto-cast-agent-lillith-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-lillith.png" width="240"> | `proto/proto-cast-agent-lillith.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-post-commit-cut.png" width="240"> | `proto/proto-cast-agent-post-commit-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-post-commit.png" width="240"> | `proto/proto-cast-agent-post-commit.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-preflight-cut.png" width="240"> | `proto/proto-cast-agent-preflight-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-preflight.png" width="240"> | `proto/proto-cast-agent-preflight.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-publish-cut.png" width="240"> | `proto/proto-cast-agent-publish-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-publish.png" width="240"> | `proto/proto-cast-agent-publish.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-reason-cut.png" width="240"> | `proto/proto-cast-agent-reason-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-reason.png" width="240"> | `proto/proto-cast-agent-reason.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-red-team-cut.png" width="240"> | `proto/proto-cast-agent-red-team-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-red-team.png" width="240"> | `proto/proto-cast-agent-red-team.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-runner-cut.png" width="240"> | `proto/proto-cast-agent-runner-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-runner.png" width="240"> | `proto/proto-cast-agent-runner.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-shinon-cut.png" width="240"> | `proto/proto-cast-agent-shinon-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-shinon.png" width="240"> | `proto/proto-cast-agent-shinon.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-static-analyst-cut.png" width="240"> | `proto/proto-cast-agent-static-analyst-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-static-analyst.png" width="240"> | `proto/proto-cast-agent-static-analyst.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-synthesize-cut.png" width="240"> | `proto/proto-cast-agent-synthesize-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-synthesize.png" width="240"> | `proto/proto-cast-agent-synthesize.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-team-lead-cut.png" width="240"> | `proto/proto-cast-agent-team-lead-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-team-lead.png" width="240"> | `proto/proto-cast-agent-team-lead.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-test-agent-cut.png" width="240"> | `proto/proto-cast-agent-test-agent-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-test-agent.png" width="240"> | `proto/proto-cast-agent-test-agent.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-thinker-cut.png" width="240"> | `proto/proto-cast-agent-thinker-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-thinker.png" width="240"> | `proto/proto-cast-agent-thinker.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-vannon-cut.png" width="240"> | `proto/proto-cast-agent-vannon-cut.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-agent-vannon.png" width="240"> | `proto/proto-cast-agent-vannon.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-banner-jenova.webp" width="240"> | `proto/proto-cast-banner-jenova.webp` | proto | unknown | prototype |
+| <img src="proto/proto-cast-banner-lhytaria.webp" width="240"> | `proto/proto-cast-banner-lhytaria.webp` | proto | unknown | prototype |
+| <img src="proto/proto-cast-banner-lillith.webp" width="240"> | `proto/proto-cast-banner-lillith.webp` | proto | unknown | prototype |
+| <img src="proto/proto-cast-banner-shinon.webp" width="240"> | `proto/proto-cast-banner-shinon.webp` | proto | unknown | prototype |
+| <img src="proto/proto-cast-banner-vannon.webp" width="240"> | `proto/proto-cast-banner-vannon.webp` | proto | unknown | prototype |
+| <img src="proto/proto-cast-jenova-active.png" width="240"> | `proto/proto-cast-jenova-active.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-jenova-done.png" width="240"> | `proto/proto-cast-jenova-done.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-jenova-failed.png" width="240"> | `proto/proto-cast-jenova-failed.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-jenova-idle.png" width="240"> | `proto/proto-cast-jenova-idle.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-jenova-review.png" width="240"> | `proto/proto-cast-jenova-review.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-jenova-stylefill.png" width="240"> | `proto/proto-cast-jenova-stylefill.png` | proto | 512x512 | prototype |
+| <img src="proto/proto-cast-jenova-waiting.png" width="240"> | `proto/proto-cast-jenova-waiting.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-legacy-lhytaria-a.png" width="240"> | `proto/proto-cast-legacy-lhytaria-a.png` | proto | 474x700 | prototype |
+| <img src="proto/proto-cast-legacy-lhytaria-b.png" width="240"> | `proto/proto-cast-legacy-lhytaria-b.png` | proto | 520x691 | prototype |
+| <img src="proto/proto-cast-legacy-lhytaria-photo.png" width="240"> | `proto/proto-cast-legacy-lhytaria-photo.png` | proto | 520x700 | prototype |
+| <img src="proto/proto-cast-legacy-lillith-a.png" width="240"> | `proto/proto-cast-legacy-lillith-a.png` | proto | 487x700 | prototype |
+| <img src="proto/proto-cast-legacy-lillith-b.png" width="240"> | `proto/proto-cast-legacy-lillith-b.png` | proto | 447x700 | prototype |
+| <img src="proto/proto-cast-legacy-lillith-photo.png" width="240"> | `proto/proto-cast-legacy-lillith-photo.png` | proto | 520x700 | prototype |
+| <img src="proto/proto-cast-legacy-shinon-a.png" width="240"> | `proto/proto-cast-legacy-shinon-a.png` | proto | 429x700 | prototype |
+| <img src="proto/proto-cast-legacy-shinon-b.png" width="240"> | `proto/proto-cast-legacy-shinon-b.png` | proto | 520x690 | prototype |
+| <img src="proto/proto-cast-legacy-shinon-photo.png" width="240"> | `proto/proto-cast-legacy-shinon-photo.png` | proto | 520x700 | prototype |
+| <img src="proto/proto-cast-legacy-vannon-a.png" width="240"> | `proto/proto-cast-legacy-vannon-a.png` | proto | 520x696 | prototype |
+| <img src="proto/proto-cast-legacy-vannon-b.png" width="240"> | `proto/proto-cast-legacy-vannon-b.png` | proto | 520x662 | prototype |
+| <img src="proto/proto-cast-legacy-vannon-photo.png" width="240"> | `proto/proto-cast-legacy-vannon-photo.png` | proto | 520x700 | prototype |
+| <img src="proto/proto-cast-lhytaria-active.png" width="240"> | `proto/proto-cast-lhytaria-active.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-lhytaria-close-skeptical.png" width="240"> | `proto/proto-cast-lhytaria-close-skeptical.png` | proto | 904x1182 | prototype |
+| <img src="proto/proto-cast-lhytaria-done.png" width="240"> | `proto/proto-cast-lhytaria-done.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-lhytaria-failed.png" width="240"> | `proto/proto-cast-lhytaria-failed.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-lhytaria-idle.png" width="240"> | `proto/proto-cast-lhytaria-idle.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-lhytaria-review.png" width="240"> | `proto/proto-cast-lhytaria-review.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-lhytaria-stylefill.png" width="240"> | `proto/proto-cast-lhytaria-stylefill.png` | proto | 512x512 | prototype |
+| <img src="proto/proto-cast-lhytaria-waiting.png" width="240"> | `proto/proto-cast-lhytaria-waiting.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-lillith-active.png" width="240"> | `proto/proto-cast-lillith-active.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-lillith-done.png" width="240"> | `proto/proto-cast-lillith-done.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-lillith-failed.png" width="240"> | `proto/proto-cast-lillith-failed.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-lillith-idle.png" width="240"> | `proto/proto-cast-lillith-idle.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-lillith-review.png" width="240"> | `proto/proto-cast-lillith-review.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-lillith-stylefill.png" width="240"> | `proto/proto-cast-lillith-stylefill.png` | proto | 512x512 | prototype |
+| <img src="proto/proto-cast-lillith-waiting.png" width="240"> | `proto/proto-cast-lillith-waiting.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-shinon-active.png" width="240"> | `proto/proto-cast-shinon-active.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-shinon-done.png" width="240"> | `proto/proto-cast-shinon-done.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-shinon-failed.png" width="240"> | `proto/proto-cast-shinon-failed.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-shinon-idle.png" width="240"> | `proto/proto-cast-shinon-idle.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-shinon-review.png" width="240"> | `proto/proto-cast-shinon-review.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-shinon-stylefill.png" width="240"> | `proto/proto-cast-shinon-stylefill.png` | proto | 512x512 | prototype |
+| <img src="proto/proto-cast-shinon-waiting.png" width="240"> | `proto/proto-cast-shinon-waiting.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-vannon-active.png" width="240"> | `proto/proto-cast-vannon-active.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-vannon-done.png" width="240"> | `proto/proto-cast-vannon-done.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-vannon-failed.png" width="240"> | `proto/proto-cast-vannon-failed.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-vannon-idle.png" width="240"> | `proto/proto-cast-vannon-idle.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-vannon-review.png" width="240"> | `proto/proto-cast-vannon-review.png` | proto | 384x384 | prototype |
+| <img src="proto/proto-cast-vannon-stylefill.png" width="240"> | `proto/proto-cast-vannon-stylefill.png` | proto | 512x512 | prototype |
+| <img src="proto/proto-cast-vannon-waiting.png" width="240"> | `proto/proto-cast-vannon-waiting.png` | proto | 384x384 | prototype |
 
 ## references
 
