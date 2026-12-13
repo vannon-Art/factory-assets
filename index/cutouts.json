@@ -690,6 +690,58 @@
     }
   },
   {
+    "path": "cutouts/lhytaria-stand-full-back.png",
+    "kind": "cutout",
+    "width": 295,
+    "height": 1124,
+    "canvas": "own",
+    "bytes": 355450,
+    "sha256": "00655f961e0e65ad8d3e7e8b7378135dde21aaa3f99a42854312f1effe91a35f",
+    "license": "internal",
+    "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "stand, key green, coverage 58.50%, soft edge 663 px, bbox 273,76 287x1116. Pure back view: back of the head and back only, no eyes, nose, mouth or brows, no face showing through the hair, hair one closed mass with only the ears visible. Edge clean, no fringe.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "back",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 137596,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lhytaria-stand-full-profile.png",
+    "kind": "cutout",
+    "width": 239,
+    "height": 1147,
+    "canvas": "own",
+    "bytes": 296895,
+    "sha256": "f5c04c0dddd267ccdd6315add94aecc5a12df77c16897bc4eb507694df8f9ac1",
+    "license": "internal",
+    "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "stand, key green, coverage 55.45%, soft edge 588 px, bbox 318,57 231x1139. Pure side view facing left: one eye, nose line and ear in profile, arms at the sides. Neutral face, mouth closed. Edge clean, no fringe; one opaque part.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "profile",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 122125,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lhytaria-stand-full-three-quarter.png",
     "kind": "cutout",
     "width": 340,
@@ -790,6 +842,32 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 216143,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lillith-arms-crossed-full-front.png",
+    "kind": "cutout",
+    "width": 325,
+    "height": 1155,
+    "canvas": "own",
+    "bytes": 371447,
+    "sha256": "065c83003138f8c5906f5ebaa43c790630c544e8758a8b56e864fc4d1fccc89d",
+    "license": "internal",
+    "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "arms-crossed, key green, coverage 59.16%, soft edge 587 px, bbox 256,59 317x1147. Both arms folded across the chest, shoulders level, feet close. Neutral face, mouth closed, front view. Edge clean, no fringe; one opaque part.",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "arms-crossed",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 153318,
       "cornersTransparent": true
     }
   },
@@ -1171,6 +1249,32 @@
     }
   },
   {
+    "path": "cutouts/lillith-command-full-front.png",
+    "kind": "cutout",
+    "width": 335,
+    "height": 1145,
+    "canvas": "own",
+    "bytes": 384675,
+    "sha256": "f9a523a88adf76bcd1e8342c9794d7949f4234e7736b77a9a6128ce07e50257b",
+    "license": "internal",
+    "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "command, key green, coverage 57.02%, soft edge 577 px, bbox 248,68 327x1137. One arm extended at shoulder height, index finger pointing at the camera, other hand clenched at the side. A clear order, not a wave. Neutral face, mouth closed. Edge clean, no fringe.",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "command",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 164873,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lillith-guard-defensive.png",
     "kind": "cutout",
     "width": 485,
@@ -1303,6 +1407,32 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lillith-sit-full-front.png",
+    "kind": "cutout",
+    "width": 406,
+    "height": 1071,
+    "canvas": "own",
+    "bytes": 527568,
+    "sha256": "dd176d68c6b4c728194d7927146639e0a42cf5e13dc39d9c5e9d47e6078f7f58",
+    "license": "internal",
+    "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "sit, key green, coverage 59.23%, soft edge 671 px, bbox 216,117 398x1063. Seated upright on a plain grey stool, knees together, feet flat, hands folded in the lap. The stool is the only object and is part of the pose. Neutral face, mouth closed. Edge clean, no fringe.",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "sit",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 177298,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lillith-stand-afraid.png",
     "kind": "cutout",
     "width": 482,
@@ -1403,6 +1533,32 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 187419,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lillith-stand-full-three-quarter.png",
+    "kind": "cutout",
+    "width": 313,
+    "height": 1157,
+    "canvas": "own",
+    "bytes": 384759,
+    "sha256": "861579a9179719af61f992c0a0d40b8ad286f6fa4b1d835e9b4b6e899f78d7b5",
+    "license": "internal",
+    "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "stand, key green, coverage 64.01%, soft edge 536 px, bbox 265,56 305x1149. Body turned about 45 degrees, both eyes on camera, arms relaxed at the sides. Neutral face, mouth closed. Edge clean, no fringe; one opaque part.",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "three-quarter",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 130323,
       "cornersTransparent": true
     }
   },

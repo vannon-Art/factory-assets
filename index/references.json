@@ -516,6 +516,32 @@
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-embarrassed.png."
   },
   {
+    "path": "references/lhytaria-stand-full-back.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 869399,
+    "sha256": "3e517fbee8078f0afd0c0ce3f2a36e79f12807131a1e7638b664e10e7e16ee0e",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/fbeb9a37-2d1f-4ad0-ba0b-8b5e650ca414.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 2 full-body poses (lhytaria-stand-full-back), key green"
+  },
+  {
+    "path": "references/lhytaria-stand-full-profile.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 890728,
+    "sha256": "32abd3fa9c71e78b1f428aed9a01a5fcde777e51de43d53cefe86d4e59c79792",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/583f17f7-a480-4943-8374-b711321ecbee.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 2 full-body poses (lhytaria-stand-full-profile), key green"
+  },
+  {
     "path": "references/lhytaria-stand-full-three-quarter.png",
     "kind": "reference",
     "width": 832,
@@ -566,6 +592,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/3c1faa96-6c6b-4bfc-a697-f4022fa8e22d.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-walk-full-front), key green"
+  },
+  {
+    "path": "references/lillith-arms-crossed-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 859417,
+    "sha256": "947e1bf057a5a701f0e0a5f86f3a53877a01846e86861e5d1b05de509be22280",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/e23925c3-f7ad-4309-a44c-38c284592c38.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-arms-crossed-full-front), key green"
   },
   {
     "path": "references/lillith-challenge-raw.jpg",
@@ -748,6 +787,19 @@
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
   },
   {
+    "path": "references/lillith-command-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 880960,
+    "sha256": "dd30d1439f9144a8c1548610b3813e6a1eb41459f47e08673f97966da4b284a1",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/cc518ea8-e2be-430d-82ba-059a86b1b1fd.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-command-full-front), key green"
+  },
+  {
     "path": "references/lillith-guard-defensive.jpg",
     "kind": "reference",
     "width": 832,
@@ -824,6 +876,19 @@
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
   },
   {
+    "path": "references/lillith-sit-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 983036,
+    "sha256": "a542bbd73b4de6974fc05e4f7de2f4543a4162e4d55a7d9bf74dc1b083aa8cf8",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/0585765f-0db9-47e3-9e9d-742bb89b0bf2.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-sit-full-front), key green"
+  },
+  {
     "path": "references/lillith-stand-afraid.jpg",
     "kind": "reference",
     "width": 832,
@@ -874,6 +939,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/6e84aef1-d3bb-4d2d-ad64-73125b9b7182.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-embarrassed.png."
+  },
+  {
+    "path": "references/lillith-stand-full-three-quarter.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 877609,
+    "sha256": "3759d036ecbcc4108db774bf28e843d7e2df1ed12b3cf3a50fa27afab89c450f",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/edf9f416-9ce0-4547-9c62-3cb68a7b5717.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-stand-full-three-quarter), key green"
   },
   {
     "path": "references/lillith-stand-neutral.jpg",

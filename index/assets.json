@@ -12,7 +12,7 @@
       "name": "cutouts",
       "kind": "cutout",
       "file": "index/cutouts.json",
-      "count": 325
+      "count": 331
     },
     {
       "name": "extras",
@@ -48,7 +48,7 @@
       "name": "references",
       "kind": "reference",
       "file": "index/references.json",
-      "count": 151
+      "count": 157
     }
   ],
   "fields": {
@@ -1111,6 +1111,58 @@
       }
     },
     {
+      "path": "cutouts/lhytaria-stand-full-back.png",
+      "kind": "cutout",
+      "width": 295,
+      "height": 1124,
+      "canvas": "own",
+      "bytes": 355450,
+      "sha256": "00655f961e0e65ad8d3e7e8b7378135dde21aaa3f99a42854312f1effe91a35f",
+      "license": "internal",
+      "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+      "status": "keep",
+      "notes": "stand, key green, coverage 58.50%, soft edge 663 px, bbox 273,76 287x1116. Pure back view: back of the head and back only, no eyes, nose, mouth or brows, no face showing through the hair, hair one closed mass with only the ears visible. Edge clean, no fringe.",
+      "hasText": false,
+      "character": "lhytaria",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "back",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 137596,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/lhytaria-stand-full-profile.png",
+      "kind": "cutout",
+      "width": 239,
+      "height": 1147,
+      "canvas": "own",
+      "bytes": 296895,
+      "sha256": "f5c04c0dddd267ccdd6315add94aecc5a12df77c16897bc4eb507694df8f9ac1",
+      "license": "internal",
+      "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+      "status": "keep",
+      "notes": "stand, key green, coverage 55.45%, soft edge 588 px, bbox 318,57 231x1139. Pure side view facing left: one eye, nose line and ear in profile, arms at the sides. Neutral face, mouth closed. Edge clean, no fringe; one opaque part.",
+      "hasText": false,
+      "character": "lhytaria",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "profile",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 122125,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/lhytaria-stand-full-three-quarter.png",
       "kind": "cutout",
       "width": 340,
@@ -1211,6 +1263,32 @@
       "alpha": {
         "hasAlpha": true,
         "transparentPixels": 216143,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/lillith-arms-crossed-full-front.png",
+      "kind": "cutout",
+      "width": 325,
+      "height": 1155,
+      "canvas": "own",
+      "bytes": 371447,
+      "sha256": "065c83003138f8c5906f5ebaa43c790630c544e8758a8b56e864fc4d1fccc89d",
+      "license": "internal",
+      "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+      "status": "keep",
+      "notes": "arms-crossed, key green, coverage 59.16%, soft edge 587 px, bbox 256,59 317x1147. Both arms folded across the chest, shoulders level, feet close. Neutral face, mouth closed, front view. Edge clean, no fringe; one opaque part.",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "arms-crossed",
+      "emotion": "neutral",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 153318,
         "cornersTransparent": true
       }
     },
@@ -1592,6 +1670,32 @@
       }
     },
     {
+      "path": "cutouts/lillith-command-full-front.png",
+      "kind": "cutout",
+      "width": 335,
+      "height": 1145,
+      "canvas": "own",
+      "bytes": 384675,
+      "sha256": "f9a523a88adf76bcd1e8342c9794d7949f4234e7736b77a9a6128ce07e50257b",
+      "license": "internal",
+      "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+      "status": "keep",
+      "notes": "command, key green, coverage 57.02%, soft edge 577 px, bbox 248,68 327x1137. One arm extended at shoulder height, index finger pointing at the camera, other hand clenched at the side. A clear order, not a wave. Neutral face, mouth closed. Edge clean, no fringe.",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "command",
+      "emotion": "neutral",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 164873,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/lillith-guard-defensive.png",
       "kind": "cutout",
       "width": 485,
@@ -1724,6 +1828,32 @@
       "emptyBackground": true
     },
     {
+      "path": "cutouts/lillith-sit-full-front.png",
+      "kind": "cutout",
+      "width": 406,
+      "height": 1071,
+      "canvas": "own",
+      "bytes": 527568,
+      "sha256": "dd176d68c6b4c728194d7927146639e0a42cf5e13dc39d9c5e9d47e6078f7f58",
+      "license": "internal",
+      "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+      "status": "keep",
+      "notes": "sit, key green, coverage 59.23%, soft edge 671 px, bbox 216,117 398x1063. Seated upright on a plain grey stool, knees together, feet flat, hands folded in the lap. The stool is the only object and is part of the pose. Neutral face, mouth closed. Edge clean, no fringe.",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "sit",
+      "emotion": "neutral",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 177298,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/lillith-stand-afraid.png",
       "kind": "cutout",
       "width": 482,
@@ -1824,6 +1954,32 @@
       "alpha": {
         "hasAlpha": true,
         "transparentPixels": 187419,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/lillith-stand-full-three-quarter.png",
+      "kind": "cutout",
+      "width": 313,
+      "height": 1157,
+      "canvas": "own",
+      "bytes": 384759,
+      "sha256": "861579a9179719af61f992c0a0d40b8ad286f6fa4b1d835e9b4b6e899f78d7b5",
+      "license": "internal",
+      "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+      "status": "keep",
+      "notes": "stand, key green, coverage 64.01%, soft edge 536 px, bbox 265,56 305x1149. Body turned about 45 degrees, both eyes on camera, arms relaxed at the sides. Neutral face, mouth closed. Edge clean, no fringe; one opaque part.",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 130323,
         "cornersTransparent": true
       }
     },
@@ -9888,6 +10044,32 @@
       "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-embarrassed.png."
     },
     {
+      "path": "references/lhytaria-stand-full-back.png",
+      "kind": "reference",
+      "width": 832,
+      "height": 1248,
+      "canvas": "own",
+      "bytes": 869399,
+      "sha256": "3e517fbee8078f0afd0c0ce3f2a36e79f12807131a1e7638b664e10e7e16ee0e",
+      "license": "internal",
+      "origin": "https://www.codebuff.com/api/v1/generate-image/fbeb9a37-2d1f-4ad0-ba0b-8b5e650ca414.jpg (832x1248 PNG in references/)",
+      "status": "keep",
+      "notes": "chroma green source for the keyer, part 2 full-body poses (lhytaria-stand-full-back), key green"
+    },
+    {
+      "path": "references/lhytaria-stand-full-profile.png",
+      "kind": "reference",
+      "width": 832,
+      "height": 1248,
+      "canvas": "own",
+      "bytes": 890728,
+      "sha256": "32abd3fa9c71e78b1f428aed9a01a5fcde777e51de43d53cefe86d4e59c79792",
+      "license": "internal",
+      "origin": "https://www.codebuff.com/api/v1/generate-image/583f17f7-a480-4943-8374-b711321ecbee.jpg (832x1248 PNG in references/)",
+      "status": "keep",
+      "notes": "chroma green source for the keyer, part 2 full-body poses (lhytaria-stand-full-profile), key green"
+    },
+    {
       "path": "references/lhytaria-stand-full-three-quarter.png",
       "kind": "reference",
       "width": 832,
@@ -9938,6 +10120,19 @@
       "origin": "https://www.codebuff.com/api/v1/generate-image/3c1faa96-6c6b-4bfc-a697-f4022fa8e22d.jpg (832x1248 PNG in references/)",
       "status": "keep",
       "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-walk-full-front), key green"
+    },
+    {
+      "path": "references/lillith-arms-crossed-full-front.png",
+      "kind": "reference",
+      "width": 832,
+      "height": 1248,
+      "canvas": "own",
+      "bytes": 859417,
+      "sha256": "947e1bf057a5a701f0e0a5f86f3a53877a01846e86861e5d1b05de509be22280",
+      "license": "internal",
+      "origin": "https://www.codebuff.com/api/v1/generate-image/e23925c3-f7ad-4309-a44c-38c284592c38.jpg (832x1248 PNG in references/)",
+      "status": "keep",
+      "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-arms-crossed-full-front), key green"
     },
     {
       "path": "references/lillith-challenge-raw.jpg",
@@ -10120,6 +10315,19 @@
       "notes": "chroma green source for the keyer, batch close emotions 1, key green"
     },
     {
+      "path": "references/lillith-command-full-front.png",
+      "kind": "reference",
+      "width": 832,
+      "height": 1248,
+      "canvas": "own",
+      "bytes": 880960,
+      "sha256": "dd30d1439f9144a8c1548610b3813e6a1eb41459f47e08673f97966da4b284a1",
+      "license": "internal",
+      "origin": "https://www.codebuff.com/api/v1/generate-image/cc518ea8-e2be-430d-82ba-059a86b1b1fd.jpg (832x1248 PNG in references/)",
+      "status": "keep",
+      "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-command-full-front), key green"
+    },
+    {
       "path": "references/lillith-guard-defensive.jpg",
       "kind": "reference",
       "width": 832,
@@ -10196,6 +10404,19 @@
       "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
     },
     {
+      "path": "references/lillith-sit-full-front.png",
+      "kind": "reference",
+      "width": 832,
+      "height": 1248,
+      "canvas": "own",
+      "bytes": 983036,
+      "sha256": "a542bbd73b4de6974fc05e4f7de2f4543a4162e4d55a7d9bf74dc1b083aa8cf8",
+      "license": "internal",
+      "origin": "https://www.codebuff.com/api/v1/generate-image/0585765f-0db9-47e3-9e9d-742bb89b0bf2.jpg (832x1248 PNG in references/)",
+      "status": "keep",
+      "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-sit-full-front), key green"
+    },
+    {
       "path": "references/lillith-stand-afraid.jpg",
       "kind": "reference",
       "width": 832,
@@ -10246,6 +10467,19 @@
       "origin": "https://www.codebuff.com/api/v1/generate-image/6e84aef1-d3bb-4d2d-ad64-73125b9b7182.jpg",
       "status": "keep",
       "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-embarrassed.png."
+    },
+    {
+      "path": "references/lillith-stand-full-three-quarter.png",
+      "kind": "reference",
+      "width": 832,
+      "height": 1248,
+      "canvas": "own",
+      "bytes": 877609,
+      "sha256": "3759d036ecbcc4108db774bf28e843d7e2df1ed12b3cf3a50fa27afab89c450f",
+      "license": "internal",
+      "origin": "https://www.codebuff.com/api/v1/generate-image/edf9f416-9ce0-4547-9c62-3cb68a7b5717.jpg (832x1248 PNG in references/)",
+      "status": "keep",
+      "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-stand-full-three-quarter), key green"
     },
     {
       "path": "references/lillith-stand-neutral.jpg",
