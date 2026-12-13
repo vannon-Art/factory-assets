@@ -1,7 +1,7 @@
 {
   "id": "door-alley",
   "label": "Door alley",
-  "plate": "backgrounds/door-alley-night.jpg",
+  "plate": "backgrounds/room-door-alley-night.jpg",
   "status": "verified",
   "anchors": [
     "a grey steel back door with a small vent grille",

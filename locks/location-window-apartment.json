@@ -1,7 +1,7 @@
 {
   "id": "window-apartment",
   "label": "Apartment window",
-  "plate": "backgrounds/window-apartment-night.jpg",
+  "plate": "backgrounds/room-window-apartment-night.jpg",
   "status": "verified",
   "anchors": [
     "a wide window onto a lit city skyline",

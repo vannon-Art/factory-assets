@@ -44,7 +44,7 @@ The family standard is measured, never chosen: it is the most common `width x he
 
 ## backgrounds
 
-28 file(s) in `backgrounds/`. Declared canvases: `880x1184`, `832x1248`.
+33 file(s) in `backgrounds/`. Declared canvases: `832x1248`, `832x624`, `880x1184`.
 
 | Image | Path | Kind | Size | Status |
 | --- | --- | --- | --- | --- |
@@ -59,27 +59,32 @@ The family standard is measured, never chosen: it is the most common `width x he
 | <img src="backgrounds/backstreet-rain-night-right.jpg" width="240"> | `backgrounds/backstreet-rain-night-right.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/city-street-night-legacy.jpg" width="240"> | `backgrounds/city-street-night-legacy.jpg` | background | 880x1184 | keep |
 | <img src="backgrounds/city-street-night.jpg" width="240"> | `backgrounds/city-street-night.jpg` | background | 832x1248 | keep |
-| <img src="backgrounds/corridor-lobby-night.jpg" width="240"> | `backgrounds/corridor-lobby-night.jpg` | background | 832x1248 | keep |
-| <img src="backgrounds/delivery-robot-rain.jpg" width="240"> | `backgrounds/delivery-robot-rain.jpg` | background | 880x1184 | keep |
-| <img src="backgrounds/door-alley-night.jpg" width="240"> | `backgrounds/door-alley-night.jpg` | background | 832x1248 | keep |
-| <img src="backgrounds/robot-rain-night.jpg" width="240"> | `backgrounds/robot-rain-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-corridor-lobby-night.jpg" width="240"> | `backgrounds/ext-corridor-lobby-night.jpg` | background | 832x624 | keep |
+| <img src="backgrounds/ext-window-apartment-night.jpg" width="240"> | `backgrounds/ext-window-apartment-night.jpg` | background | 832x624 | keep |
+| <img src="backgrounds/ext-workshop-night.jpg" width="240"> | `backgrounds/ext-workshop-night.jpg` | background | 832x624 | keep |
+| <img src="backgrounds/floor-above-corridor-night.jpg" width="240"> | `backgrounds/floor-above-corridor-night.jpg` | background | 832x1248 | regenerate |
+| <img src="backgrounds/floor-above-office-night.jpg" width="240"> | `backgrounds/floor-above-office-night.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/rooftop-night-dusk-legacy.jpg" width="240"> | `backgrounds/rooftop-night-dusk-legacy.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/rooftop-night.jpg" width="240"> | `backgrounds/rooftop-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/room-corridor-lobby-night.jpg" width="240"> | `backgrounds/room-corridor-lobby-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/room-delivery-robot-rain.jpg" width="240"> | `backgrounds/room-delivery-robot-rain.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/room-door-alley-night.jpg" width="240"> | `backgrounds/room-door-alley-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/room-robot-rain-night.jpg" width="240"> | `backgrounds/room-robot-rain-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/room-service-door-night.jpg" width="240"> | `backgrounds/room-service-door-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/room-vannon-desk-night.jpg" width="240"> | `backgrounds/room-vannon-desk-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/room-vannon-street-night.jpg" width="240"> | `backgrounds/room-vannon-street-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/room-window-apartment-night.jpg" width="240"> | `backgrounds/room-window-apartment-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/room-workshop-desk.jpg" width="240"> | `backgrounds/room-workshop-desk.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/room-workshop-night.jpg" width="240"> | `backgrounds/room-workshop-night.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/server-room-night.jpg" width="240"> | `backgrounds/server-room-night.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/server-room-rack.jpg" width="240"> | `backgrounds/server-room-rack.jpg` | background | 880x1184 | keep |
-| <img src="backgrounds/service-door-night.jpg" width="240"> | `backgrounds/service-door-night.jpg` | background | 880x1184 | keep |
 | <img src="backgrounds/stairwell-night-legacy.jpg" width="240"> | `backgrounds/stairwell-night-legacy.jpg` | background | 880x1184 | regenerate |
 | <img src="backgrounds/stairwell-night.jpg" width="240"> | `backgrounds/stairwell-night.jpg` | background | 832x1248 | regenerate |
 | <img src="backgrounds/vannon-desk-night-v2.jpg" width="240"> | `backgrounds/vannon-desk-night-v2.jpg` | background | 832x1248 | keep |
-| <img src="backgrounds/vannon-desk-night.jpg" width="240"> | `backgrounds/vannon-desk-night.jpg` | background | 880x1184 | regenerate |
-| <img src="backgrounds/vannon-street-night.jpg" width="240"> | `backgrounds/vannon-street-night.jpg` | background | 880x1184 | regenerate |
-| <img src="backgrounds/window-apartment-night.jpg" width="240"> | `backgrounds/window-apartment-night.jpg` | background | 832x1248 | keep |
-| <img src="backgrounds/workshop-desk-close.jpg" width="240"> | `backgrounds/workshop-desk-close.jpg` | background | 880x1184 | keep |
-| <img src="backgrounds/workshop-night.jpg" width="240"> | `backgrounds/workshop-night.jpg` | background | 832x1248 | regenerate |
 
 ## cutouts
 
-344 file(s) in `cutouts/`. Family standard: none yet, all sizes differ.
+358 file(s) in `cutouts/`. Family standard: none yet, all sizes differ.
 
 | Image | Path | Kind | Size | Status |
 | --- | --- | --- | --- | --- |
@@ -108,10 +113,12 @@ The family standard is measured, never chosen: it is the most common `width x he
 | <img src="cutouts/lhytaria-stand-afraid.png" width="240"> | `cutouts/lhytaria-stand-afraid.png` | cutout | 496x1170 | keep |
 | <img src="cutouts/lhytaria-stand-angry.png" width="240"> | `cutouts/lhytaria-stand-angry.png` | cutout | 417x1199 | keep |
 | <img src="cutouts/lhytaria-stand-challenged.png" width="240"> | `cutouts/lhytaria-stand-challenged.png` | cutout | 711x1216 | regenerate |
+| <img src="cutouts/lhytaria-stand-close-neutral-three-quarter.png" width="240"> | `cutouts/lhytaria-stand-close-neutral-three-quarter.png` | cutout | 832x1225 | regenerate |
 | <img src="cutouts/lhytaria-stand-embarrassed.png" width="240"> | `cutouts/lhytaria-stand-embarrassed.png` | cutout | 431x1216 | regenerate |
 | <img src="cutouts/lhytaria-stand-full-back.png" width="240"> | `cutouts/lhytaria-stand-full-back.png` | cutout | 295x1124 | keep |
+| <img src="cutouts/lhytaria-stand-full-neutral-three-quarter.png" width="240"> | `cutouts/lhytaria-stand-full-neutral-three-quarter.png` | cutout | 295x1202 | keep |
 | <img src="cutouts/lhytaria-stand-full-profile.png" width="240"> | `cutouts/lhytaria-stand-full-profile.png` | cutout | 239x1147 | keep |
-| <img src="cutouts/lhytaria-stand-full-three-quarter.png" width="240"> | `cutouts/lhytaria-stand-full-three-quarter.png` | cutout | 340x1137 | keep |
+| <img src="cutouts/lhytaria-stand-full-three-quarter.png" width="240"> | `cutouts/lhytaria-stand-full-three-quarter.png` | cutout | 340x1137 | superseded |
 | <img src="cutouts/lhytaria-stand-neutral.png" width="240"> | `cutouts/lhytaria-stand-neutral.png` | cutout | 327x1190 | keep |
 | <img src="cutouts/lhytaria-stand-shocked.png" width="240"> | `cutouts/lhytaria-stand-shocked.png` | cutout | 391x1168 | keep |
 | <img src="cutouts/lhytaria-walk-full-front-v2.png" width="240"> | `cutouts/lhytaria-walk-full-front-v2.png` | cutout | 461x1144 | keep |
@@ -141,12 +148,16 @@ The family standard is measured, never chosen: it is the most common `width x he
 | <img src="cutouts/lillith-stand-afraid.png" width="240"> | `cutouts/lillith-stand-afraid.png` | cutout | 482x1186 | keep |
 | <img src="cutouts/lillith-stand-angry.png" width="240"> | `cutouts/lillith-stand-angry.png` | cutout | 500x1175 | keep |
 | <img src="cutouts/lillith-stand-challenged.png" width="240"> | `cutouts/lillith-stand-challenged.png` | cutout | 754x1186 | regenerate |
+| <img src="cutouts/lillith-stand-close-neutral-profile.png" width="240"> | `cutouts/lillith-stand-close-neutral-profile.png` | cutout | 808x1224 | keep |
+| <img src="cutouts/lillith-stand-close-neutral-three-quarter.png" width="240"> | `cutouts/lillith-stand-close-neutral-three-quarter.png` | cutout | 832x1248 | regenerate |
 | <img src="cutouts/lillith-stand-embarrassed.png" width="240"> | `cutouts/lillith-stand-embarrassed.png` | cutout | 453x1185 | regenerate |
 | <img src="cutouts/lillith-stand-full-three-quarter.png" width="240"> | `cutouts/lillith-stand-full-three-quarter.png` | cutout | 313x1157 | keep |
 | <img src="cutouts/lillith-stand-neutral.png" width="240"> | `cutouts/lillith-stand-neutral.png` | cutout | 387x1167 | keep |
 | <img src="cutouts/lillith-stand-shocked.png" width="240"> | `cutouts/lillith-stand-shocked.png` | cutout | 476x1161 | keep |
 | <img src="cutouts/lillith-walk-focused.png" width="240"> | `cutouts/lillith-walk-focused.png` | cutout | 651x1170 | keep |
 | <img src="cutouts/lillith-walk-neutral.png" width="240"> | `cutouts/lillith-walk-neutral.png` | cutout | 392x1167 | keep |
+| <img src="cutouts/morrow-stand-close-neutral-front.png" width="240"> | `cutouts/morrow-stand-close-neutral-front.png` | cutout | 832x1172 | regenerate |
+| <img src="cutouts/morrow-stand-full-neutral-front.png" width="240"> | `cutouts/morrow-stand-full-neutral-front.png` | cutout | 482x1163 | keep |
 | <img src="cutouts/morrow-stand-tense.png" width="240"> | `cutouts/morrow-stand-tense.png` | cutout | 478x1159 | keep |
 | <img src="cutouts/shinon-arms-crossed-full-front.png" width="240"> | `cutouts/shinon-arms-crossed-full-front.png` | cutout | 263x1150 | keep |
 | <img src="cutouts/shinon-close-arms-crossed-focused.png" width="240"> | `cutouts/shinon-close-arms-crossed-focused.png` | cutout | 778x1228 | keep |
@@ -174,9 +185,12 @@ The family standard is measured, never chosen: it is the most common `width x he
 | <img src="cutouts/shinon-stand-angry.png" width="240"> | `cutouts/shinon-stand-angry.png` | cutout | 367x1182 | keep |
 | <img src="cutouts/shinon-stand-challenged-orange.png" width="240"> | `cutouts/shinon-stand-challenged-orange.png` | cutout | 732x1220 | regenerate |
 | <img src="cutouts/shinon-stand-challenged-red.png" width="240"> | `cutouts/shinon-stand-challenged-red.png` | cutout | 698x1207 | keep |
+| <img src="cutouts/shinon-stand-close-neutral-profile.png" width="240"> | `cutouts/shinon-stand-close-neutral-profile.png` | cutout | 779x1236 | keep |
+| <img src="cutouts/shinon-stand-close-neutral-three-quarter.png" width="240"> | `cutouts/shinon-stand-close-neutral-three-quarter.png` | cutout | 780x1236 | keep |
 | <img src="cutouts/shinon-stand-embarrassed-green.png" width="240"> | `cutouts/shinon-stand-embarrassed-green.png` | cutout | 403x1213 | drop |
 | <img src="cutouts/shinon-stand-embarrassed.png" width="240"> | `cutouts/shinon-stand-embarrassed.png` | cutout | 417x1221 | regenerate |
 | <img src="cutouts/shinon-stand-full-back.png" width="240"> | `cutouts/shinon-stand-full-back.png` | cutout | 304x1138 | keep |
+| <img src="cutouts/shinon-stand-full-neutral-three-quarter.png" width="240"> | `cutouts/shinon-stand-full-neutral-three-quarter.png` | cutout | 272x1206 | keep |
 | <img src="cutouts/shinon-stand-full-profile.png" width="240"> | `cutouts/shinon-stand-full-profile.png` | cutout | 219x1096 | keep |
 | <img src="cutouts/shinon-stand-full-three-quarter.png" width="240"> | `cutouts/shinon-stand-full-three-quarter.png` | cutout | 270x1148 | keep |
 | <img src="cutouts/shinon-stand-neutral-green.png" width="240"> | `cutouts/shinon-stand-neutral-green.png` | cutout | 317x1172 | drop |
@@ -211,8 +225,11 @@ The family standard is measured, never chosen: it is the most common `width x he
 | <img src="cutouts/vannon-stand-afraid.png" width="240"> | `cutouts/vannon-stand-afraid.png` | cutout | 501x1195 | keep |
 | <img src="cutouts/vannon-stand-angry.png" width="240"> | `cutouts/vannon-stand-angry.png` | cutout | 362x1162 | keep |
 | <img src="cutouts/vannon-stand-challenged.png" width="240"> | `cutouts/vannon-stand-challenged.png` | cutout | 724x1180 | keep |
+| <img src="cutouts/vannon-stand-close-neutral-profile.png" width="240"> | `cutouts/vannon-stand-close-neutral-profile.png` | cutout | 832x1248 | keep |
+| <img src="cutouts/vannon-stand-close-neutral-three-quarter.png" width="240"> | `cutouts/vannon-stand-close-neutral-three-quarter.png` | cutout | 818x1248 | keep |
 | <img src="cutouts/vannon-stand-defensive.png" width="240"> | `cutouts/vannon-stand-defensive.png` | cutout | 476x1201 | keep |
 | <img src="cutouts/vannon-stand-embarrassed.png" width="240"> | `cutouts/vannon-stand-embarrassed.png` | cutout | 383x1198 | keep |
+| <img src="cutouts/vannon-stand-full-neutral-three-quarter.png" width="240"> | `cutouts/vannon-stand-full-neutral-three-quarter.png` | cutout | 296x1205 | keep |
 | <img src="cutouts/vannon-stand-neutral.png" width="240"> | `cutouts/vannon-stand-neutral.png` | cutout | 359x1178 | regenerate |
 | <img src="cutouts/vannon-stand-shocked.png" width="240"> | `cutouts/vannon-stand-shocked.png` | cutout | 368x1172 | keep |
 | <img src="cutouts/vannon-stand-wary.png" width="240"> | `cutouts/vannon-stand-wary.png` | cutout | 400x1182 | keep |
@@ -229,9 +246,11 @@ The family standard is measured, never chosen: it is the most common `width x he
 | <img src="cutouts/vex-close-skeptical.png" width="240"> | `cutouts/vex-close-skeptical.png` | cutout | 832x1184 | keep |
 | <img src="cutouts/vex-close-wary.png" width="240"> | `cutouts/vex-close-wary.png` | cutout | 832x1204 | keep |
 | <img src="cutouts/vex-command-challenged.png" width="240"> | `cutouts/vex-command-challenged.png` | cutout | 511x1194 | keep |
+| <img src="cutouts/vex-command-full-neutral-front.png" width="240"> | `cutouts/vex-command-full-neutral-front.png` | cutout | 551x1175 | regenerate |
 | <img src="cutouts/vex-stand-cold-v2.png" width="240"> | `cutouts/vex-stand-cold-v2.png` | cutout | 382x1188 | keep |
 | <img src="cutouts/vex-stand-cold.png" width="240"> | `cutouts/vex-stand-cold.png` | cutout | 393x1155 | drop |
 | <img src="cutouts/vex-stand-defensive.png" width="240"> | `cutouts/vex-stand-defensive.png` | cutout | 438x1204 | keep |
+| <img src="cutouts/vex-stand-full-neutral-three-quarter.png" width="240"> | `cutouts/vex-stand-full-neutral-three-quarter.png` | cutout | 343x1208 | keep |
 | <img src="cutouts/vex-stand-neutral.png" width="240"> | `cutouts/vex-stand-neutral.png` | cutout | 392x1175 | keep |
 | <img src="cutouts/vex-walk-challenged.png" width="240"> | `cutouts/vex-walk-challenged.png` | cutout | 657x1176 | keep |
 | <img src="cutouts/vex-walk-wary.png" width="240"> | `cutouts/vex-walk-wary.png` | cutout | 451x1185 | keep |
@@ -491,13 +510,25 @@ The family standard is measured, never chosen: it is the most common `width x he
 
 ## props
 
-3 file(s) in `props/`. Family standard: none yet, all sizes differ.
+15 file(s) in `props/`. Family standard: none yet, all sizes differ.
 
 | Image | Path | Kind | Size | Status |
 | --- | --- | --- | --- | --- |
 | <img src="props/badge.png" width="240"> | `props/badge.png` | prop | 306x975 | keep |
 | <img src="props/data-drive.png" width="240"> | `props/data-drive.png` | prop | 625x412 | keep |
 | <img src="props/door-handle.png" width="240"> | `props/door-handle.png` | prop | 595x668 | keep |
+| <img src="props/opening-corridor-lobby-window-wide.png" width="240"> | `props/opening-corridor-lobby-window-wide.png` | prop | 364x674 | keep |
+| <img src="props/opening-vannon-desk-window-wide.png" width="240"> | `props/opening-vannon-desk-window-wide.png` | prop | 650x468 | keep |
+| <img src="props/opening-window-apartment-window-wide.png" width="240"> | `props/opening-window-apartment-window-wide.png` | prop | 467x493 | keep |
+| <img src="props/opening-workshop-window-narrow.png" width="240"> | `props/opening-workshop-window-narrow.png` | prop | 328x840 | keep |
+| <img src="props/opening-workshop-window-wide.png" width="240"> | `props/opening-workshop-window-wide.png` | prop | 669x475 | keep |
+| <img src="props/prop-delivery-robot-robot.png" width="240"> | `props/prop-delivery-robot-robot.png` | prop | 482x601 | keep |
+| <img src="props/prop-door-alley-dumpster.png" width="240"> | `props/prop-door-alley-dumpster.png` | prop | 538x538 | keep |
+| <img src="props/prop-robot-rain-robot.png" width="240"> | `props/prop-robot-rain-robot.png` | prop | 445x723 | keep |
+| <img src="props/prop-service-door-door.png" width="240"> | `props/prop-service-door-door.png` | prop | 404x655 | keep |
+| <img src="props/prop-vannon-desk-desk.png" width="240"> | `props/prop-vannon-desk-desk.png` | prop | 436x417 | keep |
+| <img src="props/prop-workshop-bench.png" width="240"> | `props/prop-workshop-bench.png` | prop | 645x413 | keep |
+| <img src="props/prop-workshop-monitors.png" width="240"> | `props/prop-workshop-monitors.png` | prop | 346x513 | keep |
 
 ## references
 
@@ -678,7 +709,7 @@ The family standard is measured, never chosen: it is the most common `width x he
 
 ## Cast
 
-The cast matrix is 8 poses × 10 emotions × 5 angles × 2 framings: 80 pose × emotion cells per framing, 400 pose × emotion × angle slots per character per framing. A slot is filled only when a cutout exists with exactly that pose, emotion and angle. 344 cutout entr(ies) are counted here, 126 of 7800 slots are filled.
+The cast matrix is 8 poses × 10 emotions × 5 angles × 2 framings: 80 pose × emotion cells per framing, 400 pose × emotion × angle slots per character per framing. A slot is filled only when a cutout exists with exactly that pose, emotion and angle. 358 cutout entr(ies) are counted here, 137 of 7800 slots are filled.
 
 A name proves only what it says. `unknown` is therefore a value, and it is a gap: an asset in the `unknown` column does not fill `front`.
 
@@ -690,7 +721,7 @@ Order of the wanted lists: weight = pose usage × emotion priority × angle prio
 
 | Pose | front | three-quarter | profile | back | unknown | all |
 | --- | --- | --- | --- | --- | --- | --- |
-| stand | 8 | 0 | 0 | 0 | 6 | 14 |
+| stand | 8 | 1 | 1 | 0 | 6 | 16 |
 | desk | 4 | 0 | 0 | 0 | 6 | 10 |
 | lean | 1 | 0 | 0 | 0 | 0 | 1 |
 | walk | 1 | 0 | 0 | 0 | 0 | 1 |
@@ -701,13 +732,13 @@ Order of the wanted lists: weight = pose usage × emotion priority × angle prio
 | hero | 1 | 0 | 0 | 0 | 0 | 1 |
 | challenge | 0 | 0 | 0 | 0 | 0 | 0 |
 | unknown | 0 | 0 | 0 | 0 | 13 | 13 |
-| **total** | **19** | **0** | **0** | **0** | **25** | **44** |
+| **total** | **19** | **1** | **1** | **0** | **25** | **46** |
 
 `full` — 12 of 130 pose × emotion cells filled, 118 empty (2 asset(s) have no framing and sit in no table).
 
 | Pose | front | three-quarter | profile | back | unknown | all |
 | --- | --- | --- | --- | --- | --- | --- |
-| stand | 7 | 0 | 0 | 0 | 6 | 13 |
+| stand | 7 | 1 | 0 | 0 | 6 | 14 |
 | desk | 0 | 0 | 0 | 0 | 6 | 6 |
 | lean | 0 | 0 | 0 | 0 | 0 | 0 |
 | walk | 3 | 0 | 0 | 0 | 0 | 3 |
@@ -718,7 +749,7 @@ Order of the wanted lists: weight = pose usage × emotion priority × angle prio
 | hero | 1 | 0 | 0 | 0 | 0 | 1 |
 | challenge | 0 | 0 | 0 | 0 | 0 | 0 |
 | unknown | 0 | 0 | 0 | 0 | 12 | 12 |
-| **total** | **12** | **0** | **0** | **0** | **24** | **36** |
+| **total** | **12** | **1** | **0** | **0** | **24** | **37** |
 
 Ten most wanted, in order:
 
@@ -739,7 +770,7 @@ Ten most wanted, in order:
 
 | Pose | front | three-quarter | profile | back | unknown | all |
 | --- | --- | --- | --- | --- | --- | --- |
-| stand | 7 | 0 | 0 | 0 | 0 | 7 |
+| stand | 7 | 1 | 1 | 0 | 0 | 9 |
 | desk | 4 | 0 | 0 | 0 | 0 | 4 |
 | lean | 0 | 0 | 0 | 0 | 6 | 6 |
 | walk | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -750,7 +781,7 @@ Ten most wanted, in order:
 | hero | 1 | 0 | 0 | 0 | 0 | 1 |
 | challenge | 0 | 0 | 0 | 0 | 0 | 0 |
 | unknown | 0 | 0 | 0 | 0 | 19 | 19 |
-| **total** | **12** | **0** | **0** | **0** | **25** | **37** |
+| **total** | **12** | **1** | **1** | **0** | **25** | **39** |
 
 `full` — 14 of 130 pose × emotion cells filled, 116 empty (2 asset(s) have no framing and sit in no table).
 
@@ -788,7 +819,7 @@ Ten most wanted, in order:
 
 | Pose | front | three-quarter | profile | back | unknown | all |
 | --- | --- | --- | --- | --- | --- | --- |
-| stand | 7 | 0 | 0 | 0 | 0 | 7 |
+| stand | 7 | 1 | 1 | 0 | 0 | 9 |
 | desk | 4 | 0 | 0 | 0 | 0 | 4 |
 | lean | 0 | 0 | 0 | 0 | 0 | 0 |
 | walk | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -799,13 +830,13 @@ Ten most wanted, in order:
 | hero | 1 | 0 | 0 | 0 | 0 | 1 |
 | challenge | 0 | 0 | 0 | 0 | 0 | 0 |
 | unknown | 0 | 0 | 0 | 0 | 19 | 19 |
-| **total** | **13** | **0** | **0** | **0** | **25** | **38** |
+| **total** | **13** | **1** | **1** | **0** | **25** | **40** |
 
 `full` — 14 of 130 pose × emotion cells filled, 116 empty (2 asset(s) have no framing and sit in no table).
 
 | Pose | front | three-quarter | profile | back | unknown | all |
 | --- | --- | --- | --- | --- | --- | --- |
-| stand | 11 | 1 | 1 | 1 | 0 | 14 |
+| stand | 11 | 2 | 1 | 1 | 0 | 15 |
 | desk | 0 | 0 | 0 | 0 | 0 | 0 |
 | lean | 1 | 0 | 0 | 0 | 0 | 1 |
 | walk | 2 | 0 | 0 | 0 | 0 | 2 |
@@ -816,7 +847,7 @@ Ten most wanted, in order:
 | hero | 1 | 0 | 0 | 0 | 0 | 1 |
 | challenge | 0 | 0 | 0 | 0 | 0 | 0 |
 | unknown | 0 | 0 | 0 | 0 | 18 | 18 |
-| **total** | **19** | **1** | **1** | **1** | **24** | **46** |
+| **total** | **19** | **2** | **1** | **1** | **24** | **47** |
 
 Ten most wanted, in order:
 
@@ -837,7 +868,7 @@ Ten most wanted, in order:
 
 | Pose | front | three-quarter | profile | back | unknown | all |
 | --- | --- | --- | --- | --- | --- | --- |
-| stand | 8 | 1 | 0 | 0 | 0 | 9 |
+| stand | 8 | 2 | 0 | 0 | 0 | 10 |
 | desk | 4 | 0 | 0 | 0 | 0 | 4 |
 | lean | 0 | 0 | 0 | 0 | 0 | 0 |
 | walk | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -848,13 +879,13 @@ Ten most wanted, in order:
 | hero | 1 | 0 | 0 | 0 | 0 | 1 |
 | challenge | 0 | 0 | 0 | 0 | 0 | 0 |
 | unknown | 0 | 0 | 0 | 0 | 18 | 18 |
-| **total** | **13** | **1** | **0** | **0** | **24** | **38** |
+| **total** | **13** | **2** | **0** | **0** | **24** | **39** |
 
 `full` — 13 of 130 pose × emotion cells filled, 117 empty (2 asset(s) have no framing and sit in no table).
 
 | Pose | front | three-quarter | profile | back | unknown | all |
 | --- | --- | --- | --- | --- | --- | --- |
-| stand | 6 | 1 | 1 | 1 | 0 | 9 |
+| stand | 6 | 2 | 1 | 1 | 0 | 10 |
 | desk | 0 | 0 | 0 | 0 | 0 | 0 |
 | lean | 1 | 0 | 0 | 0 | 0 | 1 |
 | walk | 2 | 0 | 0 | 0 | 0 | 2 |
@@ -865,7 +896,7 @@ Ten most wanted, in order:
 | hero | 1 | 0 | 0 | 0 | 0 | 1 |
 | challenge | 1 | 0 | 0 | 0 | 0 | 1 |
 | unknown | 0 | 0 | 0 | 0 | 18 | 18 |
-| **total** | **14** | **1** | **1** | **1** | **24** | **41** |
+| **total** | **14** | **2** | **1** | **1** | **24** | **42** |
 
 Ten most wanted, in order:
 
@@ -903,7 +934,7 @@ Ten most wanted, in order:
 
 | Pose | front | three-quarter | profile | back | unknown | all |
 | --- | --- | --- | --- | --- | --- | --- |
-| stand | 4 | 0 | 0 | 0 | 0 | 4 |
+| stand | 5 | 1 | 0 | 0 | 0 | 6 |
 | desk | 0 | 0 | 0 | 0 | 0 | 0 |
 | lean | 0 | 0 | 0 | 0 | 0 | 0 |
 | walk | 1 | 1 | 0 | 0 | 0 | 2 |
@@ -914,7 +945,7 @@ Ten most wanted, in order:
 | hero | 0 | 0 | 0 | 0 | 0 | 0 |
 | challenge | 0 | 0 | 0 | 0 | 0 | 0 |
 | unknown | 0 | 0 | 0 | 0 | 0 | 0 |
-| **total** | **6** | **1** | **0** | **0** | **0** | **7** |
+| **total** | **7** | **2** | **0** | **0** | **0** | **9** |
 
 Ten most wanted, in order:
 
@@ -931,24 +962,7 @@ Ten most wanted, in order:
 
 ### morrow
 
-`close` — 0 of 130 pose × emotion cells filled, 130 empty (0 asset(s) have no framing and sit in no table).
-
-| Pose | front | three-quarter | profile | back | unknown | all |
-| --- | --- | --- | --- | --- | --- | --- |
-| stand | 0 | 0 | 0 | 0 | 0 | 0 |
-| desk | 0 | 0 | 0 | 0 | 0 | 0 |
-| lean | 0 | 0 | 0 | 0 | 0 | 0 |
-| walk | 0 | 0 | 0 | 0 | 0 | 0 |
-| arms-crossed | 0 | 0 | 0 | 0 | 0 | 0 |
-| command | 0 | 0 | 0 | 0 | 0 | 0 |
-| sit | 0 | 0 | 0 | 0 | 0 | 0 |
-| guard | 0 | 0 | 0 | 0 | 0 | 0 |
-| hero | 0 | 0 | 0 | 0 | 0 | 0 |
-| challenge | 0 | 0 | 0 | 0 | 0 | 0 |
-| unknown | 0 | 0 | 0 | 0 | 0 | 0 |
-| **total** | **0** | **0** | **0** | **0** | **0** | **0** |
-
-`full` — 0 of 130 pose × emotion cells filled, 130 empty (0 asset(s) have no framing and sit in no table).
+`close` — 1 of 130 pose × emotion cells filled, 129 empty (0 asset(s) have no framing and sit in no table).
 
 | Pose | front | three-quarter | profile | back | unknown | all |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -965,34 +979,52 @@ Ten most wanted, in order:
 | unknown | 0 | 0 | 0 | 0 | 0 | 0 |
 | **total** | **1** | **0** | **0** | **0** | **0** | **1** |
 
+`full` — 1 of 130 pose × emotion cells filled, 129 empty (0 asset(s) have no framing and sit in no table).
+
+| Pose | front | three-quarter | profile | back | unknown | all |
+| --- | --- | --- | --- | --- | --- | --- |
+| stand | 2 | 0 | 0 | 0 | 0 | 2 |
+| desk | 0 | 0 | 0 | 0 | 0 | 0 |
+| lean | 0 | 0 | 0 | 0 | 0 | 0 |
+| walk | 0 | 0 | 0 | 0 | 0 | 0 |
+| arms-crossed | 0 | 0 | 0 | 0 | 0 | 0 |
+| command | 0 | 0 | 0 | 0 | 0 | 0 |
+| sit | 0 | 0 | 0 | 0 | 0 | 0 |
+| guard | 0 | 0 | 0 | 0 | 0 | 0 |
+| hero | 0 | 0 | 0 | 0 | 0 | 0 |
+| challenge | 0 | 0 | 0 | 0 | 0 | 0 |
+| unknown | 0 | 0 | 0 | 0 | 0 | 0 |
+| **total** | **2** | **0** | **0** | **0** | **0** | **2** |
+
 Ten most wanted, in order:
 
-1. `close` / `stand` / `neutral` / `front` — weight 10000
-2. `close` / `stand` / `wary` / `front` — weight 9000
-3. `close` / `stand` / `focused` / `front` — weight 9000
-4. `close` / `desk` / `neutral` / `front` — weight 9000
-5. `close` / `desk` / `wary` / `front` — weight 8100
-6. `close` / `desk` / `focused` / `front` — weight 8100
-7. `close` / `stand` / `skeptical` / `front` — weight 8000
-8. `close` / `stand` / `challenged` / `front` — weight 8000
-9. `close` / `hero` / `neutral` / `front` — weight 8000
-10. `full` / `stand` / `neutral` / `front` — weight 8000
+1. `close` / `stand` / `wary` / `front` — weight 9000
+2. `close` / `stand` / `focused` / `front` — weight 9000
+3. `close` / `desk` / `neutral` / `front` — weight 9000
+4. `close` / `desk` / `wary` / `front` — weight 8100
+5. `close` / `desk` / `focused` / `front` — weight 8100
+6. `close` / `stand` / `skeptical` / `front` — weight 8000
+7. `close` / `stand` / `challenged` / `front` — weight 8000
+8. `close` / `hero` / `neutral` / `front` — weight 8000
+9. `close` / `desk` / `skeptical` / `front` — weight 7200
+10. `close` / `desk` / `challenged` / `front` — weight 7200
 
 ## Regenerate
 
-18 file(s) to regenerate. This is the work list for the next image generation.
+20 file(s) to regenerate. This is the work list for the next image generation.
 
 | Path | Reason | Standard |
 | --- | --- | --- |
+| `backgrounds/floor-above-corridor-night.jpg` | marked regenerate in the family index | see family standard |
 | `backgrounds/stairwell-night-legacy.jpg` | marked regenerate in the family index | see family standard |
 | `backgrounds/stairwell-night.jpg` | marked regenerate in the family index | see family standard |
-| `backgrounds/vannon-desk-night.jpg` | marked regenerate in the family index | see family standard |
-| `backgrounds/vannon-street-night.jpg` | marked regenerate in the family index | see family standard |
-| `backgrounds/workshop-night.jpg` | marked regenerate in the family index | see family standard |
 | `cutouts/lhytaria-stand-challenged.png` | marked regenerate in the family index | see family standard |
+| `cutouts/lhytaria-stand-close-neutral-three-quarter.png` | marked regenerate in the family index | see family standard |
 | `cutouts/lhytaria-stand-embarrassed.png` | marked regenerate in the family index | see family standard |
 | `cutouts/lillith-stand-challenged.png` | marked regenerate in the family index | see family standard |
+| `cutouts/lillith-stand-close-neutral-three-quarter.png` | marked regenerate in the family index | see family standard |
 | `cutouts/lillith-stand-embarrassed.png` | marked regenerate in the family index | see family standard |
+| `cutouts/morrow-stand-close-neutral-front.png` | marked regenerate in the family index | see family standard |
 | `cutouts/shinon-close-concerned.png` | marked regenerate in the family index | see family standard |
 | `cutouts/shinon-close-skeptical.png` | marked regenerate in the family index | see family standard |
 | `cutouts/shinon-stand-challenged-orange.png` | marked regenerate in the family index | see family standard |
@@ -1000,5 +1032,6 @@ Ten most wanted, in order:
 | `cutouts/vannon-stand-neutral.png` | marked regenerate in the family index | see family standard |
 | `cutouts/vannon-walk-neutral.png` | marked regenerate in the family index | see family standard |
 | `cutouts/vex-close-defensive.png` | marked regenerate in the family index | see family standard |
+| `cutouts/vex-command-full-neutral-front.png` | marked regenerate in the family index | see family standard |
 | `extras/extra-cat-stray.png` | marked regenerate in the family index | see family standard |
 | `extras/extra-salaryman-umbrella.png` | marked regenerate in the family index | see family standard |

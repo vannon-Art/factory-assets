@@ -1,7 +1,7 @@
 {
   "id": "robot-rain",
   "label": "Delivery robot in rain",
-  "plate": "backgrounds/robot-rain-night.jpg",
+  "plate": "backgrounds/room-robot-rain-night.jpg",
   "status": "verified",
   "anchors": [
     "a broken white servo robot slumped against a shutter",
