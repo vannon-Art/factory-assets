@@ -71,6 +71,19 @@
       "notes": "back, angle set, model output, 832x1248. not a camera angle: same front camera, props and lighting differ. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask."
     },
     {
+      "path": "backgrounds/backstreet-rain-night-front-damaged.png",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 2521428,
+      "sha256": "0c7e16a1b198790ad40bcdad35143ae4b48fa8943e73df71405f2dbae8dfa079",
+      "license": "internal",
+      "origin": "https://www.codebuff.com/api/v1/generate-image/b4e06d2d-8699-47a7-9b4b-a230219b3470.jpg (converted to 832x1248 PNG)",
+      "status": "keep",
+      "notes": "Backstreet alley at night in heavy rain: cracked facade, broken windows, deep cracks in the wet asphalt, water in the gutter, trash bags, one broken street lamp with shattered hanging glass and a weak yellow light. No figures, no text. Flat PNG, no alpha, one view, no mask."
+    },
+    {
       "path": "backgrounds/backstreet-rain-night-front.jpg",
       "kind": "background",
       "width": 832,
@@ -282,6 +295,19 @@
       "notes": "scene stairwell, weather night. Concrete steps up to a door with a bright gap of light, one bare bulb, graffiti and cracked treads. Clean steps: no litter, unlike stairwell-night-legacy.jpg."
     },
     {
+      "path": "backgrounds/vannon-desk-night-v2.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 62206,
+      "sha256": "bf5f37f3e4148906eb3c47afc56394d78ed240c1abc1fcac2c511c9621626b09",
+      "license": "internal",
+      "origin": "https://www.codebuff.com/api/v1/generate-image/f4da1156-55ec-409d-bbc7-923e5e594e6b.jpg",
+      "status": "keep",
+      "notes": "vannon-desk-night re-shoot, 832x1248, model output. Open-plan office at night: ceiling tiles, empty desks, one desk lamp lit, window to a dark sky, no figures in the frame. Flat JPG: no alpha, one view, no mask. Replaces the old plate where Vannon was painted into the scene."
+    },
+    {
       "path": "backgrounds/vannon-desk-night.jpg",
       "kind": "background",
       "width": 880,
@@ -346,19 +372,6 @@
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "keep",
       "notes": "scene workshop, weather night. Tool bench, shelves of cardboard boxes, hanging lamps, a large motor with cables on the floor and a window onto the night street. A repair workshop, not the monitor desk of workshop-desk-close.jpg."
-    },
-    {
-      "path": "backgrounds/vannon-desk-night-v2.jpg",
-      "kind": "background",
-      "width": 832,
-      "height": 1248,
-      "canvas": "832x1248",
-      "bytes": 62206,
-      "sha256": "bf5f37f3e4148906eb3c47afc56394d78ed240c1abc1fcac2c511c9621626b09",
-      "license": "internal",
-      "origin": "https://www.codebuff.com/api/v1/generate-image/f4da1156-55ec-409d-bbc7-923e5e594e6b.jpg",
-      "status": "keep",
-      "notes": "vannon-desk-night re-shoot, 832x1248, model output. Open-plan office at night: ceiling tiles, empty desks, one desk lamp lit, window to a dark sky, no figures in the frame. Flat JPG: no alpha, one view, no mask. Replaces the old plate where Vannon was painted into the scene."
     }
   ]
 }
