@@ -91,6 +91,9 @@ function main() {
   // Written only when given, so families without the split keep their shape.
   const area = flag('area', null);
   if (area) entry.area = area;
+  // Facade variant of an outdoor plate, checked against locks/master-<place>.json.
+  const facade = flag('facade', null);
+  if (facade) entry.facade = facade;
   if (info.alpha && info.alpha.hasAlphaChannel) {
     entry.alpha = {
       hasAlpha: info.alpha.hasAlphaChannel,

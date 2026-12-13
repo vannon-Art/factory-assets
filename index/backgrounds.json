@@ -15,8 +15,9 @@
       "sha256": "1cc025b1aee8a82e9cb4afada0a8bebf0198582b7c91f40c5a134873f745f46a",
       "license": "CC-BY-4.0",
       "origin": "Freebuff image model, edit chain from backstreet-rain-night-front",
-      "status": "keep",
-      "notes": "clear night, 832x1248, model output, drifts from the other views. Caveat: model-generated edit of the backstreet angle set, not a measured 360 degree turnaround; the scenery drifts between the views. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask."
+      "status": "regenerate",
+      "notes": "clear night, 832x1248, model output, drifts from the other views. Caveat: model-generated edit of the backstreet angle set, not a measured 360 degree turnaround; the scenery drifts between the views. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask.",
+      "facade": "white-frame-window"
     },
     {
       "path": "backgrounds/backstreet-dawn.jpg",
@@ -28,8 +29,9 @@
       "sha256": "519d773dcdd0b28e81786f91760e5616894c823cb243f51d3dc6f964e0789829",
       "license": "CC-BY-4.0",
       "origin": "Freebuff image model, edit chain from backstreet-rain-night-front",
-      "status": "keep",
-      "notes": "dawn, 832x1248, model output, drifts from the other views. Caveat: model-generated edit of the backstreet angle set, not a measured 360 degree turnaround; the scenery drifts between the views. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask."
+      "status": "regenerate",
+      "notes": "dawn, 832x1248, model output, drifts from the other views. Caveat: model-generated edit of the backstreet angle set, not a measured 360 degree turnaround; the scenery drifts between the views. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask.",
+      "facade": "white-frame-window"
     },
     {
       "path": "backgrounds/backstreet-fog-night.jpg",
@@ -41,8 +43,9 @@
       "sha256": "9e72304f3d735cd82eb624c9ce0c38c25904eacf4c878078214a63c0c9fec5b5",
       "license": "CC-BY-4.0",
       "origin": "Freebuff image model, edit chain from backstreet-rain-night-front",
-      "status": "keep",
-      "notes": "fog night, 832x1248, model output, drifts from the other views. Caveat: model-generated edit of the backstreet angle set, not a measured 360 degree turnaround; the scenery drifts between the views. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask."
+      "status": "regenerate",
+      "notes": "fog night, 832x1248, model output, drifts from the other views. Caveat: model-generated edit of the backstreet angle set, not a measured 360 degree turnaround; the scenery drifts between the views. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask.",
+      "facade": "white-frame-window"
     },
     {
       "path": "backgrounds/backstreet-night.jpg",
@@ -95,7 +98,8 @@
       "license": "CC-BY-4.0",
       "origin": "Freebuff image model, edit chain from backstreet-rain-night-front",
       "status": "keep",
-      "notes": "front, angle set, model output, 832x1248. not a camera angle: same front camera, props and lighting differ. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask."
+      "notes": "front, angle set, model output, 832x1248. not a camera angle: same front camera, props and lighting differ. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask.",
+      "facade": "barred-window"
     },
     {
       "path": "backgrounds/backstreet-rain-night-left.jpg",
@@ -148,7 +152,8 @@
       "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "keep",
-      "notes": "scene city-street, weather night. Rainy shopping street: glass shopfronts, parked scooters, a bus and cars down the road, traffic lights, neon signs, wet asphalt with reflections. Reads as a night city street."
+      "notes": "scene city-street, weather night. Rainy shopping street: glass shopfronts, parked scooters, a bus and cars down the road, traffic lights, neon signs, wet asphalt with reflections. Reads as a night city street.",
+      "facade": "shopfront-glass"
     },
     {
       "path": "backgrounds/ext-backstreet-clear-night.jpg",
@@ -162,7 +167,8 @@
       "origin": "Freebuff image model, one-step edit of backgrounds/backstreet-rain-night-front.jpg via locks/location-backstreet.json shot 1, resized to 832x1248, JPEG q88, sRGB, no EXIF",
       "status": "regenerate",
       "notes": "exterior street plate, backstreet, clear-night: dry asphalt, moon with drawn stars, cold light from left, neon as the only warm source, no figures, no readable text. regenerate: kein Wetterzustand, sondern ein anderer Ort - the left facade is repainted (barred window to steel-framed door, larger awning, fire-escape strut gone, sign lettering gone); edge correlation 0.46. The stars read as graphic, not as sky.",
-      "area": "exterior"
+      "area": "exterior",
+      "facade": "steel-door"
     },
     {
       "path": "backgrounds/ext-backstreet-dawn.jpg",
@@ -176,7 +182,8 @@
       "origin": "Freebuff image model, one-step edit of backgrounds/backstreet-rain-night-front.jpg via locks/location-backstreet.json shot 1, resized to 832x1248, JPEG q88, sRGB, no EXIF",
       "status": "regenerate",
       "notes": "exterior street plate, backstreet, dawn: wet asphalt, rosy sky, soft light from above, neon off, no figures, no readable text. regenerate: kein Wetterzustand, sondern ein anderer Ort - the left facade is repainted (the barred window is a tall steel-framed door, the awning above it is larger, the fire-escape strut is gone, the wall AC sits lower, the sign lettering is gone). Own measurement: gradient-map edge correlation 0.43 to the master at offset 0,0 scale 1,00. Do not place a window or door cut-out on this wall.",
-      "area": "exterior"
+      "area": "exterior",
+      "facade": "steel-door"
     },
     {
       "path": "backgrounds/ext-backstreet-day.jpg",
@@ -190,7 +197,8 @@
       "origin": "Freebuff image model, one-step edit of backgrounds/backstreet-rain-night-front.jpg via locks/location-backstreet.json shot 1, resized to 832x1248, JPEG q88, sRGB, no EXIF",
       "status": "regenerate",
       "notes": "exterior street plate, backstreet, day: hard sun from behind left, one long shadow over the yard, dry asphalt, no figures, no readable text. regenerate: kein Wetterzustand, sondern ein anderer Ort - the left facade is repainted (barred window to steel-framed door, larger awning, fire-escape strut gone, sign lettering gone). Lowest edge correlation of the set at 0.40 (offset 0,0 scale 1,00).",
-      "area": "exterior"
+      "area": "exterior",
+      "facade": "steel-door"
     },
     {
       "path": "backgrounds/ext-backstreet-fog.jpg",
@@ -204,7 +212,8 @@
       "origin": "Freebuff image model, one-step edit of backgrounds/backstreet-rain-night-front.jpg via locks/location-backstreet.json shot 1, resized to 832x1248, JPEG q88, sRGB, no EXIF",
       "status": "regenerate",
       "notes": "exterior street plate, backstreet, fog: fog eats the alley end, the near wall stands, no figures, no readable text. regenerate: kein Wetterzustand, sondern ein anderer Ort - the left facade is repainted (barred window to steel-framed door, larger awning, fire-escape strut gone, sign lettering gone); edge 0.43, and fog cannot explain the near wall.",
-      "area": "exterior"
+      "area": "exterior",
+      "facade": "steel-door"
     },
     {
       "path": "backgrounds/ext-backstreet-rain-night.jpg",
@@ -218,7 +227,8 @@
       "origin": "Freebuff image model, one-step edit of backgrounds/backstreet-rain-night-front.jpg via locks/location-backstreet.json shot 1, resized to 832x1248, JPEG q88, sRGB, no EXIF",
       "status": "regenerate",
       "notes": "exterior street plate, backstreet, rain-night: teal-black sky, neon streaks in the water, rain, no figures, no readable text. regenerate: kein Wetterzustand, sondern ein anderer Ort - closest plate of the set (edge 0.78) yet the wall is warm orange where the master is blue-teal, the barred window is a steel-framed door, the awning is larger and the sign lettering is gone.",
-      "area": "exterior"
+      "area": "exterior",
+      "facade": "steel-door"
     },
     {
       "path": "backgrounds/ext-backstreet-rain.jpg",
@@ -232,7 +242,8 @@
       "origin": "Freebuff image model, one-step edit of backgrounds/backstreet-rain-night-front.jpg via locks/location-backstreet.json shot 1, resized to 832x1248, JPEG q88, sRGB, no EXIF",
       "status": "regenerate",
       "notes": "exterior street plate, backstreet, rain: grey sky, rain streaks, puddles with rings, the master floor correctly wet, no figures, no readable text. regenerate: kein Wetterzustand, sondern ein anderer Ort - the left facade is repainted (barred window to steel-framed door, larger awning, fire-escape strut gone, sign lettering gone); edge 0.67 hides it in the global number, the wall itself is a new drawing.",
-      "area": "exterior"
+      "area": "exterior",
+      "facade": "steel-door"
     },
     {
       "path": "backgrounds/ext-city-street-clear-night.jpg",
@@ -246,7 +257,8 @@
       "origin": "Freebuff image model, one-step edit of backgrounds/city-street-night.jpg via locks/location-city-street.json shot 1, resized to 832x1248, JPEG q88, sRGB, no EXIF",
       "status": "keep",
       "notes": "exterior street plate, city-street, clear-night: dry road, moon and stars, neon and the green light as the only sources, no figures, no readable text. keep: same framing, only the light changes; the stars read as graphic. Edge correlation 0.46.",
-      "area": "exterior"
+      "area": "exterior",
+      "facade": "shopfront-glass"
     },
     {
       "path": "backgrounds/ext-city-street-dawn.jpg",
@@ -260,7 +272,8 @@
       "origin": "Freebuff image model, one-step edit of backgrounds/city-street-night.jpg via locks/location-city-street.json shot 1, resized to 832x1248, JPEG q88, sRGB, no EXIF",
       "status": "keep",
       "notes": "exterior street plate, city-street, dawn: wet road, pink sky over the roofs, shop windows still dark, green light on, no figures, no readable text. keep: same camera and same street as backgrounds/city-street-night.jpg - every mullion, awning post and scooter sits on the same pixel (best offset 0,0 at scale 0,99), only the light changes. The left shop window is empty where the master has mannequins, so the plate carries no figure. Edge correlation 0.48.",
-      "area": "exterior"
+      "area": "exterior",
+      "facade": "shopfront-glass"
     },
     {
       "path": "backgrounds/ext-city-street-day.jpg",
@@ -274,7 +287,8 @@
       "origin": "Freebuff image model, one-step edit of backgrounds/city-street-night.jpg via locks/location-city-street.json shot 1, resized to 832x1248, JPEG q88, sRGB, no EXIF",
       "status": "keep",
       "notes": "exterior street plate, city-street, day: hard high sun from behind left, one sharp building shadow over the road, dry asphalt with grit, no figures, no readable text. keep: same framing and same street (offset 0,0 scale 1,00); the low edge value 0.40 comes from the shadow and the emptied shop window, not from a moved building.",
-      "area": "exterior"
+      "area": "exterior",
+      "facade": "shopfront-glass"
     },
     {
       "path": "backgrounds/ext-city-street-fog.jpg",
@@ -288,7 +302,8 @@
       "origin": "Freebuff image model, one-step edit of backgrounds/city-street-night.jpg via locks/location-city-street.json shot 1, resized to 832x1248, JPEG q88, sRGB, no EXIF",
       "status": "keep",
       "notes": "exterior street plate, city-street, fog: white fog swallows the far end and the towers, scooters and green light stay, no figures, no readable text. keep: the lower detail value is the fog, not a moved building - the near shop and the scooters align at offset 0,0. Edge correlation 0.65.",
-      "area": "exterior"
+      "area": "exterior",
+      "facade": "shopfront-glass"
     },
     {
       "path": "backgrounds/ext-city-street-rain-night.jpg",
@@ -302,7 +317,8 @@
       "origin": "Freebuff image model, one-step edit of backgrounds/city-street-night.jpg via locks/location-city-street.json shot 1, resized to 832x1248, JPEG q88, sRGB, no EXIF",
       "status": "keep",
       "notes": "exterior street plate, city-street, rain-night: teal-black sky, wet mirror with neon streaks, rain, no figures, no readable text. keep: same framing (offset 0,0), the closest plate of the batch at edge 0.84 - the master plus weather, nothing else.",
-      "area": "exterior"
+      "area": "exterior",
+      "facade": "shopfront-glass"
     },
     {
       "path": "backgrounds/ext-city-street-rain.jpg",
@@ -316,7 +332,8 @@
       "origin": "Freebuff image model, one-step edit of backgrounds/city-street-night.jpg via locks/location-city-street.json shot 1, resized to 832x1248, JPEG q88, sRGB, no EXIF",
       "status": "keep",
       "notes": "exterior street plate, city-street, rain: grey sky, rain streaks, puddles with rings, water off the awnings, no figures, no readable text. keep: same framing (offset 0,0), structure matches the master at edge 0.77.",
-      "area": "exterior"
+      "area": "exterior",
+      "facade": "shopfront-glass"
     },
     {
       "path": "backgrounds/ext-corridor-lobby-night.jpg",
@@ -329,7 +346,8 @@
       "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 4:3 render, outer 6% trimmed to remove the painted frame, resized to 832x624",
       "status": "keep",
-      "notes": "ext layer, corridor-lobby, night: pavement with a parked car, one lit doorway, rain, no frame, no wall. Hangs behind props/opening-corridor-lobby-window-wide.png. No text."
+      "notes": "ext layer, corridor-lobby, night: pavement with a parked car, one lit doorway, rain, no frame, no wall. Hangs behind props/opening-corridor-lobby-window-wide.png. No text.",
+      "facade": "only"
     },
     {
       "path": "backgrounds/ext-window-apartment-night.jpg",
@@ -342,7 +360,8 @@
       "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 4:3 render, outer 6% trimmed to remove the painted frame, resized to 832x624",
       "status": "keep",
-      "notes": "ext layer, window-apartment, night: city skyline with lit windows only, no frame, no wall, no interior. Hangs behind props/opening-window-apartment-window-wide.png. No text."
+      "notes": "ext layer, window-apartment, night: city skyline with lit windows only, no frame, no wall, no interior. Hangs behind props/opening-window-apartment-window-wide.png. No text.",
+      "facade": "only"
     },
     {
       "path": "backgrounds/ext-workshop-night.jpg",
@@ -355,7 +374,8 @@
       "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 4:3 render, outer 6% trimmed to remove the painted frame, resized to 832x624",
       "status": "keep",
-      "notes": "ext layer, workshop, night: shopping street with closed shutters, one lamp, wet pavement, no frame, no wall. Hangs behind props/opening-workshop-window-wide.png. No text."
+      "notes": "ext layer, workshop, night: shopping street with closed shutters, one lamp, wet pavement, no frame, no wall. Hangs behind props/opening-workshop-window-wide.png. No text.",
+      "facade": "only"
     },
     {
       "path": "backgrounds/floor-above-corridor-night.jpg",

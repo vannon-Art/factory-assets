@@ -1,0 +1,15 @@
+{
+  "place": "corridor-lobby",
+  "label": "corridor-lobby",
+  "master": "backgrounds/ext-corridor-lobby-night.jpg",
+  "decided": "2026-12-13",
+  "reason": "One outdoor plate for this place, no weather family yet. It is its own master so the gate covers the place instead of skipping it.",
+  "variants": [
+    {
+      "plate": "backgrounds/ext-corridor-lobby-night.jpg",
+      "verdict": "master",
+      "why": "The only outdoor plate of this place."
+    }
+  ],
+  "facade": "only"
+}

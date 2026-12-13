@@ -1,0 +1,83 @@
+{
+  "place": "city-street",
+  "label": "City street",
+  "master": "backgrounds/city-street-night.jpg",
+  "decided": "2026-12-13",
+  "reason": "The plate locks/location-city-street.json names and shot 1 describes. All six weather states were edited from it and none of them moves a mullion, an awning post, a scooter or the traffic light; it is the walkable reference of the street, not a variant of it.",
+  "variants": [
+    {
+      "plate": "backgrounds/city-street-night.jpg",
+      "verdict": "master",
+      "why": "Named by the location lock, origin of every state, full neon and wet mirror."
+    },
+    {
+      "plate": "backgrounds/ext-city-street-dawn.jpg",
+      "verdict": "keep",
+      "why": "Same building, only the light changes; the shop window loses the mannequins, so the plate carries no figure."
+    },
+    {
+      "plate": "backgrounds/ext-city-street-day.jpg",
+      "verdict": "keep",
+      "why": "Same building; the long shadow and the emptied shop window change, no wall moves."
+    },
+    {
+      "plate": "backgrounds/ext-city-street-clear-night.jpg",
+      "verdict": "keep",
+      "why": "Same building, dry road, moon and stars."
+    },
+    {
+      "plate": "backgrounds/ext-city-street-rain.jpg",
+      "verdict": "keep",
+      "why": "Same building, rain and puddles."
+    },
+    {
+      "plate": "backgrounds/ext-city-street-rain-night.jpg",
+      "verdict": "keep",
+      "why": "Same building, the closest state to the master."
+    },
+    {
+      "plate": "backgrounds/ext-city-street-fog.jpg",
+      "verdict": "keep",
+      "why": "Same building; the fog eats the far end, the near shopfronts and scooters stand."
+    }
+  ],
+  "panels": [
+    {
+      "name": "shopfront glass",
+      "rect": [
+        0,
+        240,
+        310,
+        300
+      ]
+    },
+    {
+      "name": "awning",
+      "rect": [
+        470,
+        540,
+        362,
+        240
+      ]
+    },
+    {
+      "name": "scooters",
+      "rect": [
+        610,
+        790,
+        222,
+        290
+      ]
+    },
+    {
+      "name": "traffic light",
+      "rect": [
+        470,
+        280,
+        240,
+        260
+      ]
+    }
+  ],
+  "facade": "shopfront-glass"
+}

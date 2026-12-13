@@ -65,7 +65,7 @@
       "width": 832,
       "height": 1248,
       "hasAlpha": false,
-      "status": "keep",
+      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -81,7 +81,7 @@
       "width": 832,
       "height": 1248,
       "hasAlpha": false,
-      "status": "keep",
+      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -97,7 +97,7 @@
       "width": 832,
       "height": 1248,
       "hasAlpha": false,
-      "status": "keep",
+      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -16312,8 +16312,8 @@
       "references": 170
     },
     "byStatus": {
-      "keep": 441,
-      "regenerate": 24,
+      "keep": 438,
+      "regenerate": 27,
       "drop": 138,
       "superseded": 18
     },

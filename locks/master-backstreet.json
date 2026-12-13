@@ -1,0 +1,98 @@
+{
+  "place": "backstreet",
+  "label": "Backstreet",
+  "master": "backgrounds/backstreet-rain-night-front.jpg",
+  "decided": "2026-12-13",
+  "reason": "This is the plate locks/location-backstreet.json names and shot 1 describes, and it is the plate every weather state of the alley was edited from. It carries the most structure to measure against: barred window, lettered signs, fire escape, steam pipe, drain grate. The other variants are derivatives of it; making a derivative the master would bless the drift.",
+  "variants": [
+    {
+      "plate": "backgrounds/backstreet-rain-night-front.jpg",
+      "verdict": "master",
+      "why": "Named by the location lock, origin of every state, most detail."
+    },
+    {
+      "plate": "backgrounds/backstreet-dawn.jpg",
+      "verdict": "regenerate",
+      "why": "Same layout, different window unit: the barred window is a white-framed window without bars, the awning is larger. A repaint of the facade, not a relight."
+    },
+    {
+      "plate": "backgrounds/backstreet-clear-night.jpg",
+      "verdict": "regenerate",
+      "why": "Same drift as backstreet-dawn: white-framed window without bars. Its own note says the scenery drifts between the views."
+    },
+    {
+      "plate": "backgrounds/backstreet-fog-night.jpg",
+      "verdict": "regenerate",
+      "why": "Same drift as backstreet-dawn, hidden by the fog."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-dawn.jpg",
+      "verdict": "regenerate",
+      "why": "Third facade variant: barred window becomes a steel-framed door, bigger awning, fire-escape strut gone, sign lettering gone."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-day.jpg",
+      "verdict": "regenerate",
+      "why": "Same third facade variant as ext-backstreet-dawn."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-clear-night.jpg",
+      "verdict": "regenerate",
+      "why": "Same third facade variant as ext-backstreet-dawn."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-rain.jpg",
+      "verdict": "regenerate",
+      "why": "Same third facade variant; the wet ground cannot hide it."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-rain-night.jpg",
+      "verdict": "regenerate",
+      "why": "Same third facade variant; warm orange wall where the master is blue-teal."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-fog.jpg",
+      "verdict": "regenerate",
+      "why": "Same third facade variant; the fog does not cover the near wall."
+    }
+  ],
+  "panels": [
+    {
+      "name": "window and awning",
+      "rect": [
+        10,
+        370,
+        300,
+        450
+      ]
+    },
+    {
+      "name": "neon signs",
+      "rect": [
+        495,
+        470,
+        210,
+        320
+      ]
+    },
+    {
+      "name": "fire escape",
+      "rect": [
+        0,
+        0,
+        350,
+        380
+      ]
+    },
+    {
+      "name": "shop front and shutter",
+      "rect": [
+        610,
+        590,
+        222,
+        420
+      ]
+    }
+  ],
+  "facade": "barred-window"
+}
