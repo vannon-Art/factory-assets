@@ -717,6 +717,11 @@
                 "angle": "front",
                 "path": "cutouts/vannon-stand-neutral.png",
                 "nameAngle": null
+              },
+              {
+                "angle": "three-quarter",
+                "path": "cutouts/vannon-stand-full-neutral-three-quarter.png",
+                "nameAngle": null
               }
             ]
           },
@@ -1401,7 +1406,7 @@
     "full": {
       "stand": {
         "front": 7,
-        "three-quarter": 0,
+        "three-quarter": 1,
         "profile": 0,
         "back": 0,
         "unknown": 0
@@ -1480,13 +1485,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 57,
+    "assets": 58,
     "unfiled": 27,
     "filledCells": 28,
     "emptyCells": 232,
     "totalCombinations": 260,
-    "filledSlots": 30,
-    "emptySlots": 1270,
+    "filledSlots": 31,
+    "emptySlots": 1269,
     "totalSlots": 1300
   },
   "gaps": [

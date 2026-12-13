@@ -981,6 +981,22 @@
       "supersededBy": null
     },
     {
+      "path": "cutouts/lhytaria-stand-full-neutral-three-quarter.png",
+      "family": "cutouts",
+      "character": "lhytaria",
+      "pose": "stand",
+      "framing": "full",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "bytes": 441687,
+      "sha256": "a9e1a5281b23da39522fd48dfad063f767253ac9aed24a1731a33170da5bad3b",
+      "width": 295,
+      "height": 1202,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
       "path": "cutouts/lhytaria-stand-full-profile.png",
       "family": "cutouts",
       "character": "lhytaria",
@@ -1009,8 +1025,8 @@
       "width": 340,
       "height": 1137,
       "hasAlpha": true,
-      "status": "keep",
-      "supersededBy": null
+      "status": "superseded",
+      "supersededBy": "cutouts/lhytaria-stand-full-neutral-three-quarter.png"
     },
     {
       "path": "cutouts/lhytaria-stand-neutral.png",
@@ -5845,6 +5861,22 @@
       "supersededBy": null
     },
     {
+      "path": "cutouts/vannon-stand-full-neutral-three-quarter.png",
+      "family": "cutouts",
+      "character": "vannon",
+      "pose": "stand",
+      "framing": "full",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "bytes": 486101,
+      "sha256": "75af8b50d7c25acf323e3cdd30e15b661d4cdee03e3eee970fd0018c0e3f3e64",
+      "width": 296,
+      "height": 1205,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
       "path": "cutouts/vannon-stand-neutral.png",
       "family": "cutouts",
       "character": "vannon",
@@ -6113,8 +6145,8 @@
       "width": 551,
       "height": 1175,
       "hasAlpha": true,
-      "status": "superseded",
-      "supersededBy": "cutouts/vex-stand-neutral.png"
+      "status": "regenerate",
+      "supersededBy": null
     },
     {
       "path": "cutouts/vex-stand-cold-v2.png",
@@ -6193,8 +6225,8 @@
       "width": 392,
       "height": 1175,
       "hasAlpha": true,
-      "status": "keep",
-      "supersededBy": null
+      "status": "superseded",
+      "supersededBy": "cutouts/vex-command-full-neutral-front.png"
     },
     {
       "path": "cutouts/vex-walk-challenged.png",
@@ -14493,7 +14525,6 @@
     "vannon-stand-full-heroic-three-quarter",
     "vannon-stand-full-neutral-back",
     "vannon-stand-full-neutral-profile",
-    "vannon-stand-full-neutral-three-quarter",
     "vannon-stand-full-shocked-back",
     "vannon-stand-full-shocked-profile",
     "vannon-stand-full-shocked-three-quarter",
@@ -15648,6 +15679,17 @@
         ]
       },
       {
+        "slot": "lhytaria-stand-full-neutral-three-quarter",
+        "files": [
+          "cutouts/lhytaria-stand-full-neutral-three-quarter.png",
+          "cutouts/lhytaria-stand-full-three-quarter.png"
+        ],
+        "winner": "cutouts/lhytaria-stand-full-neutral-three-quarter.png",
+        "superseded": [
+          "cutouts/lhytaria-stand-full-three-quarter.png"
+        ]
+      },
+      {
         "slot": "lhytaria-walk-full-neutral-front",
         "files": [
           "cutouts/lhytaria-walk-full-front-v2.png",
@@ -15807,9 +15849,9 @@
           "cutouts/vex-command-full-neutral-front.png",
           "cutouts/vex-stand-neutral.png"
         ],
-        "winner": "cutouts/vex-stand-neutral.png",
+        "winner": "cutouts/vex-command-full-neutral-front.png",
         "superseded": [
-          "cutouts/vex-command-full-neutral-front.png"
+          "cutouts/vex-stand-neutral.png"
         ]
       },
       {
@@ -15826,10 +15868,10 @@
     ]
   },
   "counts": {
-    "files": 592,
+    "files": 594,
     "byFamily": {
       "backgrounds": 30,
-      "cutouts": 356,
+      "cutouts": 358,
       "extras": 8,
       "fonts": 8,
       "fx": 16,
@@ -15839,17 +15881,17 @@
     },
     "byStatus": {
       "keep": 417,
-      "regenerate": 20,
+      "regenerate": 21,
       "drop": 138,
-      "superseded": 17
+      "superseded": 18
     },
     "slots": {
       "required": 6240,
-      "filled": 134,
-      "gaps": 6106,
+      "filled": 135,
+      "gaps": 6105,
       "withUnknownAngle": 5,
-      "groupsWithMoreThanOneFile": 17,
-      "filesSuperseded": 17
+      "groupsWithMoreThanOneFile": 18,
+      "filesSuperseded": 18
     }
   }
 }
