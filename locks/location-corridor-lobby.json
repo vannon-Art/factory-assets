@@ -1,7 +1,7 @@
 {
   "id": "corridor-lobby",
   "label": "Corridor lobby",
-  "plate": "backgrounds/corridor-lobby-night.jpg",
+  "plate": "backgrounds/room-corridor-lobby-night.jpg",
   "status": "verified",
   "anchors": [
     "three lift doors with red floor indicators",

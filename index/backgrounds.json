@@ -1,7 +1,8 @@
 {
   "canvases": [
-    "880x1184",
-    "832x1248"
+    "832x1248",
+    "832x624",
+    "880x1184"
   ],
   "entries": [
     {
@@ -150,43 +151,43 @@
       "notes": "scene city-street, weather night. Rainy shopping street: glass shopfronts, parked scooters, a bus and cars down the road, traffic lights, neon signs, wet asphalt with reflections. Reads as a night city street."
     },
     {
-      "path": "backgrounds/corridor-lobby-night.jpg",
+      "path": "backgrounds/ext-corridor-lobby-night.jpg",
       "kind": "background",
       "width": 832,
-      "height": 1248,
-      "canvas": "832x1248",
-      "bytes": 98988,
-      "sha256": "df118c450aceb33be0060c7c6d86f0e4a69b7bd742b7525f7f745b6c2a7d1c00",
+      "height": 624,
+      "canvas": "832x624",
+      "bytes": 71997,
+      "sha256": "72dd396f8ea2cffa6ddf6f534e4736b2ec1a247b7897c5fcb902f0d0d6322f08",
       "license": "CC-BY-4.0",
-      "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
+      "origin": "Freebuff image model, 4:3 render, outer 6% trimmed to remove the painted frame, resized to 832x624",
       "status": "keep",
-      "notes": "scene corridor-lobby, weather night. Three elevator doors, a glass entrance onto a night street with a car, one broken ceiling panel and wet footprints on the tile. Reads as a lobby after rain."
+      "notes": "ext layer, corridor-lobby, night: pavement with a parked car, one lit doorway, rain, no frame, no wall. Hangs behind props/opening-corridor-lobby-window-wide.png. No text."
     },
     {
-      "path": "backgrounds/delivery-robot-rain.jpg",
-      "kind": "background",
-      "width": 880,
-      "height": 1184,
-      "canvas": "880x1184",
-      "bytes": 206757,
-      "sha256": "7fb1ec7f6b2258da740ee35881302c29b20db8a54ecf13ab0cacf64e81a2d21b",
-      "license": "CC-BY-4.0",
-      "origin": "Webkit-Factory assets/chapter01/robot-rain.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
-      "status": "keep",
-      "notes": "Delivery robot on a wet sidewalk in front of a rolling shutter. The robot is painted into the plate, so it is not a reusable prop. Flat JPG, one view, no mask. Master of amb-robot-rain.png."
-    },
-    {
-      "path": "backgrounds/door-alley-night.jpg",
+      "path": "backgrounds/ext-window-apartment-night.jpg",
       "kind": "background",
       "width": 832,
-      "height": 1248,
-      "canvas": "832x1248",
-      "bytes": 178534,
-      "sha256": "f7b4909362bc1eccd326c4c05ca2df17a538a0b244a2a6c94796dee209a52022",
+      "height": 624,
+      "canvas": "832x624",
+      "bytes": 101003,
+      "sha256": "1a029e5f766f6fdc4be8ea91c0c63d491da0ab809033b16e4d22f81947e077c8",
       "license": "CC-BY-4.0",
-      "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
+      "origin": "Freebuff image model, 4:3 render, outer 6% trimmed to remove the painted frame, resized to 832x624",
       "status": "keep",
-      "notes": "scene door-alley, weather night. Steel back door under a wall lamp, green wheelie bins, posters on brick, rain and puddles on broken concrete."
+      "notes": "ext layer, window-apartment, night: city skyline with lit windows only, no frame, no wall, no interior. Hangs behind props/opening-window-apartment-window-wide.png. No text."
+    },
+    {
+      "path": "backgrounds/ext-workshop-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 624,
+      "canvas": "832x624",
+      "bytes": 109528,
+      "sha256": "e946588efbe443e0f81bd09042d6572ce2525c79c3ab587d5fa408fa935c628d",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, 4:3 render, outer 6% trimmed to remove the painted frame, resized to 832x624",
+      "status": "keep",
+      "notes": "ext layer, workshop, night: shopping street with closed shutters, one lamp, wet pavement, no frame, no wall. Hangs behind props/opening-workshop-window-wide.png. No text."
     },
     {
       "path": "backgrounds/floor-above-corridor-night.jpg",
@@ -213,19 +214,6 @@
       "origin": "Freebuff image model, 832x1248 scene plate; inbox/wave-1/floor-above-office-night.jpg held PNG bytes and was re-encoded to JPEG q92 4:4:4 with sharp",
       "status": "keep",
       "notes": "scene floor-above-office, weather night. No figure, no lettering, one lit monitor, city lights outside, ceiling cables hanging loose. The hanging cables sell the unfinished floor and are the only oddity."
-    },
-    {
-      "path": "backgrounds/robot-rain-night.jpg",
-      "kind": "background",
-      "width": 832,
-      "height": 1248,
-      "canvas": "832x1248",
-      "bytes": 207793,
-      "sha256": "d3049a8606935e5a878037d07c10e279003ccc2738e7f50c9496e9cdd0009434",
-      "license": "CC-BY-4.0",
-      "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
-      "status": "keep",
-      "notes": "scene robot-rain, weather night, rain. A broken white servo robot slumped against a rolling shutter under a red lamp, wet street mirroring it. The robot is painted into the plate, so it is not a reusable cutout."
     },
     {
       "path": "backgrounds/rooftop-night-dusk-legacy.jpg",
@@ -255,6 +243,136 @@
       "notes": "scene rooftop, weather night. replaces the dusk plate, deep night, same anchors"
     },
     {
+      "path": "backgrounds/room-corridor-lobby-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 101047,
+      "sha256": "65e41d6483cdfeac8e13870d0c0109008330d2589597eb21652c87642488c54a",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, portrait 2:3 render, resized to 832x1248, no figure, no baked view",
+      "status": "keep",
+      "notes": "room plate, corridor-lobby, night: three elevator doors, tiled floor with wet footprints, broken ceiling panel, glass entrance flat opaque dark. No figure, no text. Layer set with props/opening-corridor-lobby-window-wide.png and backgrounds/ext-corridor-lobby-night.jpg. Replaces backgrounds/corridor-lobby-night.jpg."
+    },
+    {
+      "path": "backgrounds/room-delivery-robot-rain.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 169515,
+      "sha256": "848b56ffb139a3123a95317a4d2d3b551dfd074a4eea3fe7c8fade7ff029046d",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, portrait 2:3 render, resized to 832x1248, no figure, no baked view",
+      "status": "keep",
+      "notes": "room plate, delivery-robot, rain: wet sidewalk in front of a closed rolling shutter, no robot in the plate. No figure, no text. Layer set with props/prop-delivery-robot-robot.png. Replaces backgrounds/delivery-robot-rain.jpg."
+    },
+    {
+      "path": "backgrounds/room-door-alley-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 203901,
+      "sha256": "08151e1d6f7c66dd689f67b869f4b85c910e63937c8b6ed55fe54087a1f8fea9",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, portrait 2:3 render, resized to 832x1248, no figure, no baked view",
+      "status": "keep",
+      "notes": "room plate, door-alley, night: brick walls, puddles, steel back door, wall lamp. No posters, no graffiti, no lettering, no bins. Layer set with props/prop-door-alley-dumpster.png. Replaces backgrounds/door-alley-night.jpg."
+    },
+    {
+      "path": "backgrounds/room-robot-rain-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 114517,
+      "sha256": "fe974140c9e4354f0d16595f290554e298361d0306e5831f35255f03b432eefd",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, portrait 2:3 render, resized to 832x1248, no figure, no baked view",
+      "status": "keep",
+      "notes": "room plate, robot-rain, night: narrow alley with a closed shutter under one red lamp, wet asphalt. No robot in the plate, no figure, no text. Layer set with props/prop-robot-rain-robot.png. Replaces backgrounds/robot-rain-night.jpg."
+    },
+    {
+      "path": "backgrounds/room-service-door-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 105063,
+      "sha256": "3d82fec0ea581d4a58a95dffe37e9c14f9e5adff9edfccc889c6a351191083db",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, portrait 2:3 render, resized to 832x1248, no figure, no baked view",
+      "status": "keep",
+      "notes": "room plate, service-door, night: brick wall, concrete step, drainpipe. No neon sign, no paper note, no lettering. Layer set with props/prop-service-door-door.png. Replaces backgrounds/service-door-night.jpg."
+    },
+    {
+      "path": "backgrounds/room-vannon-desk-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 106154,
+      "sha256": "6c61079ebe7a5dac799e07c92d0e04d5407c1a7975a9b768211e7c184f28cc15",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, portrait 2:3 render, resized to 832x1248, no figure, no baked view",
+      "status": "keep",
+      "notes": "room plate, vannon-desk, night: empty open-plan office, rows of empty desks, one desk lamp, the back wall a wide window band that is flat opaque near-black. No figure, no skyline, no text. Layer set with props/opening-vannon-desk-window-wide.png and props/prop-vannon-desk-desk.png. Replaces backgrounds/vannon-desk-night.jpg."
+    },
+    {
+      "path": "backgrounds/room-vannon-street-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 226143,
+      "sha256": "49bd5d754cc17b6b29a6124a44403b8536694afecebfdfe8153b46281fe99b81",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, portrait 2:3 render, resized to 832x1248, no figure, no baked view",
+      "status": "keep",
+      "notes": "room plate, vannon-street, night rain: empty side street, shutters, puddles, neon reflections, blank unlit signs. No figure, no text. Replaces backgrounds/vannon-street-night.jpg."
+    },
+    {
+      "path": "backgrounds/room-window-apartment-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 93695,
+      "sha256": "13d1daf578faf8599231fb4501315118292dcc5cf54ecd370cce750f52c91fbd",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, portrait 2:3 render, resized to 832x1248, no figure, no baked view",
+      "status": "keep",
+      "notes": "room plate, window-apartment, night: bed, dresser, TV, lamp, curtains; the window glass is flat opaque grey, no skyline. No figure, no text. Layer set with props/opening-window-apartment-window-wide.png and backgrounds/ext-window-apartment-night.jpg. Replaces backgrounds/window-apartment-night.jpg."
+    },
+    {
+      "path": "backgrounds/room-workshop-desk.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 145395,
+      "sha256": "2f7010a45b0d2ddaf3162bbcc83598399ed031327612e329e9d843a4b67f963a",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, portrait 2:3 render, resized to 832x1248, no figure, no baked view",
+      "status": "keep",
+      "notes": "room plate, workshop, desk view: tool bench, plain boxes on shelves, hanging lamps, small window flat opaque dark. No figure, no text. Layer set with props/opening-workshop-window-narrow.png and props/prop-workshop-monitors.png. Replaces backgrounds/workshop-desk-close.jpg."
+    },
+    {
+      "path": "backgrounds/room-workshop-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 117990,
+      "sha256": "db8110c57209fba29d2cd1abf35838ce35ff1fc702a5963662a57fcffbc2f86b",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, portrait 2:3 render, resized to 832x1248, no figure, no baked view",
+      "status": "keep",
+      "notes": "room plate, workshop, wide: steel workbench, box shelves, motor on the floor, window flat opaque dark. No figure, no text. Layer set with props/opening-workshop-window-wide.png, props/prop-workshop-bench.png and backgrounds/ext-workshop-night.jpg. Replaces backgrounds/workshop-night.jpg."
+    },
+    {
       "path": "backgrounds/server-room-night.jpg",
       "kind": "background",
       "width": 832,
@@ -279,19 +397,6 @@
       "origin": "Webkit-Factory assets/chapter01/server-room.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
       "status": "keep",
       "notes": "One server rack under a fluorescent tube in a concrete room. Flat JPG, one view, no mask. Master of amb-server-room.png."
-    },
-    {
-      "path": "backgrounds/service-door-night.jpg",
-      "kind": "background",
-      "width": 880,
-      "height": 1184,
-      "canvas": "880x1184",
-      "bytes": 143333,
-      "sha256": "0db21611c33a085528b3be2ec27356c4f3daebfc98832d6d10652ce404618861",
-      "license": "CC-BY-4.0",
-      "origin": "Webkit-Factory assets/chapter01/door.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
-      "status": "keep",
-      "notes": "Steel double service door under a red neon sign; a blank sheet of paper is taped to it as a placeholder. Flat JPG, one view, no mask. Master of amb-door.png."
     },
     {
       "path": "backgrounds/stairwell-night-legacy.jpg",
@@ -332,72 +437,6 @@
       "origin": "https://www.codebuff.com/api/v1/generate-image/f4da1156-55ec-409d-bbc7-923e5e594e6b.jpg",
       "status": "keep",
       "notes": "vannon-desk-night re-shoot, 832x1248, model output. Open-plan office at night: ceiling tiles, empty desks, one desk lamp lit, window to a dark sky, no figures in the frame. Flat JPG: no alpha, one view, no mask. Replaces the old plate where Vannon was painted into the scene."
-    },
-    {
-      "path": "backgrounds/vannon-desk-night.jpg",
-      "kind": "background",
-      "width": 880,
-      "height": 1184,
-      "canvas": "880x1184",
-      "bytes": 162691,
-      "sha256": "3b57107ff61f68fd26b499d1620d32a9dc273d2154ef17322e2a912f558a1ed7",
-      "license": "CC-BY-4.0",
-      "origin": "Webkit-Factory assets/chapter01/vannon-desk-2.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
-      "status": "regenerate",
-      "notes": "Regenerate: Vannon sits at a three-monitor desk and the character is painted into the plate, so it cannot sit behind other cast. Also the source of the vannon-desk-guarded cutout (cast.json). Superseded 2026-12-10 by backgrounds/vannon-desk-night-v2.jpg, reason: failed the store's own check. The replacement has no figures, so it can sit behind any cast.",
-      "supersededBy": "backgrounds/vannon-desk-night-v2.jpg"
-    },
-    {
-      "path": "backgrounds/vannon-street-night.jpg",
-      "kind": "background",
-      "width": 880,
-      "height": 1184,
-      "canvas": "880x1184",
-      "bytes": 165108,
-      "sha256": "95c2181ad7c74b610c0a2457bc2d6330a80870cd65ffbdd475349035fe3c6057",
-      "license": "CC-BY-4.0",
-      "origin": "Webkit-Factory assets/chapter01/vannon-street-2.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
-      "status": "regenerate",
-      "notes": "Regenerate: Vannon with a tablet in a rainy neon street, character painted into the plate. Not referenced by any file on Webkit-Factory main. Flat JPG, one view, no mask."
-    },
-    {
-      "path": "backgrounds/window-apartment-night.jpg",
-      "kind": "background",
-      "width": 832,
-      "height": 1248,
-      "canvas": "832x1248",
-      "bytes": 124325,
-      "sha256": "5d797cfe78b35a247a6e5cd5020d24046a8a14812722413bf45616a44137dc59",
-      "license": "CC-BY-4.0",
-      "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
-      "status": "keep",
-      "notes": "scene window-apartment, weather night. Bedroom with an unmade bed, a wide window onto the lit skyline, TV on a dresser, curtains and one lamp on. No character in frame."
-    },
-    {
-      "path": "backgrounds/workshop-desk-close.jpg",
-      "kind": "background",
-      "width": 880,
-      "height": 1184,
-      "canvas": "880x1184",
-      "bytes": 173789,
-      "sha256": "fccaa1981265de8a299145090d887bfcc7b7f7a9944a30833493ae458e540da4",
-      "license": "CC-BY-4.0",
-      "origin": "Webkit-Factory assets/chapter01/workshop-vertical.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
-      "status": "keep",
-      "notes": "Workshop desk from close: stacked monitors, cable runs, rainy window. Flat JPG, one view, no mask. Master of amb-workshop.png. The wide view of the same room (workshop-wide.jpg, 1392x752) is held in inbox/: it is a second canvas, and filing it here makes assets:check fail the size rule."
-    },
-    {
-      "path": "backgrounds/workshop-night.jpg",
-      "kind": "background",
-      "width": 832,
-      "height": 1248,
-      "canvas": "832x1248",
-      "bytes": 162342,
-      "sha256": "2481d95f0596ba46a88802ce8cb9545dfb2e1f05acd5393812884a4725ad7c7e",
-      "license": "CC-BY-4.0",
-      "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
-      "status": "regenerate",
-      "notes": "scene workshop, weather night. Tool bench, shelves of cardboard boxes, hanging lamps, a large motor with cables on the floor and a window onto the night street. A repair workshop, not the monitor desk of workshop-desk-close.jpg."
     }
   ]
 }
