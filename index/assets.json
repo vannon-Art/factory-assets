@@ -6,13 +6,13 @@
       "name": "backgrounds",
       "kind": "background",
       "file": "index/backgrounds.json",
-      "count": 28
+      "count": 30
     },
     {
       "name": "cutouts",
       "kind": "cutout",
       "file": "index/cutouts.json",
-      "count": 344
+      "count": 356
     },
     {
       "name": "extras",
@@ -247,6 +247,32 @@
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "keep",
       "notes": "scene door-alley, weather night. Steel back door under a wall lamp, green wheelie bins, posters on brick, rain and puddles on broken concrete."
+    },
+    {
+      "path": "backgrounds/floor-above-corridor-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 164249,
+      "sha256": "593aaabd53dc73cda062794b93776376ec9a3fbaf10563be3d8fb8a253046216",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, 832x1248 scene plate; inbox/wave-1/floor-above-corridor-night.jpg held PNG bytes and was re-encoded to JPEG q92 4:4:4 with sharp",
+      "status": "regenerate",
+      "notes": "scene floor-above-corridor, weather night. Strong depth, one lit strip at the far end, damp floor. The doors carry readable numerals and every door shows the same \"1\"; the noticeboard carries pseudo-lettering. That breaks the no-text rule, so it needs a cleanup pass or a re-shoot."
+    },
+    {
+      "path": "backgrounds/floor-above-office-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 159137,
+      "sha256": "52d81023230b251077848b9116cc782c447a6b8dbf01237ac619f19651146beb",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, 832x1248 scene plate; inbox/wave-1/floor-above-office-night.jpg held PNG bytes and was re-encoded to JPEG q92 4:4:4 with sharp",
+      "status": "keep",
+      "notes": "scene floor-above-office, weather night. No figure, no lettering, one lit monitor, city lights outside, ceiling cables hanging loose. The hanging cables sell the unfinished floor and are the only oddity."
     },
     {
       "path": "backgrounds/robot-rain-night.jpg",
@@ -1095,6 +1121,33 @@
         "hasAlpha": true,
         "transparentPixels": 553755,
         "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/lhytaria-stand-close-neutral-three-quarter.png",
+      "kind": "cutout",
+      "width": 832,
+      "height": 1225,
+      "canvas": "own",
+      "bytes": 1599834,
+      "sha256": "72fc2b72a4c7e0185aa7e74f5a82f902c6e650021cc70fb35a02060fdc864244",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/lhytaria-stand-close-neutral-three-quarter.png",
+      "status": "regenerate",
+      "notes": "lhytaria stand close neutral three-quarter, key green, coverage 77.55%, soft edge 927 px, bbox 0,27 832x1221. A stylus sits in her hand at the chin: props are not allowed. The crop is a wide close (hand and half the torso), not head and shoulders. Hair, violet eyes, asymmetric coat and chain follow the lock.",
+      "cornerRule": "bleed",
+      "hasText": false,
+      "character": "lhytaria",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "framing": "close",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 228806,
+        "cornersTransparent": false
       }
     },
     {
@@ -1972,6 +2025,60 @@
       }
     },
     {
+      "path": "cutouts/lillith-stand-close-neutral-profile.png",
+      "kind": "cutout",
+      "width": 808,
+      "height": 1224,
+      "canvas": "own",
+      "bytes": 1505095,
+      "sha256": "1ebc9493824761cc99b85afb65ed442b1df4568556b485bb0d8c93d907c6ceef",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/lillith-stand-close-neutral-profile.png",
+      "status": "keep",
+      "notes": "lillith stand close neutral profile, key green, coverage 81.88%, soft edge 1098 px, bbox 28,28 804x1220. True profile, magenta-violet hair, violet eye, chain visible, mouth closed. Hair hides the far jawline, correct for a profile.",
+      "cornerRule": "bleed",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "profile",
+      "framing": "close",
+      "gaze": "away",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 179223,
+        "cornersTransparent": false
+      }
+    },
+    {
+      "path": "cutouts/lillith-stand-close-neutral-three-quarter.png",
+      "kind": "cutout",
+      "width": 832,
+      "height": 1248,
+      "canvas": "own",
+      "bytes": 1776932,
+      "sha256": "f37a9b5b419c4954b9e441655a7c493d9df5cec2c2231ef6cf48af958b2f4f6d",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/lillith-stand-close-neutral-three-quarter.png",
+      "status": "regenerate",
+      "notes": "lillith stand close neutral three-quarter, key green, coverage 82.60%, soft edge 1831 px, bbox 0,0 832x1248. The upper lip line lifts at the right corner, so the face reads faintly amused, not neutral. Locks and framing are right; the report called it a smirk, the crop shows a small closed-lip smile.",
+      "cornerRule": "bleed",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "framing": "close",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 180653,
+        "cornersTransparent": false
+      }
+    },
+    {
       "path": "cutouts/lillith-stand-embarrassed.png",
       "kind": "cutout",
       "width": 453,
@@ -2124,6 +2231,59 @@
       "alpha": {
         "hasAlpha": true,
         "transparentPixels": 209199,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/morrow-stand-close-neutral-front.png",
+      "kind": "cutout",
+      "width": 832,
+      "height": 1172,
+      "canvas": "own",
+      "bytes": 934065,
+      "sha256": "5229ccb7deff9fee8870d3d1f3dfe7e6282b0afc16288637007356a1bbb003b8",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/morrow-stand-close-neutral-front.png",
+      "status": "regenerate",
+      "notes": "morrow stand close neutral front, key green, coverage 70.47%, soft edge 569 px, bbox 0,80 832x1168. The scar is an X across the brow plus a cut down the left cheek; morrow-stand-full-neutral-front carries one diagonal scar. Two scar patterns for one character. Otherwise flat hard stare, mouth closed.",
+      "cornerRule": "bleed",
+      "hasText": false,
+      "character": "morrow",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "front",
+      "framing": "close",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 287978,
+        "cornersTransparent": false
+      }
+    },
+    {
+      "path": "cutouts/morrow-stand-full-neutral-front.png",
+      "kind": "cutout",
+      "width": 482,
+      "height": 1163,
+      "canvas": "own",
+      "bytes": 637399,
+      "sha256": "2e2899bf65de411fb7f57fa3447104be3df1563daee325cb94da454ad26acfaa",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/morrow-stand-full-neutral-front.png",
+      "status": "keep",
+      "notes": "morrow stand full neutral front, key green, coverage 56.35%, soft edge 1233 px, bbox 180,50 474x1155. First Morrow slot in the store: shaved head, vest over grey shirt, heavy boots, taped knuckles, one diagonal scar. Two 12x15 px key holes between the fingers (124 and 106 px); no hole on the face.",
+      "hasText": false,
+      "character": "morrow",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 244683,
         "cornersTransparent": true
       }
     },
@@ -2847,6 +3007,58 @@
       }
     },
     {
+      "path": "cutouts/shinon-stand-close-neutral-profile.png",
+      "kind": "cutout",
+      "width": 779,
+      "height": 1236,
+      "canvas": "own",
+      "bytes": 1235257,
+      "sha256": "3f6ac5bad441a1b0c6c35ead37dbb0ab601310d22f0f2d33a1f2f13bae4547b3",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/shinon-stand-close-neutral-profile.png",
+      "status": "keep",
+      "notes": "shinon stand close neutral profile, key green, coverage 68.50%, soft edge 1664 px, bbox 50,16 771x1232. Clean profile: nose and chin silhouette, one eye, cyan collar. Nothing to fix.",
+      "hasText": false,
+      "character": "shinon",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "profile",
+      "framing": "close",
+      "gaze": "away",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 303341,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/shinon-stand-close-neutral-three-quarter.png",
+      "kind": "cutout",
+      "width": 780,
+      "height": 1236,
+      "canvas": "own",
+      "bytes": 1306339,
+      "sha256": "126decd5fbe5afa078542c5247741b26f0aec85c35b4b6ae083822d9e85ab1e5",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/shinon-stand-close-neutral-three-quarter.png",
+      "status": "keep",
+      "notes": "shinon stand close neutral three-quarter, key green, coverage 67.56%, soft edge 2172 px, bbox 51,16 772x1232. Clean three-quarter, high bun with loose strands, cyan trim, mouth a thin closed line. The 5.5k px key hole is the gap between the bun and the head, not skin.",
+      "hasText": false,
+      "character": "shinon",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "framing": "close",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 312769,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/shinon-stand-embarrassed-green.png",
       "kind": "cutout",
       "width": 403,
@@ -2922,6 +3134,32 @@
       "alpha": {
         "hasAlpha": true,
         "transparentPixels": 160443,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/shinon-stand-full-neutral-three-quarter.png",
+      "kind": "cutout",
+      "width": 272,
+      "height": 1206,
+      "canvas": "own",
+      "bytes": 455107,
+      "sha256": "4c78d6901445b3c3f9ba9fc34968ba876cc09371cee3a73b9423369ef1a8347f",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/shinon-stand-full-neutral-three-quarter.png",
+      "status": "keep",
+      "notes": "shinon stand full neutral three-quarter, key green, coverage 60.95%, soft edge 2478 px, bbox 273,31 264x1198. Full body, boots, empty hands. The body turns, the face stays almost frontal.",
+      "hasText": false,
+      "character": "shinon",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 128086,
         "cornersTransparent": true
       }
     },
@@ -3829,6 +4067,60 @@
       }
     },
     {
+      "path": "cutouts/vannon-stand-close-neutral-profile.png",
+      "kind": "cutout",
+      "width": 832,
+      "height": 1248,
+      "canvas": "own",
+      "bytes": 1308851,
+      "sha256": "7e96ae08dfe720a5e91b05a66f060ac01a019f32f402f0bef4fb7d651161d06f",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/vannon-stand-close-neutral-profile.png",
+      "status": "keep",
+      "notes": "vannon stand close neutral profile, key green, coverage 65.46%, soft edge 6710 px, bbox 0,0 832x1248. True side view, one amber eye, stubble, black over-ears. The jaw is heavy and reads older than 27. Soft edge 6710 px is about twice the other close-ups, and two top corners keep 3% alpha; no green survives.",
+      "cornerRule": "bleed",
+      "hasText": false,
+      "character": "vannon",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "profile",
+      "framing": "close",
+      "gaze": "away",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 358672,
+        "cornersTransparent": false
+      }
+    },
+    {
+      "path": "cutouts/vannon-stand-close-neutral-three-quarter.png",
+      "kind": "cutout",
+      "width": 818,
+      "height": 1248,
+      "canvas": "own",
+      "bytes": 1318985,
+      "sha256": "03f4280ea1994e5205a962ea0079947dce98156ff918b25ef0495db9a0609dbf",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/vannon-stand-close-neutral-three-quarter.png",
+      "status": "keep",
+      "notes": "vannon stand close neutral three-quarter, key green, coverage 68.21%, soft edge 778 px, bbox 18,0 814x1248. All locks present: brown hair, amber eyes, stubble, techwear jacket, black over-ears. The body turns less than the head, so it reads near-front.",
+      "cornerRule": "bleed",
+      "hasText": false,
+      "character": "vannon",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "framing": "close",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 324498,
+        "cornersTransparent": false
+      }
+    },
+    {
       "path": "cutouts/vannon-stand-defensive.png",
       "kind": "cutout",
       "width": 476,
@@ -4307,6 +4599,32 @@
       "framing": "full"
     },
     {
+      "path": "cutouts/vex-command-full-neutral-front.png",
+      "kind": "cutout",
+      "width": 551,
+      "height": 1175,
+      "canvas": "own",
+      "bytes": 606806,
+      "sha256": "a2ea70e9b9047c87124a0b9532073cd385fe3288bc597c79717498dc412aa3c7",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/vex-command-full-neutral-front.png",
+      "status": "regenerate",
+      "notes": "vex stand full neutral front, key green, coverage 47.62%, soft edge 974 px, bbox 99,49 543x1167. The raised open hand reads as a wave: the arm is up but the torso stays passive. A command needs the body behind the gesture. Coat, lining and closed mouth are right.",
+      "hasText": false,
+      "character": "vex",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 339135,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/vex-stand-cold-v2.png",
       "kind": "cutout",
       "width": 382,
@@ -4384,6 +4702,32 @@
         "cornersTransparent": true
       },
       "framing": "full"
+    },
+    {
+      "path": "cutouts/vex-stand-full-neutral-three-quarter.png",
+      "kind": "cutout",
+      "width": 343,
+      "height": 1208,
+      "canvas": "own",
+      "bytes": 489430,
+      "sha256": "7800ca90af612f0ea6b878d2ada9694013cfecff6a6cd12d0830a6fb8146c4b7",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/vex-stand-full-neutral-three-quarter.png",
+      "status": "keep",
+      "notes": "vex stand full neutral three-quarter, key green, coverage 63.58%, soft edge 853 px, bbox 246,31 335x1200. Full body and a real three-quarter. He reads younger here than in the front view: same coat, softer face, small brown marks on the fingertips.",
+      "hasText": false,
+      "character": "vex",
+      "pose": "stand",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 150895,
+        "cornersTransparent": true
+      }
     },
     {
       "path": "cutouts/vex-stand-neutral.png",

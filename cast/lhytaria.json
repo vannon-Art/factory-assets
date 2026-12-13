@@ -58,6 +58,11 @@
                 "angle": "front",
                 "path": "cutouts/lhytaria-close-neutral.png",
                 "nameAngle": null
+              },
+              {
+                "angle": "three-quarter",
+                "path": "cutouts/lhytaria-stand-close-neutral-three-quarter.png",
+                "nameAngle": null
               }
             ]
           },
@@ -1315,7 +1320,7 @@
     "close": {
       "stand": {
         "front": 8,
-        "three-quarter": 1,
+        "three-quarter": 2,
         "profile": 0,
         "back": 0,
         "unknown": 0
@@ -1473,13 +1478,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 37,
+    "assets": 38,
     "unfiled": 8,
     "filledCells": 26,
     "emptyCells": 234,
     "totalCombinations": 260,
-    "filledSlots": 29,
-    "emptySlots": 1271,
+    "filledSlots": 30,
+    "emptySlots": 1270,
     "totalSlots": 1300
   },
   "gaps": [

@@ -189,6 +189,32 @@
       "notes": "scene door-alley, weather night. Steel back door under a wall lamp, green wheelie bins, posters on brick, rain and puddles on broken concrete."
     },
     {
+      "path": "backgrounds/floor-above-corridor-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 164249,
+      "sha256": "593aaabd53dc73cda062794b93776376ec9a3fbaf10563be3d8fb8a253046216",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, 832x1248 scene plate; inbox/wave-1/floor-above-corridor-night.jpg held PNG bytes and was re-encoded to JPEG q92 4:4:4 with sharp",
+      "status": "regenerate",
+      "notes": "scene floor-above-corridor, weather night. Strong depth, one lit strip at the far end, damp floor. The doors carry readable numerals and every door shows the same \"1\"; the noticeboard carries pseudo-lettering. That breaks the no-text rule, so it needs a cleanup pass or a re-shoot."
+    },
+    {
+      "path": "backgrounds/floor-above-office-night.jpg",
+      "kind": "background",
+      "width": 832,
+      "height": 1248,
+      "canvas": "832x1248",
+      "bytes": 159137,
+      "sha256": "52d81023230b251077848b9116cc782c447a6b8dbf01237ac619f19651146beb",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, 832x1248 scene plate; inbox/wave-1/floor-above-office-night.jpg held PNG bytes and was re-encoded to JPEG q92 4:4:4 with sharp",
+      "status": "keep",
+      "notes": "scene floor-above-office, weather night. No figure, no lettering, one lit monitor, city lights outside, ceiling cables hanging loose. The hanging cables sell the unfinished floor and are the only oddity."
+    },
+    {
       "path": "backgrounds/robot-rain-night.jpg",
       "kind": "background",
       "width": 832,

@@ -58,6 +58,16 @@
                 "angle": "front",
                 "path": "cutouts/shinon-close-neutral-red.png",
                 "nameAngle": null
+              },
+              {
+                "angle": "three-quarter",
+                "path": "cutouts/shinon-stand-close-neutral-three-quarter.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "profile",
+                "path": "cutouts/shinon-stand-close-neutral-profile.png",
+                "nameAngle": null
               }
             ]
           },
@@ -670,6 +680,11 @@
               {
                 "angle": "front",
                 "path": "cutouts/shinon-stand-neutral.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "three-quarter",
+                "path": "cutouts/shinon-stand-full-neutral-three-quarter.png",
                 "nameAngle": null
               },
               {
@@ -1309,8 +1324,8 @@
     "close": {
       "stand": {
         "front": 6,
-        "three-quarter": 0,
-        "profile": 0,
+        "three-quarter": 1,
+        "profile": 1,
         "back": 0,
         "unknown": 0
       },
@@ -1388,7 +1403,7 @@
     "full": {
       "stand": {
         "front": 6,
-        "three-quarter": 1,
+        "three-quarter": 2,
         "profile": 1,
         "back": 1,
         "unknown": 0
@@ -1467,13 +1482,13 @@
   },
   "counts": {
     "unframed": 2,
-    "assets": 42,
+    "assets": 45,
     "unfiled": 14,
     "filledCells": 25,
     "emptyCells": 235,
     "totalCombinations": 260,
-    "filledSlots": 28,
-    "emptySlots": 1272,
+    "filledSlots": 30,
+    "emptySlots": 1270,
     "totalSlots": 1300
   },
   "gaps": [
