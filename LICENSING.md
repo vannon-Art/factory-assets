@@ -6,6 +6,15 @@ Stand: 2026-12-13. Inhaber: Vannon (`vannon-Art`).
 
 Eine Lizenz überträgt kein Eigentum. Die Urheberrechte bleiben beim Menschen, egal ob AGPL oder CC BY im Repo liegt. Eine Lizenz erlaubt nur Nutzung. Sie ist keine Übertragung, kein Verkauf und keine Aufgabe von Rechten.
 
+## Die Lizenz der Bilder
+
+Alle Bilder in diesem Store stehen unter **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Der vollständige, unveränderte Gesetzestext steht in [`LICENSE`](LICENSE) — 18 657 Bytes, geladen von `https://creativecommons.org/licenses/by/4.0/legalcode.txt`.
+
+- Deed: <https://creativecommons.org/licenses/by/4.0/>
+- Gesetzestext: <https://creativecommons.org/licenses/by/4.0/legalcode.en>
+
+Nennung: „Vannon (vannon-Art)", Link zur Lizenz, Änderung benennen. Kommerzielle Nutzung ist erlaubt. Keine zusätzlichen Bedingungen.
+
 ## Die Tabelle
 
 | Material | Pfad | Lizenz | Datei |
@@ -20,10 +29,6 @@ Eine Lizenz überträgt kein Eigentum. Die Urheberrechte bleiben beim Menschen, 
 Die Code-Lizenz färbt nicht auf das ab, was der Code erzeugt. Alles, was die Werkzeuge in `scripts/` erzeugen — Contact-Sheets, Zips, Galerie-Seiten, `MANIFEST.json` — steht unter CC BY 4.0, nicht unter AGPL.
 
 Nur wenn jemand die Skripte selbst ändert und als Dienst im Netz anbietet, greift die AGPL mit ihrer Offenlegungspflicht. Für Bilder, Sheets und Kataloge gilt sie nie.
-
-## Was CC BY hier verlangt
-
-Nennung: „Vannon (vannon-Art)", Link zur Lizenz, Änderung benennen. Kommerzielle Nutzung ist erlaubt. Keine zusätzlichen Bedingungen.
 
 ## Keine Garantie auf Ausschliesslichkeit
 
