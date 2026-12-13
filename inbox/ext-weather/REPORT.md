@@ -43,18 +43,18 @@ Die zweite Spalte (Mass, 64 px Weichzeichnung) ist bei mehreren Platten am Suchr
 
 | Datei | Detail @ 0 | Detail bester | Bester Versatz (px) | Mass @ 0 | Mass bester |
 | --- | ---: | ---: | --- | ---: | ---: |
-| `ext-backstreet-dawn.jpg` | 0.45 | 0.46 | 4, -4 (+4, -4) | 0.34 | 0.39† |
-| `ext-backstreet-day.jpg` | 0.42 | 0.42 | 0, 0 | 0.32 | 0.32 |
-| `ext-backstreet-clear-night.jpg` | 0.56 | 0.57 | 4, -8 (+4, -8) | 0.50 | 0.54† |
-| `ext-backstreet-rain.jpg` | 0.73 | 0.73 | 0, 0 | 0.64 | 0.66 |
-| `ext-backstreet-rain-night.jpg` | 0.83 | 0.83 | 0, 4 (+0, +4) | 0.77 | 0.79 |
-| `ext-backstreet-fog.jpg` | 0.40 | 0.41 | 4, -4 (+4, -4) | 0.26 | 0.31† |
-| `ext-city-street-dawn.jpg` | 0.60 | 0.61 | -4, -20 (-4, -20) | 0.58 | 0.64† |
-| `ext-city-street-day.jpg` | 0.63 | 0.66 | -8, -28 (-8, -28) | 0.65 | 0.71† |
-| `ext-city-street-clear-night.jpg` | 0.65 | 0.67 | -4, -20 (-4, -20) | 0.69 | 0.75† |
-| `ext-city-street-rain.jpg` | 0.85 | 0.86 | 0, -4 (+0, -4) | 0.86 | 0.89† |
-| `ext-city-street-rain-night.jpg` | 0.92 | 0.92 | 0, 0 | 0.95 | 0.95 |
-| `ext-city-street-fog.jpg` | 0.81 | 0.81 | -8, -8 (-8, -8) | 0.84 | 0.87† |
+| `ext-backstreet-dawn.jpg` | 0.45 | 0.46 | +4, -4 | 0.34 | 0.39† |
+| `ext-backstreet-day.jpg` | 0.42 | 0.42 | +0, +0 | 0.32 | 0.32 |
+| `ext-backstreet-clear-night.jpg` | 0.56 | 0.57 | +4, -8 | 0.50 | 0.54† |
+| `ext-backstreet-rain.jpg` | 0.73 | 0.73 | +0, +0 | 0.64 | 0.66 |
+| `ext-backstreet-rain-night.jpg` | 0.83 | 0.83 | +0, +4 | 0.77 | 0.79 |
+| `ext-backstreet-fog.jpg` | 0.40 | 0.41 | +4, -4 | 0.26 | 0.31† |
+| `ext-city-street-dawn.jpg` | 0.60 | 0.61 | -4, -20 | 0.58 | 0.64† |
+| `ext-city-street-day.jpg` | 0.63 | 0.66 | -8, -28 | 0.65 | 0.71† |
+| `ext-city-street-clear-night.jpg` | 0.65 | 0.67 | -4, -20 | 0.69 | 0.75† |
+| `ext-city-street-rain.jpg` | 0.85 | 0.86 | +0, -4 | 0.86 | 0.89† |
+| `ext-city-street-rain-night.jpg` | 0.92 | 0.92 | +0, +0 | 0.95 | 0.95 |
+| `ext-city-street-fog.jpg` | 0.81 | 0.81 | -8, -8 | 0.84 | 0.87† |
 
 † Mass-Optimum am Suchrand: Zahl nicht als Versatz lesen.
 
