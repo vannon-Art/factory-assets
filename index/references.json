@@ -168,6 +168,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lhytaria-challenge-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1002019,
+    "sha256": "8cf4f630cf9052c446633dd707c9cefccaf3e1e02c1287a1401d215ffce341a3",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/238b3c1d-f3ab-4a7b-a62d-76efa5e1c862.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-challenge-full-front), key green"
+  },
+  {
     "path": "references/lhytaria-close-afraid.jpg",
     "kind": "reference",
     "width": 832,
@@ -362,6 +375,19 @@
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
   },
   {
+    "path": "references/lhytaria-command-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1042380,
+    "sha256": "cf94a5785fe3ea178eae8131997b5eb034736b4bb59f524c96c8b27973d5c3ff",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/80a0fb36-5d1d-4aa6-b869-80067669ccb9.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-command-full-front), key green"
+  },
+  {
     "path": "references/lhytaria-edit-focused-raw.jpg",
     "kind": "reference",
     "width": 880,
@@ -372,6 +398,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/lhytaria-edit-focused.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/lhytaria-edit-focused.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/lhytaria-guard-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1079818,
+    "sha256": "7eaac010f3d3c626ac322d2b7d9c2c47352ce8e2948afadcaab835e0eb7032be",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/3051a6ae-1e8c-4448-8cf7-4636f9554e9b.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-guard-full-front), key green"
   },
   {
     "path": "references/lhytaria-hero-heroic.jpg",
@@ -385,6 +424,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/a4c5e11b-2899-4d6e-8d89-882a57678573.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
+    "path": "references/lhytaria-lean-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 943742,
+    "sha256": "f613e605c45882ad528af5a5bc5be0809e6be5aea9844516b6b133de1d970c24",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/bfb65134-a3d3-4ecc-a425-36ef24ff1394.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-lean-full-front), key green"
   },
   {
     "path": "references/lhytaria-portrait.jpg",
@@ -464,6 +516,19 @@
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-embarrassed.png."
   },
   {
+    "path": "references/lhytaria-stand-full-three-quarter.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 910511,
+    "sha256": "cc70b46f622661066d639751fd5ba7b56469a9f508d58fd179eb981952ea888d",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/0dab8293-c030-4ff9-b0bb-34199b4861ad.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-stand-full-three-quarter), key green"
+  },
+  {
     "path": "references/lhytaria-stand-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -488,6 +553,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/713e7201-f50c-46b1-8de7-5cf740d284e5.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-shocked.png."
+  },
+  {
+    "path": "references/lhytaria-walk-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 856784,
+    "sha256": "607845c16931130c4d6260a992957495baaae389d56f6d099a4fc6abcabd581d",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/3c1faa96-6c6b-4bfc-a697-f4022fa8e22d.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-walk-full-front), key green"
   },
   {
     "path": "references/lillith-challenge-raw.jpg",

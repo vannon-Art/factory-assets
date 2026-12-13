@@ -26,6 +26,32 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lhytaria-challenge-full-front.png",
+    "kind": "cutout",
+    "width": 362,
+    "height": 1148,
+    "canvas": "own",
+    "bytes": 418595,
+    "sha256": "ca7b431bfc3f5088786a902577f3a81f9629853cf97f1a2f73eb2b34c3d3f487",
+    "license": "internal",
+    "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "challenge, key green, coverage 51.35%, soft edge 1011 px, bbox 213,56 354x1140. Chin lifted, palm-forward stop gesture, weight on the back leg. Calm neutral face, mouth closed, front view. Green dominance on the edge stays at 25/255, no fringe; one opaque part, hair and suit clean.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "challenge",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 202159,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lhytaria-close-afraid.png",
     "kind": "cutout",
     "width": 832,
@@ -105,6 +131,32 @@
     },
     "framing": "close",
     "cornerRule": "bleed"
+  },
+  {
+    "path": "cutouts/lhytaria-close-defensive-tq.png",
+    "kind": "cutout",
+    "width": 778,
+    "height": 1230,
+    "canvas": "own",
+    "bytes": 808128,
+    "sha256": "c502fec379e3bb82060adfef0a24e69b7a640495b6e38fbce9f7b7e04ee778b2",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lhytaria close stand defensive three-quarter, key green, coverage 77.05%, soft edge 2852 px, bbox 58,22 774x1226. Head turned three-quarter, brows down, chin tucked, mouth flat: reads guarded, closer to annoyed than afraid, which is what a defensive beat needs. One opaque part, coat and tie clean, hair continuous.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "defensive",
+    "angle": "three-quarter",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 219648,
+      "cornersTransparent": true
+    },
+    "framing": "close"
   },
   {
     "path": "cutouts/lhytaria-close-desk-focused.png",
@@ -378,6 +430,32 @@
     }
   },
   {
+    "path": "cutouts/lhytaria-command-full-front.png",
+    "kind": "cutout",
+    "width": 377,
+    "height": 1167,
+    "canvas": "own",
+    "bytes": 452816,
+    "sha256": "b3bbe529b08ce8b11eeb96e20ef9e041502fb3c6e8ec4cff4d8678709bcc4afb",
+    "license": "internal",
+    "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "command, key green, coverage 48.41%, soft edge 880 px, bbox 239,53 369x1159. One arm extended, index finger pointing at the camera, other hand on the hip, feet planted. Neutral face, mouth closed, front view. Edge clean, no fringe; one opaque part.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "command",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 226955,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lhytaria-edit-focused.png",
     "kind": "cutout",
     "width": 567,
@@ -404,6 +482,32 @@
     "emptyBackground": true
   },
   {
+    "path": "cutouts/lhytaria-guard-full-front.png",
+    "kind": "cutout",
+    "width": 391,
+    "height": 1127,
+    "canvas": "own",
+    "bytes": 427458,
+    "sha256": "2f0d0ad33712b95a8ad943f2c7458f0ea579a481413fcff3d2edbf62a0b8f861",
+    "license": "internal",
+    "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "guard, key green, coverage 46.41%, soft edge 796 px, bbox 219,80 383x1119. Both fists raised in front of the chest, knees bent, feet apart. Neutral face, mouth closed, front view. Edge clean, no fringe; one opaque part.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "guard",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 236143,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lhytaria-hero-heroic.png",
     "kind": "cutout",
     "width": 529,
@@ -426,6 +530,32 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 359537,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lhytaria-lean-full-front.png",
+    "kind": "cutout",
+    "width": 379,
+    "height": 1133,
+    "canvas": "own",
+    "bytes": 391181,
+    "sha256": "a68e867b381beb7efad15325d0c11a26e7310e74db9482d368b9f6a91a70f0e5",
+    "license": "internal",
+    "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lean, key green, coverage 48.04%, soft edge 819 px, bbox 214,66 371x1125. Hip pushed out, ankles crossed, shoulders tilted, arms loose at the sides. Neutral face, mouth closed, front view. Edge clean, no fringe; one opaque part. Reads as a relaxed lean, not pressed against a wall.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "lean",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 223130,
       "cornersTransparent": true
     }
   },
@@ -560,6 +690,32 @@
     }
   },
   {
+    "path": "cutouts/lhytaria-stand-full-three-quarter.png",
+    "kind": "cutout",
+    "width": 340,
+    "height": 1137,
+    "canvas": "own",
+    "bytes": 364304,
+    "sha256": "ef83524f2b866748cdfacab2d58b139147189deb3fbb68b113b8bfe92f18ae60",
+    "license": "internal",
+    "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "stand, key green, coverage 49.56%, soft edge 1047 px, bbox 263,72 332x1129. Body turned about 45 degrees, one hand on the hip, head toward the camera. Neutral face, mouth closed. Edge clean, no fringe; one opaque part.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "three-quarter",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 195000,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lhytaria-stand-neutral.png",
     "kind": "cutout",
     "width": 327,
@@ -608,6 +764,32 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 232551,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/lhytaria-walk-full-front.png",
+    "kind": "cutout",
+    "width": 363,
+    "height": 1151,
+    "canvas": "own",
+    "bytes": 392378,
+    "sha256": "46a2030b921075f68ba9802bdd2d3f3e1619648288c365164df4911d39d5e8a8",
+    "license": "internal",
+    "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
+    "status": "regenerate",
+    "notes": "walk, key green, coverage 48.27%, soft edge 758 px, bbox 234,61 355x1143. Regenerate: the pose reads as a stand, both feet stay together with no stride and no gap between the legs after three shots. Keying is clean, neutral face, mouth closed. Needs a re-shoot with a clear stride.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "walk",
+    "emotion": "neutral",
+    "angle": "front",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 216143,
       "cornersTransparent": true
     }
   },
@@ -1041,6 +1223,32 @@
     }
   },
   {
+    "path": "cutouts/lillith-lean-amused-v2.png",
+    "kind": "cutout",
+    "width": 556,
+    "height": 1215,
+    "canvas": "own",
+    "bytes": 589265,
+    "sha256": "1eb0b5ce4d39358ed0ed88a2ed83f9d8734546b52fef2c52972c2f82e8f1d285",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "lillith full lean amused, key green, coverage 58.48%, soft edge 2322 px, bbox 156,37 548x1211. No wall, no furniture, one opaque part. If the wall had been in the frame it would be in this file, so the prompt fixed the cause. Hand on hip, weight back, closed smile: amused. Costume holds, chain and purple trim.",
+    "hasText": false,
+    "character": "lillith",
+    "pose": "lean",
+    "emotion": "amused",
+    "angle": "three-quarter",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 280461,
+      "cornersTransparent": true
+    },
+    "framing": "full"
+  },
+  {
     "path": "cutouts/lillith-lean-amused.png",
     "kind": "cutout",
     "width": 715,
@@ -1382,33 +1590,6 @@
     }
   },
   {
-    "path": "cutouts/shinon-close-concerned.png",
-    "kind": "cutout",
-    "width": 846,
-    "height": 1190,
-    "bytes": 1052438,
-    "sha256": "492e2b13729003beaaae54c6de59c88073daffa1afb066d83720ce1c33118c5e",
-    "license": "internal",
-    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/shinon-close-concerned.png (copied as-is on 2026-12-10). Cut there from cast/raw/shinon-close-concerned.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
-    "status": "regenerate",
-    "notes": "alpha measured: 363395 fully transparent px, 13456 semi px, min alpha 0, corners 4/4 transparent. Superseded 2026-12-10 by cutouts/shinon-close-concerned-v2.png: this file carries no cornerRule and its alpha comes from an older matte pass; the v2 key keeps the same slot in one opaque part with the bust declared as bleed.",
-    "alpha": {
-      "hasAlpha": true,
-      "transparentPixels": 363395,
-      "translucentPixels": 13456,
-      "cornersTransparent": true
-    },
-    "character": "shinon",
-    "pose": "unknown",
-    "emotion": "concerned",
-    "angle": "unknown",
-    "framing": "close",
-    "gaze": "unknown",
-    "hasText": "unknown",
-    "emptyBackground": true,
-    "supersededBy": "cutouts/shinon-close-concerned-v2.png"
-  },
-  {
     "path": "cutouts/shinon-close-concerned-v2.png",
     "kind": "cutout",
     "width": 832,
@@ -1434,6 +1615,33 @@
     },
     "framing": "close",
     "cornerRule": "bleed"
+  },
+  {
+    "path": "cutouts/shinon-close-concerned.png",
+    "kind": "cutout",
+    "width": 846,
+    "height": 1190,
+    "bytes": 1052438,
+    "sha256": "492e2b13729003beaaae54c6de59c88073daffa1afb066d83720ce1c33118c5e",
+    "license": "internal",
+    "origin": "Webkit-Factory assets/chapter01/v2/cast/cutouts/shinon-close-concerned.png (copied as-is on 2026-12-10). Cut there from cast/raw/shinon-close-concerned.jpg with rembg (u2netp), trimmed, feathered, run through the matte-finish edge pass and padded.",
+    "status": "regenerate",
+    "notes": "alpha measured: 363395 fully transparent px, 13456 semi px, min alpha 0, corners 4/4 transparent. Superseded 2026-12-10 by cutouts/shinon-close-concerned-v2.png: this file carries no cornerRule and its alpha comes from an older matte pass; the v2 key keeps the same slot in one opaque part with the bust declared as bleed.",
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 363395,
+      "translucentPixels": 13456,
+      "cornersTransparent": true
+    },
+    "character": "shinon",
+    "pose": "unknown",
+    "emotion": "concerned",
+    "angle": "unknown",
+    "framing": "close",
+    "gaze": "unknown",
+    "hasText": "unknown",
+    "emptyBackground": true,
+    "supersededBy": "cutouts/shinon-close-concerned-v2.png"
   },
   {
     "path": "cutouts/shinon-close-desk-focused.png",
@@ -2181,6 +2389,33 @@
     "framing": "full"
   },
   {
+    "path": "cutouts/vannon-close-angry-v2.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1230,
+    "canvas": "own",
+    "bytes": 932194,
+    "sha256": "08fc4bfd4c7ad7e7ea60c428263b1935e0555ceb00e18972888248c87291478e",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon close stand angry, key green, coverage 70.27%, soft edge 2559 px, bbox 0,22 832x1226. Brows hard down, amber eyes narrowed, jaw set. Angry is right. The stubble is here too, and the correction matters: cutouts/vannon-close-concerned.png is keep and in use with the same beard, so the beard is this batch of Vannon and not a defect I can single out. My earlier note on vannon-close-angry said no other Vannon file has stubble. That was wrong.",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "angry",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 304237,
+      "cornersTransparent": false
+    },
+    "framing": "close",
+    "cornerRule": "bleed"
+  },
+  {
     "path": "cutouts/vannon-close-angry.png",
     "kind": "cutout",
     "width": 832,
@@ -2689,6 +2924,32 @@
     }
   },
   {
+    "path": "cutouts/vannon-stand-defensive.png",
+    "kind": "cutout",
+    "width": 476,
+    "height": 1201,
+    "canvas": "own",
+    "bytes": 404066,
+    "sha256": "385495e16a198d0fff9d637b59c60a1145d99a1e27f103b11418119b3a5e65f0",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon full stand defensive, key green, coverage 45.33%, soft edge 3467 px, bbox 140,31 468x1193. One palm up at chest height, weight back, chin down. Reads as a refusal. Same beard and headphones as the rest of the batch. Fault: the left hand has a dark smudge where fingers fused, about 25 px wide, visible only at 2x zoom.",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "defensive",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 312560,
+      "cornersTransparent": true
+    },
+    "framing": "full"
+  },
+  {
     "path": "cutouts/vannon-stand-embarrassed.png",
     "kind": "cutout",
     "width": 383,
@@ -2791,6 +3052,32 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
+  },
+  {
+    "path": "cutouts/vannon-walk-focused-v2.png",
+    "kind": "cutout",
+    "width": 380,
+    "height": 1150,
+    "canvas": "own",
+    "bytes": 407805,
+    "sha256": "6af4ffe3f737974c1f13bbf64b716913d088c7a6b583a6e7dc1a9e86be10cf12",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vannon full walk focused, key green, coverage 53.46%, soft edge 3071 px, bbox 238,69 372x1142. Flat short hair as a closed mass: ONE opaque part, no strand piece. The hair fix that the prompt asked for worked, and this is the first Vannon walk that keys cleanly. Mid-stride, hands empty, eyes forward.",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "walk",
+    "emotion": "focused",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 203397,
+      "cornersTransparent": true
+    },
+    "framing": "full"
   },
   {
     "path": "cutouts/vannon-walk-focused.png",
@@ -2927,6 +3214,33 @@
     }
   },
   {
+    "path": "cutouts/vex-close-defensive-tq.png",
+    "kind": "cutout",
+    "width": 832,
+    "height": 1171,
+    "canvas": "own",
+    "bytes": 789365,
+    "sha256": "136637701f19bc757617c0e57b2538dbd9a55afe5476929d3341835d5e635da1",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vex close stand defensive, key green, coverage 66.19%, soft edge 1707 px, bbox 0,81 832x1167. Three-quarter head turn, palm up toward the viewer, half smile. The hand says hold off; the mouth says he is not worried. Reads dismissive more than scared, which fits a defensive beat but not a panicked one.",
+    "hasText": false,
+    "character": "vex",
+    "pose": "stand",
+    "emotion": "defensive",
+    "angle": "three-quarter",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 329442,
+      "cornersTransparent": false
+    },
+    "framing": "close",
+    "cornerRule": "bleed"
+  },
+  {
     "path": "cutouts/vex-close-defensive.png",
     "kind": "cutout",
     "width": 832,
@@ -3033,6 +3347,32 @@
       "transparentPixels": 332200,
       "cornersTransparent": false
     }
+  },
+  {
+    "path": "cutouts/vex-command-challenged.png",
+    "kind": "cutout",
+    "width": 511,
+    "height": 1194,
+    "canvas": "own",
+    "bytes": 432150,
+    "sha256": "db218eced8a355ffacb7260d01dae46aec9bf8f92a0a842d33561b58ec8c8b25",
+    "license": "internal",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
+    "status": "keep",
+    "notes": "vex full command challenged, key green, coverage 53.98%, soft edge 2385 px, bbox 125,42 503x1186. Arm out, finger pointing at the viewer, smirk, brows level. Reads commanding and challenged at once. Outfit lock holds: grey coat with red piping, red shirt, belt. Fault: his other hand is a dark blob with no finger separation.",
+    "hasText": false,
+    "character": "vex",
+    "pose": "command",
+    "emotion": "challenged",
+    "angle": "front",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 280803,
+      "cornersTransparent": true
+    },
+    "framing": "full"
   },
   {
     "path": "cutouts/vex-stand-cold-v2.png",
@@ -7990,189 +8330,5 @@
     "gaze": "unknown",
     "hasText": "unknown",
     "emptyBackground": true
-  },
-  {
-    "path": "cutouts/vannon-close-angry-v2.png",
-    "kind": "cutout",
-    "width": 832,
-    "height": 1230,
-    "canvas": "own",
-    "bytes": 932194,
-    "sha256": "08fc4bfd4c7ad7e7ea60c428263b1935e0555ceb00e18972888248c87291478e",
-    "license": "internal",
-    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
-    "notes": "vannon close stand angry, key green, coverage 70.27%, soft edge 2559 px, bbox 0,22 832x1226. Brows hard down, amber eyes narrowed, jaw set. Angry is right. The stubble is here too, and the correction matters: cutouts/vannon-close-concerned.png is keep and in use with the same beard, so the beard is this batch of Vannon and not a defect I can single out. My earlier note on vannon-close-angry said no other Vannon file has stubble. That was wrong.",
-    "hasText": false,
-    "character": "vannon",
-    "pose": "stand",
-    "emotion": "angry",
-    "angle": "front",
-    "gaze": "camera",
-    "emptyBackground": true,
-    "alpha": {
-      "hasAlpha": true,
-      "transparentPixels": 304237,
-      "cornersTransparent": false
-    },
-    "framing": "close",
-    "cornerRule": "bleed"
-  },
-  {
-    "path": "cutouts/vannon-stand-defensive.png",
-    "kind": "cutout",
-    "width": 476,
-    "height": 1201,
-    "canvas": "own",
-    "bytes": 404066,
-    "sha256": "385495e16a198d0fff9d637b59c60a1145d99a1e27f103b11418119b3a5e65f0",
-    "license": "internal",
-    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
-    "notes": "vannon full stand defensive, key green, coverage 45.33%, soft edge 3467 px, bbox 140,31 468x1193. One palm up at chest height, weight back, chin down. Reads as a refusal. Same beard and headphones as the rest of the batch. Fault: the left hand has a dark smudge where fingers fused, about 25 px wide, visible only at 2x zoom.",
-    "hasText": false,
-    "character": "vannon",
-    "pose": "stand",
-    "emotion": "defensive",
-    "angle": "front",
-    "gaze": "camera",
-    "emptyBackground": true,
-    "alpha": {
-      "hasAlpha": true,
-      "transparentPixels": 312560,
-      "cornersTransparent": true
-    },
-    "framing": "full"
-  },
-  {
-    "path": "cutouts/vannon-walk-focused-v2.png",
-    "kind": "cutout",
-    "width": 380,
-    "height": 1150,
-    "canvas": "own",
-    "bytes": 407805,
-    "sha256": "6af4ffe3f737974c1f13bbf64b716913d088c7a6b583a6e7dc1a9e86be10cf12",
-    "license": "internal",
-    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
-    "notes": "vannon full walk focused, key green, coverage 53.46%, soft edge 3071 px, bbox 238,69 372x1142. Flat short hair as a closed mass: ONE opaque part, no strand piece. The hair fix that the prompt asked for worked, and this is the first Vannon walk that keys cleanly. Mid-stride, hands empty, eyes forward.",
-    "hasText": false,
-    "character": "vannon",
-    "pose": "walk",
-    "emotion": "focused",
-    "angle": "front",
-    "gaze": "camera",
-    "emptyBackground": true,
-    "alpha": {
-      "hasAlpha": true,
-      "transparentPixels": 203397,
-      "cornersTransparent": true
-    },
-    "framing": "full"
-  },
-  {
-    "path": "cutouts/vex-command-challenged.png",
-    "kind": "cutout",
-    "width": 511,
-    "height": 1194,
-    "canvas": "own",
-    "bytes": 432150,
-    "sha256": "db218eced8a355ffacb7260d01dae46aec9bf8f92a0a842d33561b58ec8c8b25",
-    "license": "internal",
-    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
-    "notes": "vex full command challenged, key green, coverage 53.98%, soft edge 2385 px, bbox 125,42 503x1186. Arm out, finger pointing at the viewer, smirk, brows level. Reads commanding and challenged at once. Outfit lock holds: grey coat with red piping, red shirt, belt. Fault: his other hand is a dark blob with no finger separation.",
-    "hasText": false,
-    "character": "vex",
-    "pose": "command",
-    "emotion": "challenged",
-    "angle": "front",
-    "gaze": "camera",
-    "emptyBackground": true,
-    "alpha": {
-      "hasAlpha": true,
-      "transparentPixels": 280803,
-      "cornersTransparent": true
-    },
-    "framing": "full"
-  },
-  {
-    "path": "cutouts/vex-close-defensive-tq.png",
-    "kind": "cutout",
-    "width": 832,
-    "height": 1171,
-    "canvas": "own",
-    "bytes": 789365,
-    "sha256": "136637701f19bc757617c0e57b2538dbd9a55afe5476929d3341835d5e635da1",
-    "license": "internal",
-    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
-    "notes": "vex close stand defensive, key green, coverage 66.19%, soft edge 1707 px, bbox 0,81 832x1167. Three-quarter head turn, palm up toward the viewer, half smile. The hand says hold off; the mouth says he is not worried. Reads dismissive more than scared, which fits a defensive beat but not a panicked one.",
-    "hasText": false,
-    "character": "vex",
-    "pose": "stand",
-    "emotion": "defensive",
-    "angle": "three-quarter",
-    "gaze": "camera",
-    "emptyBackground": true,
-    "alpha": {
-      "hasAlpha": true,
-      "transparentPixels": 329442,
-      "cornersTransparent": false
-    },
-    "framing": "close",
-    "cornerRule": "bleed"
-  },
-  {
-    "path": "cutouts/lillith-lean-amused-v2.png",
-    "kind": "cutout",
-    "width": 556,
-    "height": 1215,
-    "canvas": "own",
-    "bytes": 589265,
-    "sha256": "1eb0b5ce4d39358ed0ed88a2ed83f9d8734546b52fef2c52972c2f82e8f1d285",
-    "license": "internal",
-    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
-    "notes": "lillith full lean amused, key green, coverage 58.48%, soft edge 2322 px, bbox 156,37 548x1211. No wall, no furniture, one opaque part. If the wall had been in the frame it would be in this file, so the prompt fixed the cause. Hand on hip, weight back, closed smile: amused. Costume holds, chain and purple trim.",
-    "hasText": false,
-    "character": "lillith",
-    "pose": "lean",
-    "emotion": "amused",
-    "angle": "three-quarter",
-    "gaze": "camera",
-    "emptyBackground": true,
-    "alpha": {
-      "hasAlpha": true,
-      "transparentPixels": 280461,
-      "cornersTransparent": true
-    },
-    "framing": "full"
-  },
-  {
-    "path": "cutouts/lhytaria-close-defensive-tq.png",
-    "kind": "cutout",
-    "width": 778,
-    "height": 1230,
-    "canvas": "own",
-    "bytes": 808128,
-    "sha256": "c502fec379e3bb82060adfef0a24e69b7a640495b6e38fbce9f7b7e04ee778b2",
-    "license": "internal",
-    "origin": "Freebuff image model, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
-    "notes": "lhytaria close stand defensive three-quarter, key green, coverage 77.05%, soft edge 2852 px, bbox 58,22 774x1226. Head turned three-quarter, brows down, chin tucked, mouth flat: reads guarded, closer to annoyed than afraid, which is what a defensive beat needs. One opaque part, coat and tie clean, hair continuous.",
-    "hasText": false,
-    "character": "lhytaria",
-    "pose": "stand",
-    "emotion": "defensive",
-    "angle": "three-quarter",
-    "gaze": "camera",
-    "emptyBackground": true,
-    "alpha": {
-      "hasAlpha": true,
-      "transparentPixels": 219648,
-      "cornersTransparent": true
-    },
-    "framing": "close"
   }
 ]
