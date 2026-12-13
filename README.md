@@ -44,7 +44,7 @@ The family standard is measured, never chosen: it is the most common `width x he
 
 ## backgrounds
 
-45 file(s) in `backgrounds/`. Declared canvases: `832x1248`, `832x624`, `880x1184`.
+51 file(s) in `backgrounds/`. Declared canvases: `832x1248`, `832x624`, `880x1184`.
 
 | Image | Path | Kind | Size | Status |
 | --- | --- | --- | --- | --- |
@@ -56,6 +56,12 @@ The family standard is measured, never chosen: it is the most common `width x he
 | <img src="backgrounds/backstreet-rain-night-right.jpg" width="240"> | `backgrounds/backstreet-rain-night-right.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/city-street-night-legacy.jpg" width="240"> | `backgrounds/city-street-night-legacy.jpg` | background | 880x1184 | keep |
 | <img src="backgrounds/city-street-night.jpg" width="240"> | `backgrounds/city-street-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-clear-night.jpg" width="240"> | `backgrounds/ext-backstreet-clear-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-dawn.jpg" width="240"> | `backgrounds/ext-backstreet-dawn.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-day.jpg" width="240"> | `backgrounds/ext-backstreet-day.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-fog.jpg" width="240"> | `backgrounds/ext-backstreet-fog.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-rain-night.jpg" width="240"> | `backgrounds/ext-backstreet-rain-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-rain.jpg" width="240"> | `backgrounds/ext-backstreet-rain.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/ext-backstreet-steel-door-clear-night.jpg" width="240"> | `backgrounds/ext-backstreet-steel-door-clear-night.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/ext-backstreet-steel-door-dawn.jpg" width="240"> | `backgrounds/ext-backstreet-steel-door-dawn.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/ext-backstreet-steel-door-day.jpg" width="240"> | `backgrounds/ext-backstreet-steel-door-day.jpg` | background | 832x1248 | keep |

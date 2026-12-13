@@ -9,6 +9,36 @@
       "plate": "backgrounds/backstreet-rain-night-front.jpg",
       "verdict": "master",
       "why": "Named by the location lock, origin of every state, most detail."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-dawn.jpg",
+      "verdict": "keep",
+      "why": "assets:weather-edit of the master; the facade panels are the master's pixels, the light comes from ext-backstreet-steel-door-dawn."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-day.jpg",
+      "verdict": "keep",
+      "why": "assets:weather-edit of the master; the facade panels are the master's pixels, the light comes from ext-backstreet-steel-door-day."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-clear-night.jpg",
+      "verdict": "keep",
+      "why": "assets:weather-edit of the master; the facade panels are the master's pixels, the light comes from ext-backstreet-steel-door-clear-night."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-rain.jpg",
+      "verdict": "keep",
+      "why": "assets:weather-edit of the master; the facade panels are the master's pixels, the light comes from ext-backstreet-steel-door-rain."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-rain-night.jpg",
+      "verdict": "keep",
+      "why": "assets:weather-edit of the master; the facade panels are the master's pixels, the light comes from ext-backstreet-steel-door-rain-night."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-fog.jpg",
+      "verdict": "keep",
+      "why": "assets:weather-edit of the master; the facade panels are the master's pixels, the light comes from ext-backstreet-steel-door-fog."
     }
   ],
   "panels": [
@@ -16,9 +46,9 @@
       "name": "window and awning",
       "rect": [
         10,
-        370,
-        300,
-        450
+        395,
+        285,
+        300
       ]
     },
     {
@@ -26,7 +56,7 @@
       "rect": [
         495,
         470,
-        210,
+        215,
         320
       ]
     },
@@ -40,7 +70,7 @@
       ]
     },
     {
-      "name": "shop front and shutter",
+      "name": "shop front",
       "rect": [
         610,
         590,
@@ -49,5 +79,6 @@
       ]
     }
   ],
-  "facade": "barred-window"
+  "facade": "barred-window",
+  "skyline": 874
 }

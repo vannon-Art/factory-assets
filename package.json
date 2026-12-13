@@ -10,6 +10,7 @@
     "assets:manifest": "node scripts/build-manifest.mjs",
     "assets:check": "node scripts/check.mjs && node scripts/master-check.mjs",
     "assets:master-check": "node scripts/master-check.mjs",
+    "assets:weather-edit": "node scripts/weather-edit.mjs",
     "assets:gallery": "node scripts/gallery.mjs",
     "assets:cast": "node scripts/cast.mjs",
     "assets:entry": "node scripts/new-entry.mjs",
