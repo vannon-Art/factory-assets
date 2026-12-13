@@ -6005,6 +6005,54 @@
       "supersededBy": null
     },
     {
+      "path": "cutouts/vannon-desk-full-focused-front.png",
+      "family": "cutouts",
+      "character": "vannon",
+      "pose": "desk",
+      "framing": "full",
+      "emotion": "focused",
+      "angle": "front",
+      "bytes": 763194,
+      "sha256": "1de2b634873e788511ba275e5005a85eeaaaca53a00ee76af88b7372869d37c0",
+      "width": 581,
+      "height": 1117,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "cutouts/vannon-desk-full-neutral-front.png",
+      "family": "cutouts",
+      "character": "vannon",
+      "pose": "desk",
+      "framing": "full",
+      "emotion": "neutral",
+      "angle": "front",
+      "bytes": 681279,
+      "sha256": "5ae232b2e0d44d3def345a7754798d5a102b175d00116c45c8d5d902255455db",
+      "width": 506,
+      "height": 1153,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "cutouts/vannon-desk-full-wary-front.png",
+      "family": "cutouts",
+      "character": "vannon",
+      "pose": "desk",
+      "framing": "full",
+      "emotion": "wary",
+      "angle": "front",
+      "bytes": 687411,
+      "sha256": "dc7883ac91807f61fcdb83d38cc9b19332b75408b28093d1e895c2e1b13596f8",
+      "width": 574,
+      "height": 1112,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
       "path": "cutouts/vannon-desk-guarded.png",
       "family": "cutouts",
       "character": "vannon",
@@ -6064,6 +6112,54 @@
       "sha256": "72ce4417f689a7ecaa9910aa1e74ce906e1a1cc80ba9c1def304443fbb585079",
       "width": 688,
       "height": 1170,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "cutouts/vannon-lean-full-focused-front.png",
+      "family": "cutouts",
+      "character": "vannon",
+      "pose": "lean",
+      "framing": "full",
+      "emotion": "focused",
+      "angle": "front",
+      "bytes": 586040,
+      "sha256": "7129e510c6afd2e5dc0dbd5c652d53d7ac8c80d78ee27f0301e81a7bf336052e",
+      "width": 381,
+      "height": 1186,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "cutouts/vannon-lean-full-neutral-front.png",
+      "family": "cutouts",
+      "character": "vannon",
+      "pose": "lean",
+      "framing": "full",
+      "emotion": "neutral",
+      "angle": "front",
+      "bytes": 474196,
+      "sha256": "c03f993e7694b72c9146cebf430d14ab9a5dc6a006934c7812070d432fb831d5",
+      "width": 375,
+      "height": 1152,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "cutouts/vannon-lean-full-wary-front.png",
+      "family": "cutouts",
+      "character": "vannon",
+      "pose": "lean",
+      "framing": "full",
+      "emotion": "wary",
+      "angle": "front",
+      "bytes": 557578,
+      "sha256": "d4456424d6d050c2e3079eec42dc20bb24d75712cccc17a2f77b981e9c9a7029",
+      "width": 371,
+      "height": 1190,
       "hasAlpha": true,
       "status": "keep",
       "supersededBy": null
@@ -6197,6 +6293,22 @@
       "supersededBy": null
     },
     {
+      "path": "cutouts/vannon-stand-full-focused-front.png",
+      "family": "cutouts",
+      "character": "vannon",
+      "pose": "stand",
+      "framing": "full",
+      "emotion": "focused",
+      "angle": "front",
+      "bytes": 555450,
+      "sha256": "4372f5a3e6ce5a9ff069050727746bbc139d770867841dc2872b1dad9d7ce3bd",
+      "width": 397,
+      "height": 1176,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
       "path": "cutouts/vannon-stand-full-neutral-three-quarter.png",
       "family": "cutouts",
       "character": "vannon",
@@ -6208,6 +6320,22 @@
       "sha256": "75af8b50d7c25acf323e3cdd30e15b661d4cdee03e3eee970fd0018c0e3f3e64",
       "width": 296,
       "height": 1205,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "cutouts/vannon-stand-full-wary-front.png",
+      "family": "cutouts",
+      "character": "vannon",
+      "pose": "stand",
+      "framing": "full",
+      "emotion": "wary",
+      "angle": "front",
+      "bytes": 511453,
+      "sha256": "fe8ade8c5cb06dd757c6506901a5cf27b227278bdfd5d9e1f58f68bc3601cc84",
+      "width": 381,
+      "height": 1153,
       "hasAlpha": true,
       "status": "keep",
       "supersededBy": null
@@ -6481,8 +6609,8 @@
       "width": 551,
       "height": 1175,
       "hasAlpha": true,
-      "status": "regenerate",
-      "supersededBy": null
+      "status": "superseded",
+      "supersededBy": "cutouts/vex-stand-neutral.png"
     },
     {
       "path": "cutouts/vex-stand-cold-v2.png",
@@ -6561,8 +6689,8 @@
       "width": 392,
       "height": 1175,
       "hasAlpha": true,
-      "status": "superseded",
-      "supersededBy": "cutouts/vex-command-full-neutral-front.png"
+      "status": "keep",
+      "supersededBy": null
     },
     {
       "path": "cutouts/vex-walk-challenged.png",
@@ -16575,7 +16703,6 @@
     "vannon-desk-full-embarrassed-profile",
     "vannon-desk-full-embarrassed-three-quarter",
     "vannon-desk-full-focused-back",
-    "vannon-desk-full-focused-front",
     "vannon-desk-full-focused-profile",
     "vannon-desk-full-focused-three-quarter",
     "vannon-desk-full-heroic-back",
@@ -16583,7 +16710,6 @@
     "vannon-desk-full-heroic-profile",
     "vannon-desk-full-heroic-three-quarter",
     "vannon-desk-full-neutral-back",
-    "vannon-desk-full-neutral-front",
     "vannon-desk-full-neutral-profile",
     "vannon-desk-full-neutral-three-quarter",
     "vannon-desk-full-shocked-back",
@@ -16595,7 +16721,6 @@
     "vannon-desk-full-skeptical-profile",
     "vannon-desk-full-skeptical-three-quarter",
     "vannon-desk-full-wary-back",
-    "vannon-desk-full-wary-front",
     "vannon-desk-full-wary-profile",
     "vannon-desk-full-wary-three-quarter",
     "vannon-guard-close-afraid-back",
@@ -16883,7 +17008,6 @@
     "vannon-lean-full-embarrassed-profile",
     "vannon-lean-full-embarrassed-three-quarter",
     "vannon-lean-full-focused-back",
-    "vannon-lean-full-focused-front",
     "vannon-lean-full-focused-profile",
     "vannon-lean-full-focused-three-quarter",
     "vannon-lean-full-heroic-back",
@@ -16891,7 +17015,6 @@
     "vannon-lean-full-heroic-profile",
     "vannon-lean-full-heroic-three-quarter",
     "vannon-lean-full-neutral-back",
-    "vannon-lean-full-neutral-front",
     "vannon-lean-full-neutral-profile",
     "vannon-lean-full-neutral-three-quarter",
     "vannon-lean-full-shocked-back",
@@ -16903,7 +17026,6 @@
     "vannon-lean-full-skeptical-profile",
     "vannon-lean-full-skeptical-three-quarter",
     "vannon-lean-full-wary-back",
-    "vannon-lean-full-wary-front",
     "vannon-lean-full-wary-profile",
     "vannon-lean-full-wary-three-quarter",
     "vannon-sit-close-afraid-back",
@@ -17076,7 +17198,6 @@
     "vannon-stand-full-embarrassed-profile",
     "vannon-stand-full-embarrassed-three-quarter",
     "vannon-stand-full-focused-back",
-    "vannon-stand-full-focused-front",
     "vannon-stand-full-focused-profile",
     "vannon-stand-full-focused-three-quarter",
     "vannon-stand-full-heroic-back",
@@ -17093,7 +17214,6 @@
     "vannon-stand-full-skeptical-profile",
     "vannon-stand-full-skeptical-three-quarter",
     "vannon-stand-full-wary-back",
-    "vannon-stand-full-wary-front",
     "vannon-stand-full-wary-profile",
     "vannon-stand-full-wary-three-quarter",
     "vannon-walk-close-afraid-back",
@@ -18409,9 +18529,9 @@
           "cutouts/vex-command-full-neutral-front.png",
           "cutouts/vex-stand-neutral.png"
         ],
-        "winner": "cutouts/vex-command-full-neutral-front.png",
+        "winner": "cutouts/vex-stand-neutral.png",
         "superseded": [
-          "cutouts/vex-stand-neutral.png"
+          "cutouts/vex-command-full-neutral-front.png"
         ]
       },
       {
@@ -18428,10 +18548,10 @@
     ]
   },
   "counts": {
-    "files": 754,
+    "files": 762,
     "byFamily": {
       "backgrounds": 51,
-      "cutouts": 358,
+      "cutouts": 366,
       "extras": 8,
       "fonts": 8,
       "fx": 16,
@@ -18441,16 +18561,16 @@
       "references": 170
     },
     "byStatus": {
-      "keep": 453,
-      "regenerate": 18,
+      "keep": 462,
+      "regenerate": 17,
       "drop": 138,
       "superseded": 18,
       "prototype": 127
     },
     "slots": {
       "required": 6240,
-      "filled": 135,
-      "gaps": 6105,
+      "filled": 143,
+      "gaps": 6097,
       "withUnknownAngle": 5,
       "groupsWithMoreThanOneFile": 18,
       "filesSuperseded": 18

@@ -12,7 +12,7 @@
       "name": "cutouts",
       "kind": "cutout",
       "file": "index/cutouts.json",
-      "count": 358
+      "count": 366
     },
     {
       "name": "extras",
@@ -4208,6 +4208,84 @@
       }
     },
     {
+      "path": "cutouts/vannon-desk-full-focused-front.png",
+      "kind": "cutout",
+      "width": 581,
+      "height": 1117,
+      "canvas": "own",
+      "bytes": 763194,
+      "sha256": "1de2b634873e788511ba275e5005a85eeaaaca53a00ee76af88b7372869d37c0",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "vannon desk full focused front, key green, coverage 53.07%, soft edge 719 px, bbox 129,65 573x1109. Seated in mid-air at desk height, hands on his own knees, no bar and no furniture in the file. All four margins 4 px, four corners transparent. Brows drawn, eyes intent: reads focused. Third attempt in this slot; the two before carried a stool and then a horizontal bar, both rejected.",
+      "hasText": false,
+      "character": "vannon",
+      "pose": "desk",
+      "emotion": "focused",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 304569,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/vannon-desk-full-neutral-front.png",
+      "kind": "cutout",
+      "width": 506,
+      "height": 1153,
+      "canvas": "own",
+      "bytes": 681279,
+      "sha256": "5ae232b2e0d44d3def345a7754798d5a102b175d00116c45c8d5d902255455db",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "vannon desk full neutral front, key green, coverage 51.73%, soft edge 860 px, bbox 162,54 498x1145. Seated in mid-air at desk height: thighs horizontal, both feet on the ground, hands forward. No chair, no stool, no desk in the file. All four margins 4 px, four corners transparent. Face calm: reads neutral. Hood is up here, the standing slots have it down.",
+      "hasText": false,
+      "character": "vannon",
+      "pose": "desk",
+      "emotion": "neutral",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 281637,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/vannon-desk-full-wary-front.png",
+      "kind": "cutout",
+      "width": 574,
+      "height": 1112,
+      "canvas": "own",
+      "bytes": 687411,
+      "sha256": "dc7883ac91807f61fcdb83d38cc9b19332b75408b28093d1e895c2e1b13596f8",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "vannon desk full wary front, key green, coverage 50.16%, soft edge 903 px, bbox 133,70 566x1104. Seated in mid-air at desk height, both feet on the ground, hands forward, no furniture in the file. All four margins 4 px, four corners transparent. Head lowered, eyes narrowed: reads wary. Hood up.",
+      "hasText": false,
+      "character": "vannon",
+      "pose": "desk",
+      "emotion": "wary",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 318110,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/vannon-desk-guarded.png",
       "kind": "cutout",
       "width": 588,
@@ -4310,6 +4388,84 @@
         "hasAlpha": true,
         "transparentPixels": 249666,
         "cornersTransparent": false
+      }
+    },
+    {
+      "path": "cutouts/vannon-lean-full-focused-front.png",
+      "kind": "cutout",
+      "width": 381,
+      "height": 1186,
+      "canvas": "own",
+      "bytes": 586040,
+      "sha256": "7129e510c6afd2e5dc0dbd5c652d53d7ac8c80d78ee27f0301e81a7bf336052e",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "vannon lean full focused front, key green, coverage 57.19%, soft edge 1288 px, bbox 231,47 373x1178. Weight on one leg, hip shifted, no wall in the file. All four margins 4 px, four corners transparent. Eyes intent, brows drawn: reads focused.",
+      "hasText": false,
+      "character": "vannon",
+      "pose": "lean",
+      "emotion": "focused",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 193435,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/vannon-lean-full-neutral-front.png",
+      "kind": "cutout",
+      "width": 375,
+      "height": 1152,
+      "canvas": "own",
+      "bytes": 474196,
+      "sha256": "c03f993e7694b72c9146cebf430d14ab9a5dc6a006934c7812070d432fb831d5",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "vannon lean full neutral front, key green, coverage 56.13%, soft edge 1126 px, bbox 229,63 367x1144. Standing with the weight on one leg and the hip shifted: the lean reads from the hips, no wall in the file. All four margins 4 px, four corners transparent. Face calm: reads neutral.",
+      "hasText": false,
+      "character": "vannon",
+      "pose": "lean",
+      "emotion": "neutral",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 189504,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/vannon-lean-full-wary-front.png",
+      "kind": "cutout",
+      "width": 371,
+      "height": 1190,
+      "canvas": "own",
+      "bytes": 557578,
+      "sha256": "d4456424d6d050c2e3079eec42dc20bb24d75712cccc17a2f77b981e9c9a7029",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "vannon lean full wary front, key green, coverage 57.41%, soft edge 1563 px, bbox 236,38 363x1182. Weight on one leg, hip shifted, no wall in the file. All four margins 4 px, four corners transparent. Narrowed eyes, mouth set: reads wary.",
+      "hasText": false,
+      "character": "vannon",
+      "pose": "lean",
+      "emotion": "wary",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 188010,
+        "cornersTransparent": true
       }
     },
     {
@@ -4524,6 +4680,32 @@
       }
     },
     {
+      "path": "cutouts/vannon-stand-full-focused-front.png",
+      "kind": "cutout",
+      "width": 397,
+      "height": 1176,
+      "canvas": "own",
+      "bytes": 555450,
+      "sha256": "4372f5a3e6ce5a9ff069050727746bbc139d770867841dc2872b1dad9d7ce3bd",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "vannon stand full focused front, key green, coverage 57.22%, soft edge 1055 px, bbox 220,46 389x1168. Head to toe, boots inside the frame, empty hands at the sides, all four margins 4 px, four corners transparent. Eyes straight ahead, brows drawn: reads focused. Jacket and boots follow locks/characters.json vannon; pocket layout differs from the earlier renders.",
+      "hasText": false,
+      "character": "vannon",
+      "pose": "stand",
+      "emotion": "focused",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 199717,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/vannon-stand-full-neutral-three-quarter.png",
       "kind": "cutout",
       "width": 296,
@@ -4546,6 +4728,32 @@
       "alpha": {
         "hasAlpha": true,
         "transparentPixels": 137867,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/vannon-stand-full-wary-front.png",
+      "kind": "cutout",
+      "width": 381,
+      "height": 1153,
+      "canvas": "own",
+      "bytes": 511453,
+      "sha256": "fe8ade8c5cb06dd757c6506901a5cf27b227278bdfd5d9e1f58f68bc3601cc84",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "vannon stand full wary front, key green, coverage 55.78%, soft edge 1067 px, bbox 225,53 373x1145. Head to toe, boots inside the frame, empty hands at the sides, all four margins 4 px, four corners transparent. Pose and expression read from the picture: standing, facing the camera, brows down, mouth set. Jacket and boots follow locks/characters.json vannon; the chest-pocket layout differs from the earlier vannon renders because this is an independent generation.",
+      "hasText": false,
+      "character": "vannon",
+      "pose": "stand",
+      "emotion": "wary",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 194276,
         "cornersTransparent": true
       }
     },
