@@ -58,6 +58,14 @@ export const DESPILL_FROM = KEYS.green.despillFrom;
 
 export const MARGIN = 4;
 
+// A detached alpha component smaller than this is noise, not drawing. The keyer
+// found 1-px specks on the frame edge of two full-body raws (alpha 7, 18 and 62):
+// too faint to see, but enough for the content box to grow to the whole canvas,
+// after which the corner test fails two corners. A real detail (a strand, a
+// highlight, a chain link) is attached to the figure and never this small, so one
+// floor in one place replaces a per-file fix.
+export const MIN_COMPONENT = 8;
+
 // The canon cast: same keyer, target cutouts/. The inventory is the part of the
 // shot that can be checked by looking: one figure, whole body, facing the
 // camera, no lettering, figure on the backdrop edges. Emotion and gaze differ per
@@ -790,7 +798,41 @@ export function alphaFor(score) {
 }
 
 // RGBA pixels in, keyed RGBA pixels out, plus the content box before the margin.
-export function keyPixels(input, width, height, { margin = MARGIN, key = CHROMA } = {}) {
+// Zeroes every alpha component smaller than `min`. Returns the pixel count.
+// Four-way connectivity: a diagonal neighbour is not enough to keep a speck.
+function dropSpecks(out, width, height, min) {
+  if (min <= 1) return 0;
+  const seen = new Uint8Array(width * height);
+  const stack = new Int32Array(width * height);
+  let removed = 0;
+  for (let start = 0; start < width * height; start += 1) {
+    if (seen[start] || out[start * 4 + 3] === 0) continue;
+    let top = 0;
+    stack[top++] = start;
+    seen[start] = 1;
+    const members = [];
+    while (top > 0) {
+      const p = stack[--top];
+      members.push(p);
+      const x = p % width;
+      if (x > 0 && !seen[p - 1] && out[(p - 1) * 4 + 3] > 0) { seen[p - 1] = 1; stack[top++] = p - 1; }
+      if (x < width - 1 && !seen[p + 1] && out[(p + 1) * 4 + 3] > 0) { seen[p + 1] = 1; stack[top++] = p + 1; }
+      if (p >= width && !seen[p - width] && out[(p - width) * 4 + 3] > 0) { seen[p - width] = 1; stack[top++] = p - width; }
+      if (p < width * (height - 1) && !seen[p + width] && out[(p + width) * 4 + 3] > 0) { seen[p + width] = 1; stack[top++] = p + width; }
+    }
+    if (members.length >= min) continue;
+    for (const p of members) {
+      out[p * 4] = 0;
+      out[p * 4 + 1] = 0;
+      out[p * 4 + 2] = 0;
+      out[p * 4 + 3] = 0;
+      removed += 1;
+    }
+  }
+  return removed;
+}
+
+export function keyPixels(input, width, height, { margin = MARGIN, key = CHROMA, minComponent = MIN_COMPONENT } = {}) {
   const out = new Uint8ClampedArray(input.length);
   let minX = width;
   let minY = height;
@@ -840,10 +882,6 @@ export function keyPixels(input, width, height, { margin = MARGIN, key = CHROMA 
             if (green > cap) green = cap;
           }
         }
-        if (x < minX) minX = x;
-        if (y < minY) minY = y;
-        if (x > maxX) maxX = x;
-        if (y > maxY) maxY = y;
       }
       out[i] = red;
       out[i + 1] = green;
@@ -852,7 +890,22 @@ export function keyPixels(input, width, height, { margin = MARGIN, key = CHROMA 
     }
   }
 
-  if (maxX < 0) return { pixels: out, width, height, empty: true, softEdge: 0, box: null };
+  // Drop the specks before the content box is measured.
+  const removed = dropSpecks(out, width, height, minComponent);
+
+  // The content box is measured on the cleaned alpha, so one noise pixel on the
+  // frame edge cannot grow the crop to the whole canvas and paint a corner.
+  for (let y = 0; y < height; y += 1) {
+    for (let x = 0; x < width; x += 1) {
+      if (out[(y * width + x) * 4 + 3] === 0) continue;
+      if (x < minX) minX = x;
+      if (y < minY) minY = y;
+      if (x > maxX) maxX = x;
+      if (y > maxY) maxY = y;
+    }
+  }
+
+  if (maxX < 0) return { pixels: out, width, height, empty: true, softEdge: 0, box: null, removed };
 
   const crop = {
     x: Math.max(0, minX - margin),
@@ -883,6 +936,7 @@ export function keyPixels(input, width, height, { margin = MARGIN, key = CHROMA 
     height: crop.height,
     empty: false,
     softEdge: soft,
+    removed,
     box: { x: minX, y: minY, width: maxX - minX + 1, height: maxY - minY + 1 },
     crop,
     coverage: (open / (crop.width * crop.height)) * 100,

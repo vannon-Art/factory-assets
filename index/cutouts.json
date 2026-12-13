@@ -743,6 +743,32 @@
     }
   },
   {
+    "path": "cutouts/lhytaria-stand-full-neutral-three-quarter.png",
+    "kind": "cutout",
+    "width": 295,
+    "height": 1202,
+    "canvas": "own",
+    "bytes": 441687,
+    "sha256": "a9e1a5281b23da39522fd48dfad063f767253ac9aed24a1731a33170da5bad3b",
+    "license": "CC-BY-4.0",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/lhytaria-stand-full-neutral-three-quarter.png",
+    "status": "keep",
+    "notes": "lhytaria stand full neutral three-quarter, key green, coverage 60.67%, soft edge 1837 px, bbox 273,29 287x1194. Full body, gloves, silver clasps, violet highlights, hands empty and not deformed. The component floor removed 16 noise pixels (one 1-px speck, alpha 18); tight crop, four transparent corners.",
+    "hasText": false,
+    "character": "lhytaria",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "three-quarter",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 139459,
+      "cornersTransparent": true
+    }
+  },
+  {
     "path": "cutouts/lhytaria-stand-full-profile.png",
     "kind": "cutout",
     "width": 239,
@@ -778,8 +804,8 @@
     "sha256": "ef83524f2b866748cdfacab2d58b139147189deb3fbb68b113b8bfe92f18ae60",
     "license": "CC-BY-4.0",
     "origin": "Freebuff image model, 832x1248 PNG, chroma green keyed by scripts/key.mjs",
-    "status": "keep",
-    "notes": "stand, key green, coverage 49.56%, soft edge 1047 px, bbox 263,72 332x1129. Body turned about 45 degrees, one hand on the hip, head toward the camera. Neutral face, mouth closed. Edge clean, no fringe; one opaque part.",
+    "status": "superseded",
+    "notes": "stand, key green, coverage 49.56%, soft edge 1047 px, bbox 263,72 332x1129. Body turned about 45 degrees, one hand on the hip, head toward the camera. Neutral face, mouth closed. Edge clean, no fringe; one opaque part. Superseded 2026-12-13 by the wave-1 three-quarter: same slot, newer generation, 1202 px tall against 1137.",
     "hasText": false,
     "character": "lhytaria",
     "pose": "stand",
@@ -792,7 +818,8 @@
       "hasAlpha": true,
       "transparentPixels": 195000,
       "cornersTransparent": true
-    }
+    },
+    "supersededBy": "cutouts/lhytaria-stand-full-neutral-three-quarter.png"
   },
   {
     "path": "cutouts/lhytaria-stand-neutral.png",
@@ -3709,6 +3736,32 @@
     "alpha": {
       "hasAlpha": true,
       "transparentPixels": 203576,
+      "cornersTransparent": true
+    }
+  },
+  {
+    "path": "cutouts/vannon-stand-full-neutral-three-quarter.png",
+    "kind": "cutout",
+    "width": 296,
+    "height": 1205,
+    "canvas": "own",
+    "bytes": 486101,
+    "sha256": "75af8b50d7c25acf323e3cdd30e15b661d4cdee03e3eee970fd0018c0e3f3e64",
+    "license": "CC-BY-4.0",
+    "origin": "Freebuff image model, chroma green keyed by scripts/key-files.mjs from inbox/wave-1/vannon-stand-full-neutral-three-quarter.png",
+    "status": "keep",
+    "notes": "vannon stand full neutral three-quarter, key green, coverage 61.35%, soft edge 1823 px, bbox 271,29 288x1197. Head to toe, clean three-quarter, cargo trousers, boots, empty hands. Best of the wave. The keyer's 8 px component floor removed 59 noise pixels (one 1-px speck on the frame corner, alpha 62), so the crop is tight and all four corners are transparent.",
+    "hasText": false,
+    "character": "vannon",
+    "pose": "stand",
+    "emotion": "neutral",
+    "angle": "three-quarter",
+    "framing": "full",
+    "gaze": "camera",
+    "emptyBackground": true,
+    "alpha": {
+      "hasAlpha": true,
+      "transparentPixels": 137867,
       "cornersTransparent": true
     }
   },
