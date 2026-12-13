@@ -10,23 +10,29 @@ const lock = {
   facade: 'barred-window',
   variants: [
     { plate: 'backgrounds/backstreet-rain-night-front.jpg', verdict: 'master' },
-    { plate: 'backgrounds/ext-backstreet-rain.jpg', verdict: 'regenerate' },
+    { plate: 'backgrounds/ext-backstreet-steel-door-rain.jpg', verdict: 'keep' },
   ],
 };
-const entry = { path: 'backgrounds/ext-backstreet-rain.jpg', status: 'regenerate', facade: 'barred-window' };
+const entry = { path: 'backgrounds/ext-backstreet-steel-door-rain.jpg', status: 'keep', facade: 'barred-window' };
 const good = { scale: 1, dx: 0, dy: 0, structure: 0.62 };
-const plate = 'backgrounds/ext-backstreet-rain.jpg';
+const plate = 'backgrounds/ext-backstreet-steel-door-rain.jpg';
 
 test('a place name may contain the weather word', () => {
-  assert.deepEqual(parsePlateName('ext-backstreet-clear-night.jpg'), { place: 'backstreet', weather: 'clear-night' });
+  assert.deepEqual(parsePlateName('ext-backstreet-steel-door-clear-night.jpg'), {
+    place: 'backstreet-steel-door',
+    weather: 'clear-night',
+  });
   assert.deepEqual(parsePlateName('ext-city-street-rain-night.png'), { place: 'city-street', weather: 'rain-night' });
   assert.deepEqual(parsePlateName('ext-corridor-lobby-night.jpg'), { place: 'corridor-lobby', weather: 'night' });
-  assert.deepEqual(parsePlateName('ext-backstreet-rain.jpg'), { place: 'backstreet', weather: 'rain' });
+  assert.deepEqual(parsePlateName('ext-backstreet-white-frame-fog-night.jpg'), {
+    place: 'backstreet-white-frame',
+    weather: 'fog-night',
+  });
 });
 
 test('a plate that is not ext-<place>-<weather> is not a weather state', () => {
   assert.equal(parsePlateName('backstreet-rain-night-front.jpg'), null);
-  assert.equal(parsePlateName('ext-backstreet-fog-front.jpg'), null);
+  assert.equal(parsePlateName('ext-backstreet-steel-door-fog-front.jpg'), null);
   assert.equal(parsePlateName('backstreet-dawn.jpg'), null);
 });
 

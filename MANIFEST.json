@@ -53,54 +53,6 @@
   },
   "assets": [
     {
-      "path": "backgrounds/backstreet-clear-night.jpg",
-      "family": "backgrounds",
-      "character": "unknown",
-      "pose": "unknown",
-      "framing": "unknown",
-      "emotion": "unknown",
-      "angle": "unknown",
-      "bytes": 174266,
-      "sha256": "1cc025b1aee8a82e9cb4afada0a8bebf0198582b7c91f40c5a134873f745f46a",
-      "width": 832,
-      "height": 1248,
-      "hasAlpha": false,
-      "status": "regenerate",
-      "supersededBy": null
-    },
-    {
-      "path": "backgrounds/backstreet-dawn.jpg",
-      "family": "backgrounds",
-      "character": "unknown",
-      "pose": "unknown",
-      "framing": "unknown",
-      "emotion": "unknown",
-      "angle": "unknown",
-      "bytes": 171880,
-      "sha256": "519d773dcdd0b28e81786f91760e5616894c823cb243f51d3dc6f964e0789829",
-      "width": 832,
-      "height": 1248,
-      "hasAlpha": false,
-      "status": "regenerate",
-      "supersededBy": null
-    },
-    {
-      "path": "backgrounds/backstreet-fog-night.jpg",
-      "family": "backgrounds",
-      "character": "unknown",
-      "pose": "unknown",
-      "framing": "unknown",
-      "emotion": "unknown",
-      "angle": "unknown",
-      "bytes": 66915,
-      "sha256": "9e72304f3d735cd82eb624c9ce0c38c25904eacf4c878078214a63c0c9fec5b5",
-      "width": 832,
-      "height": 1248,
-      "hasAlpha": false,
-      "status": "regenerate",
-      "supersededBy": null
-    },
-    {
       "path": "backgrounds/backstreet-night.jpg",
       "family": "backgrounds",
       "character": "unknown",
@@ -229,7 +181,7 @@
       "supersededBy": null
     },
     {
-      "path": "backgrounds/ext-backstreet-clear-night.jpg",
+      "path": "backgrounds/ext-backstreet-steel-door-clear-night.jpg",
       "family": "backgrounds",
       "character": "unknown",
       "pose": "unknown",
@@ -241,11 +193,11 @@
       "width": 832,
       "height": 1248,
       "hasAlpha": false,
-      "status": "regenerate",
+      "status": "keep",
       "supersededBy": null
     },
     {
-      "path": "backgrounds/ext-backstreet-dawn.jpg",
+      "path": "backgrounds/ext-backstreet-steel-door-dawn.jpg",
       "family": "backgrounds",
       "character": "unknown",
       "pose": "unknown",
@@ -257,11 +209,11 @@
       "width": 832,
       "height": 1248,
       "hasAlpha": false,
-      "status": "regenerate",
+      "status": "keep",
       "supersededBy": null
     },
     {
-      "path": "backgrounds/ext-backstreet-day.jpg",
+      "path": "backgrounds/ext-backstreet-steel-door-day.jpg",
       "family": "backgrounds",
       "character": "unknown",
       "pose": "unknown",
@@ -273,11 +225,11 @@
       "width": 832,
       "height": 1248,
       "hasAlpha": false,
-      "status": "regenerate",
+      "status": "keep",
       "supersededBy": null
     },
     {
-      "path": "backgrounds/ext-backstreet-fog.jpg",
+      "path": "backgrounds/ext-backstreet-steel-door-fog.jpg",
       "family": "backgrounds",
       "character": "unknown",
       "pose": "unknown",
@@ -289,11 +241,11 @@
       "width": 832,
       "height": 1248,
       "hasAlpha": false,
-      "status": "regenerate",
+      "status": "keep",
       "supersededBy": null
     },
     {
-      "path": "backgrounds/ext-backstreet-rain-night.jpg",
+      "path": "backgrounds/ext-backstreet-steel-door-rain-night.jpg",
       "family": "backgrounds",
       "character": "unknown",
       "pose": "unknown",
@@ -305,11 +257,11 @@
       "width": 832,
       "height": 1248,
       "hasAlpha": false,
-      "status": "regenerate",
+      "status": "keep",
       "supersededBy": null
     },
     {
-      "path": "backgrounds/ext-backstreet-rain.jpg",
+      "path": "backgrounds/ext-backstreet-steel-door-rain.jpg",
       "family": "backgrounds",
       "character": "unknown",
       "pose": "unknown",
@@ -321,7 +273,55 @@
       "width": 832,
       "height": 1248,
       "hasAlpha": false,
-      "status": "regenerate",
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "backgrounds/ext-backstreet-white-frame-clear-night.jpg",
+      "family": "backgrounds",
+      "character": "unknown",
+      "pose": "unknown",
+      "framing": "unknown",
+      "emotion": "unknown",
+      "angle": "unknown",
+      "bytes": 174266,
+      "sha256": "1cc025b1aee8a82e9cb4afada0a8bebf0198582b7c91f40c5a134873f745f46a",
+      "width": 832,
+      "height": 1248,
+      "hasAlpha": false,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "backgrounds/ext-backstreet-white-frame-dawn.jpg",
+      "family": "backgrounds",
+      "character": "unknown",
+      "pose": "unknown",
+      "framing": "unknown",
+      "emotion": "unknown",
+      "angle": "unknown",
+      "bytes": 171880,
+      "sha256": "519d773dcdd0b28e81786f91760e5616894c823cb243f51d3dc6f964e0789829",
+      "width": 832,
+      "height": 1248,
+      "hasAlpha": false,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "backgrounds/ext-backstreet-white-frame-fog-night.jpg",
+      "family": "backgrounds",
+      "character": "unknown",
+      "pose": "unknown",
+      "framing": "unknown",
+      "emotion": "unknown",
+      "angle": "unknown",
+      "bytes": 66915,
+      "sha256": "9e72304f3d735cd82eb624c9ce0c38c25904eacf4c878078214a63c0c9fec5b5",
+      "width": 832,
+      "height": 1248,
+      "hasAlpha": false,
+      "status": "keep",
       "supersededBy": null
     },
     {
@@ -16312,8 +16312,8 @@
       "references": 170
     },
     "byStatus": {
-      "keep": 438,
-      "regenerate": 27,
+      "keep": 447,
+      "regenerate": 18,
       "drop": 138,
       "superseded": 18
     },

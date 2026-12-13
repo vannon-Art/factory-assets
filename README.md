@@ -44,13 +44,10 @@ The family standard is measured, never chosen: it is the most common `width x he
 
 ## backgrounds
 
-33 file(s) in `backgrounds/`. Declared canvases: `832x1248`, `832x624`, `880x1184`.
+45 file(s) in `backgrounds/`. Declared canvases: `832x1248`, `832x624`, `880x1184`.
 
 | Image | Path | Kind | Size | Status |
 | --- | --- | --- | --- | --- |
-| <img src="backgrounds/backstreet-clear-night.jpg" width="240"> | `backgrounds/backstreet-clear-night.jpg` | background | 832x1248 | keep |
-| <img src="backgrounds/backstreet-dawn.jpg" width="240"> | `backgrounds/backstreet-dawn.jpg` | background | 832x1248 | keep |
-| <img src="backgrounds/backstreet-fog-night.jpg" width="240"> | `backgrounds/backstreet-fog-night.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/backstreet-night.jpg" width="240"> | `backgrounds/backstreet-night.jpg` | background | 880x1184 | keep |
 | <img src="backgrounds/backstreet-rain-night-back.jpg" width="240"> | `backgrounds/backstreet-rain-night-back.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/backstreet-rain-night-front-damaged.png" width="240"> | `backgrounds/backstreet-rain-night-front-damaged.png` | background | 832x1248 | keep |
@@ -59,6 +56,21 @@ The family standard is measured, never chosen: it is the most common `width x he
 | <img src="backgrounds/backstreet-rain-night-right.jpg" width="240"> | `backgrounds/backstreet-rain-night-right.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/city-street-night-legacy.jpg" width="240"> | `backgrounds/city-street-night-legacy.jpg` | background | 880x1184 | keep |
 | <img src="backgrounds/city-street-night.jpg" width="240"> | `backgrounds/city-street-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-steel-door-clear-night.jpg" width="240"> | `backgrounds/ext-backstreet-steel-door-clear-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-steel-door-dawn.jpg" width="240"> | `backgrounds/ext-backstreet-steel-door-dawn.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-steel-door-day.jpg" width="240"> | `backgrounds/ext-backstreet-steel-door-day.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-steel-door-fog.jpg" width="240"> | `backgrounds/ext-backstreet-steel-door-fog.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-steel-door-rain-night.jpg" width="240"> | `backgrounds/ext-backstreet-steel-door-rain-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-steel-door-rain.jpg" width="240"> | `backgrounds/ext-backstreet-steel-door-rain.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-white-frame-clear-night.jpg" width="240"> | `backgrounds/ext-backstreet-white-frame-clear-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-white-frame-dawn.jpg" width="240"> | `backgrounds/ext-backstreet-white-frame-dawn.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-backstreet-white-frame-fog-night.jpg" width="240"> | `backgrounds/ext-backstreet-white-frame-fog-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-city-street-clear-night.jpg" width="240"> | `backgrounds/ext-city-street-clear-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-city-street-dawn.jpg" width="240"> | `backgrounds/ext-city-street-dawn.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-city-street-day.jpg" width="240"> | `backgrounds/ext-city-street-day.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-city-street-fog.jpg" width="240"> | `backgrounds/ext-city-street-fog.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-city-street-rain-night.jpg" width="240"> | `backgrounds/ext-city-street-rain-night.jpg` | background | 832x1248 | keep |
+| <img src="backgrounds/ext-city-street-rain.jpg" width="240"> | `backgrounds/ext-city-street-rain.jpg` | background | 832x1248 | keep |
 | <img src="backgrounds/ext-corridor-lobby-night.jpg" width="240"> | `backgrounds/ext-corridor-lobby-night.jpg` | background | 832x624 | keep |
 | <img src="backgrounds/ext-window-apartment-night.jpg" width="240"> | `backgrounds/ext-window-apartment-night.jpg` | background | 832x624 | keep |
 | <img src="backgrounds/ext-workshop-night.jpg" width="240"> | `backgrounds/ext-workshop-night.jpg` | background | 832x624 | keep |

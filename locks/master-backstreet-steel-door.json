@@ -1,0 +1,40 @@
+{
+  "place": "backstreet-steel-door",
+  "label": "Backstreet, steel door",
+  "master": "backgrounds/ext-backstreet-steel-door-dawn.jpg",
+  "facade": "steel-door",
+  "decided": "2026-12-13",
+  "reason": "Renamed out of backstreet on 2026-12-13: the left facade is a repaint (the barred window is a steel-framed door, the awning is larger, the fire-escape strut is gone, the sign lettering is gone), so these six are another place, not weather states of backstreet-rain-night-front. The master is the medoid of the six: highest mean edge correlation against the other five (0.681, next best rain 0.675).",
+  "variants": [
+    {
+      "plate": "backgrounds/ext-backstreet-steel-door-dawn.jpg",
+      "verdict": "keep",
+      "why": "Medoid of the six, master of this place."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-steel-door-day.jpg",
+      "verdict": "keep",
+      "why": "Same steel-door facade as the master."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-steel-door-clear-night.jpg",
+      "verdict": "keep",
+      "why": "Same steel-door facade as the master."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-steel-door-rain.jpg",
+      "verdict": "keep",
+      "why": "Same steel-door facade as the master."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-steel-door-rain-night.jpg",
+      "verdict": "keep",
+      "why": "Same steel-door facade as the master."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-steel-door-fog.jpg",
+      "verdict": "keep",
+      "why": "Same steel-door facade as the master."
+    }
+  ]
+}

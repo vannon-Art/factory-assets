@@ -231,17 +231,17 @@
     {
       "page": 29,
       "panels": [
-        { "height": 1.2, "bg": "backgrounds/backstreet-dawn.jpg", "cast": [{ "character": "vannon", "pose": "hero", "framing": "full", "emotion": "heroic", "angle": "front", "x": 0.3, "scale": 0.98 }], "bubble": "right", "text": "04:10. The street is the colour of old paper." },
-        { "height": 1, "bg": "backgrounds/backstreet-dawn.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "neutral", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "left", "text": "SHINON: Eleven packets. We caught ten." },
-        { "height": 1, "bg": "backgrounds/backstreet-dawn.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "right", "text": "VANNON: Then we know where the last one went." }
+        { "height": 1.2, "bg": "backgrounds/ext-backstreet-white-frame-dawn.jpg", "cast": [{ "character": "vannon", "pose": "hero", "framing": "full", "emotion": "heroic", "angle": "front", "x": 0.3, "scale": 0.98 }], "bubble": "right", "text": "04:10. The street is the colour of old paper." },
+        { "height": 1, "bg": "backgrounds/ext-backstreet-white-frame-dawn.jpg", "cast": [{ "character": "shinon", "pose": "stand", "framing": "close", "emotion": "neutral", "angle": "front", "x": 0.2, "scale": 0.9 }], "bubble": "left", "text": "SHINON: Eleven packets. We caught ten." },
+        { "height": 1, "bg": "backgrounds/ext-backstreet-white-frame-dawn.jpg", "cast": [{ "character": "vannon", "pose": "stand", "framing": "close", "emotion": "focused", "angle": "front", "x": 0.45, "scale": 0.9 }], "bubble": "right", "text": "VANNON: Then we know where the last one went." }
       ]
     },
     {
       "page": 30,
       "panels": [
-        { "height": 1.3, "bg": "backgrounds/backstreet-clear-night.jpg", "cast": [{ "character": "lillith", "pose": "stand", "framing": "close", "emotion": "wary", "angle": "front", "x": 0.3, "scale": 0.95 }], "bubble": "left", "text": "LILLITH: Up. There is a floor above you now." },
-        { "height": 1, "bg": "backgrounds/backstreet-clear-night.jpg", "cast": [{ "character": "vannon", "pose": "hero", "framing": "close", "emotion": "heroic", "angle": "front", "x": 0.2, "scale": 0.94 }], "bubble": "right", "text": "VANNON: Then we start at the stairs." },
-        { "height": 1, "bg": "backgrounds/backstreet-clear-night.jpg", "cast": [], "bubble": null, "text": "END OF CHAPTER ONE." }
+        { "height": 1.3, "bg": "backgrounds/ext-backstreet-white-frame-clear-night.jpg", "cast": [{ "character": "lillith", "pose": "stand", "framing": "close", "emotion": "wary", "angle": "front", "x": 0.3, "scale": 0.95 }], "bubble": "left", "text": "LILLITH: Up. There is a floor above you now." },
+        { "height": 1, "bg": "backgrounds/ext-backstreet-white-frame-clear-night.jpg", "cast": [{ "character": "vannon", "pose": "hero", "framing": "close", "emotion": "heroic", "angle": "front", "x": 0.2, "scale": 0.94 }], "bubble": "right", "text": "VANNON: Then we start at the stairs." },
+        { "height": 1, "bg": "backgrounds/ext-backstreet-white-frame-clear-night.jpg", "cast": [], "bubble": null, "text": "END OF CHAPTER ONE." }
       ]
     }
   ]
