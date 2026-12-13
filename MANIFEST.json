@@ -277,6 +277,38 @@
       "supersededBy": null
     },
     {
+      "path": "backgrounds/floor-above-corridor-night.jpg",
+      "family": "backgrounds",
+      "character": "unknown",
+      "pose": "unknown",
+      "framing": "unknown",
+      "emotion": "unknown",
+      "angle": "unknown",
+      "bytes": 164249,
+      "sha256": "593aaabd53dc73cda062794b93776376ec9a3fbaf10563be3d8fb8a253046216",
+      "width": 832,
+      "height": 1248,
+      "hasAlpha": false,
+      "status": "regenerate",
+      "supersededBy": null
+    },
+    {
+      "path": "backgrounds/floor-above-office-night.jpg",
+      "family": "backgrounds",
+      "character": "unknown",
+      "pose": "unknown",
+      "framing": "unknown",
+      "emotion": "unknown",
+      "angle": "unknown",
+      "bytes": 159137,
+      "sha256": "52d81023230b251077848b9116cc782c447a6b8dbf01237ac619f19651146beb",
+      "width": 832,
+      "height": 1248,
+      "hasAlpha": false,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
       "path": "backgrounds/robot-rain-night.jpg",
       "family": "backgrounds",
       "character": "unknown",
@@ -901,6 +933,22 @@
       "supersededBy": null
     },
     {
+      "path": "cutouts/lhytaria-stand-close-neutral-three-quarter.png",
+      "family": "cutouts",
+      "character": "lhytaria",
+      "pose": "stand",
+      "framing": "close",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "bytes": 1599834,
+      "sha256": "72fc2b72a4c7e0185aa7e74f5a82f902c6e650021cc70fb35a02060fdc864244",
+      "width": 832,
+      "height": 1225,
+      "hasAlpha": true,
+      "status": "regenerate",
+      "supersededBy": null
+    },
+    {
       "path": "cutouts/lhytaria-stand-embarrassed.png",
       "family": "cutouts",
       "character": "lhytaria",
@@ -1429,6 +1477,38 @@
       "supersededBy": null
     },
     {
+      "path": "cutouts/lillith-stand-close-neutral-profile.png",
+      "family": "cutouts",
+      "character": "lillith",
+      "pose": "stand",
+      "framing": "close",
+      "emotion": "neutral",
+      "angle": "profile",
+      "bytes": 1505095,
+      "sha256": "1ebc9493824761cc99b85afb65ed442b1df4568556b485bb0d8c93d907c6ceef",
+      "width": 808,
+      "height": 1224,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "cutouts/lillith-stand-close-neutral-three-quarter.png",
+      "family": "cutouts",
+      "character": "lillith",
+      "pose": "stand",
+      "framing": "close",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "bytes": 1776932,
+      "sha256": "f37a9b5b419c4954b9e441655a7c493d9df5cec2c2231ef6cf48af958b2f4f6d",
+      "width": 832,
+      "height": 1248,
+      "hasAlpha": true,
+      "status": "regenerate",
+      "supersededBy": null
+    },
+    {
       "path": "cutouts/lillith-stand-embarrassed.png",
       "family": "cutouts",
       "character": "lillith",
@@ -1520,6 +1600,38 @@
       "sha256": "8075531a8442cfa40c8c108d82343f4bb767001907697a00daaecb93b56ced5a",
       "width": 392,
       "height": 1167,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "cutouts/morrow-stand-close-neutral-front.png",
+      "family": "cutouts",
+      "character": "morrow",
+      "pose": "stand",
+      "framing": "close",
+      "emotion": "neutral",
+      "angle": "front",
+      "bytes": 934065,
+      "sha256": "5229ccb7deff9fee8870d3d1f3dfe7e6282b0afc16288637007356a1bbb003b8",
+      "width": 832,
+      "height": 1172,
+      "hasAlpha": true,
+      "status": "regenerate",
+      "supersededBy": null
+    },
+    {
+      "path": "cutouts/morrow-stand-full-neutral-front.png",
+      "family": "cutouts",
+      "character": "morrow",
+      "pose": "stand",
+      "framing": "full",
+      "emotion": "neutral",
+      "angle": "front",
+      "bytes": 637399,
+      "sha256": "2e2899bf65de411fb7f57fa3447104be3df1563daee325cb94da454ad26acfaa",
+      "width": 482,
+      "height": 1163,
       "hasAlpha": true,
       "status": "keep",
       "supersededBy": null
@@ -1957,6 +2069,38 @@
       "supersededBy": null
     },
     {
+      "path": "cutouts/shinon-stand-close-neutral-profile.png",
+      "family": "cutouts",
+      "character": "shinon",
+      "pose": "stand",
+      "framing": "close",
+      "emotion": "neutral",
+      "angle": "profile",
+      "bytes": 1235257,
+      "sha256": "3f6ac5bad441a1b0c6c35ead37dbb0ab601310d22f0f2d33a1f2f13bae4547b3",
+      "width": 779,
+      "height": 1236,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "cutouts/shinon-stand-close-neutral-three-quarter.png",
+      "family": "cutouts",
+      "character": "shinon",
+      "pose": "stand",
+      "framing": "close",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "bytes": 1306339,
+      "sha256": "126decd5fbe5afa078542c5247741b26f0aec85c35b4b6ae083822d9e85ab1e5",
+      "width": 780,
+      "height": 1236,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
       "path": "cutouts/shinon-stand-embarrassed-green.png",
       "family": "cutouts",
       "character": "shinon",
@@ -2005,6 +2149,22 @@
       "supersededBy": null
     },
     {
+      "path": "cutouts/shinon-stand-full-neutral-three-quarter.png",
+      "family": "cutouts",
+      "character": "shinon",
+      "pose": "stand",
+      "framing": "full",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "bytes": 455107,
+      "sha256": "4c78d6901445b3c3f9ba9fc34968ba876cc09371cee3a73b9423369ef1a8347f",
+      "width": 272,
+      "height": 1206,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
       "path": "cutouts/shinon-stand-full-profile.png",
       "family": "cutouts",
       "character": "shinon",
@@ -2033,8 +2193,8 @@
       "width": 270,
       "height": 1148,
       "hasAlpha": true,
-      "status": "keep",
-      "supersededBy": null
+      "status": "superseded",
+      "supersededBy": "cutouts/shinon-stand-full-neutral-three-quarter.png"
     },
     {
       "path": "cutouts/shinon-stand-neutral-green.png",
@@ -5621,6 +5781,38 @@
       "supersededBy": null
     },
     {
+      "path": "cutouts/vannon-stand-close-neutral-profile.png",
+      "family": "cutouts",
+      "character": "vannon",
+      "pose": "stand",
+      "framing": "close",
+      "emotion": "neutral",
+      "angle": "profile",
+      "bytes": 1308851,
+      "sha256": "7e96ae08dfe720a5e91b05a66f060ac01a019f32f402f0bef4fb7d651161d06f",
+      "width": 832,
+      "height": 1248,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "cutouts/vannon-stand-close-neutral-three-quarter.png",
+      "family": "cutouts",
+      "character": "vannon",
+      "pose": "stand",
+      "framing": "close",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "bytes": 1318985,
+      "sha256": "03f4280ea1994e5205a962ea0079947dce98156ff918b25ef0495db9a0609dbf",
+      "width": 818,
+      "height": 1248,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
       "path": "cutouts/vannon-stand-defensive.png",
       "family": "cutouts",
       "character": "vannon",
@@ -5909,6 +6101,22 @@
       "supersededBy": null
     },
     {
+      "path": "cutouts/vex-command-full-neutral-front.png",
+      "family": "cutouts",
+      "character": "vex",
+      "pose": "stand",
+      "framing": "full",
+      "emotion": "neutral",
+      "angle": "front",
+      "bytes": 606806,
+      "sha256": "a2ea70e9b9047c87124a0b9532073cd385fe3288bc597c79717498dc412aa3c7",
+      "width": 551,
+      "height": 1175,
+      "hasAlpha": true,
+      "status": "superseded",
+      "supersededBy": "cutouts/vex-stand-neutral.png"
+    },
+    {
       "path": "cutouts/vex-stand-cold-v2.png",
       "family": "cutouts",
       "character": "vex",
@@ -5952,6 +6160,22 @@
       "sha256": "2f8f058615123191412be719e2bf920e48df91ded074a72fda013d4c89f32ba2",
       "width": 438,
       "height": 1204,
+      "hasAlpha": true,
+      "status": "keep",
+      "supersededBy": null
+    },
+    {
+      "path": "cutouts/vex-stand-full-neutral-three-quarter.png",
+      "family": "cutouts",
+      "character": "vex",
+      "pose": "stand",
+      "framing": "full",
+      "emotion": "neutral",
+      "angle": "three-quarter",
+      "bytes": 489430,
+      "sha256": "7800ca90af612f0ea6b878d2ada9694013cfecff6a6cd12d0830a6fb8146c4b7",
+      "width": 343,
+      "height": 1208,
       "hasAlpha": true,
       "status": "keep",
       "supersededBy": null
@@ -10157,7 +10381,6 @@
     "lhytaria-stand-close-heroic-three-quarter",
     "lhytaria-stand-close-neutral-back",
     "lhytaria-stand-close-neutral-profile",
-    "lhytaria-stand-close-neutral-three-quarter",
     "lhytaria-stand-close-shocked-back",
     "lhytaria-stand-close-shocked-profile",
     "lhytaria-stand-close-shocked-three-quarter",
@@ -11168,8 +11391,6 @@
     "lillith-stand-close-heroic-profile",
     "lillith-stand-close-heroic-three-quarter",
     "lillith-stand-close-neutral-back",
-    "lillith-stand-close-neutral-profile",
-    "lillith-stand-close-neutral-three-quarter",
     "lillith-stand-close-shocked-back",
     "lillith-stand-close-shocked-front",
     "lillith-stand-close-shocked-profile",
@@ -12196,7 +12417,6 @@
     "morrow-stand-close-heroic-profile",
     "morrow-stand-close-heroic-three-quarter",
     "morrow-stand-close-neutral-back",
-    "morrow-stand-close-neutral-front",
     "morrow-stand-close-neutral-profile",
     "morrow-stand-close-neutral-three-quarter",
     "morrow-stand-close-shocked-back",
@@ -12248,7 +12468,6 @@
     "morrow-stand-full-heroic-profile",
     "morrow-stand-full-heroic-three-quarter",
     "morrow-stand-full-neutral-back",
-    "morrow-stand-full-neutral-front",
     "morrow-stand-full-neutral-profile",
     "morrow-stand-full-neutral-three-quarter",
     "morrow-stand-full-shocked-back",
@@ -13222,8 +13441,6 @@
     "shinon-stand-close-heroic-profile",
     "shinon-stand-close-heroic-three-quarter",
     "shinon-stand-close-neutral-back",
-    "shinon-stand-close-neutral-profile",
-    "shinon-stand-close-neutral-three-quarter",
     "shinon-stand-close-shocked-back",
     "shinon-stand-close-shocked-front",
     "shinon-stand-close-shocked-profile",
@@ -14233,8 +14450,6 @@
     "vannon-stand-close-heroic-profile",
     "vannon-stand-close-heroic-three-quarter",
     "vannon-stand-close-neutral-back",
-    "vannon-stand-close-neutral-profile",
-    "vannon-stand-close-neutral-three-quarter",
     "vannon-stand-close-shocked-back",
     "vannon-stand-close-shocked-front",
     "vannon-stand-close-shocked-profile",
@@ -15303,7 +15518,6 @@
     "vex-stand-full-heroic-three-quarter",
     "vex-stand-full-neutral-back",
     "vex-stand-full-neutral-profile",
-    "vex-stand-full-neutral-three-quarter",
     "vex-stand-full-shocked-back",
     "vex-stand-full-shocked-front",
     "vex-stand-full-shocked-profile",
@@ -15533,6 +15747,17 @@
         ]
       },
       {
+        "slot": "shinon-stand-full-neutral-three-quarter",
+        "files": [
+          "cutouts/shinon-stand-full-neutral-three-quarter.png",
+          "cutouts/shinon-stand-full-three-quarter.png"
+        ],
+        "winner": "cutouts/shinon-stand-full-neutral-three-quarter.png",
+        "superseded": [
+          "cutouts/shinon-stand-full-three-quarter.png"
+        ]
+      },
+      {
         "slot": "shinon-stand-full-shocked-front",
         "files": [
           "cutouts/shinon-stand-shocked-green.png",
@@ -15577,6 +15802,17 @@
         ]
       },
       {
+        "slot": "vex-stand-full-neutral-front",
+        "files": [
+          "cutouts/vex-command-full-neutral-front.png",
+          "cutouts/vex-stand-neutral.png"
+        ],
+        "winner": "cutouts/vex-stand-neutral.png",
+        "superseded": [
+          "cutouts/vex-command-full-neutral-front.png"
+        ]
+      },
+      {
         "slot": "vex-stand-full-unknown-front",
         "files": [
           "cutouts/vex-stand-cold-v2.png",
@@ -15590,10 +15826,10 @@
     ]
   },
   "counts": {
-    "files": 578,
+    "files": 592,
     "byFamily": {
-      "backgrounds": 28,
-      "cutouts": 344,
+      "backgrounds": 30,
+      "cutouts": 356,
       "extras": 8,
       "fonts": 8,
       "fx": 16,
@@ -15602,18 +15838,18 @@
       "references": 170
     },
     "byStatus": {
-      "keep": 409,
-      "regenerate": 16,
+      "keep": 417,
+      "regenerate": 20,
       "drop": 138,
-      "superseded": 15
+      "superseded": 17
     },
     "slots": {
       "required": 6240,
-      "filled": 124,
-      "gaps": 6116,
+      "filled": 134,
+      "gaps": 6106,
       "withUnknownAngle": 5,
-      "groupsWithMoreThanOneFile": 15,
-      "filesSuperseded": 15
+      "groupsWithMoreThanOneFile": 17,
+      "filesSuperseded": 17
     }
   }
 }

@@ -650,7 +650,17 @@
             "angles": [
               {
                 "angle": "front",
+                "path": "cutouts/vex-command-full-neutral-front.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "front",
                 "path": "cutouts/vex-stand-neutral.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "three-quarter",
+                "path": "cutouts/vex-stand-full-neutral-three-quarter.png",
                 "nameAngle": null
               }
             ]
@@ -1299,8 +1309,8 @@
     },
     "full": {
       "stand": {
-        "front": 3,
-        "three-quarter": 0,
+        "front": 4,
+        "three-quarter": 1,
         "profile": 0,
         "back": 0,
         "unknown": 0
@@ -1379,13 +1389,13 @@
   },
   "counts": {
     "unframed": 0,
-    "assets": 14,
+    "assets": 16,
     "unfiled": 1,
     "filledCells": 12,
     "emptyCells": 248,
     "totalCombinations": 260,
-    "filledSlots": 13,
-    "emptySlots": 1287,
+    "filledSlots": 14,
+    "emptySlots": 1286,
     "totalSlots": 1300
   },
   "gaps": [
