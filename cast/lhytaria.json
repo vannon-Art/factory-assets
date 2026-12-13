@@ -12,7 +12,8 @@
       "command",
       "sit",
       "guard",
-      "hero"
+      "hero",
+      "challenge"
     ],
     "emotions": [
       "neutral",
@@ -40,14 +41,14 @@
       "close",
       "full"
     ],
-    "cellsPerFraming": 117,
-    "slotsPerFraming": 585
+    "cellsPerFraming": 130,
+    "slotsPerFraming": 650
   },
   "cells": {
     "close": {
       "filledCells": 13,
-      "emptyCells": 104,
-      "totalCells": 117,
+      "emptyCells": 117,
+      "totalCells": 130,
       "grid": {
         "stand": {
           "neutral": {
@@ -174,11 +175,6 @@
               {
                 "angle": "front",
                 "path": "cutouts/lhytaria-close-desk-wary-v2.png",
-                "nameAngle": null
-              },
-              {
-                "angle": "front",
-                "path": "cutouts/lhytaria-close-desk-wary.png",
                 "nameAngle": null
               }
             ]
@@ -617,13 +613,67 @@
               }
             ]
           }
+        },
+        "challenge": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
+          }
         }
       }
     },
     "full": {
-      "filledCells": 8,
-      "emptyCells": 109,
-      "totalCells": 117,
+      "filledCells": 13,
+      "emptyCells": 117,
+      "totalCells": 130,
       "grid": {
         "stand": {
           "neutral": {
@@ -632,6 +682,21 @@
               {
                 "angle": "front",
                 "path": "cutouts/lhytaria-stand-neutral.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "three-quarter",
+                "path": "cutouts/lhytaria-stand-full-three-quarter.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "profile",
+                "path": "cutouts/lhytaria-stand-full-profile.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "back",
+                "path": "cutouts/lhytaria-stand-full-back.png",
                 "nameAngle": null
               }
             ]
@@ -771,8 +836,14 @@
         },
         "lean": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-lean-full-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -825,8 +896,14 @@
         },
         "walk": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-walk-full-front-v2.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -933,8 +1010,14 @@
         },
         "command": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-command-full-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -1047,8 +1130,14 @@
         },
         "guard": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-guard-full-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -1158,6 +1247,66 @@
               }
             ]
           }
+        },
+        "challenge": {
+          "neutral": {
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lhytaria-challenge-full-front.png",
+                "nameAngle": null
+              }
+            ]
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
+          }
         }
       }
     }
@@ -1172,7 +1321,7 @@
         "unknown": 0
       },
       "desk": {
-        "front": 4,
+        "front": 3,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1197,7 +1346,7 @@
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 6
+        "unknown": 0
       },
       "command": {
         "front": 0,
@@ -1227,20 +1376,27 @@
         "back": 0,
         "unknown": 0
       },
+      "challenge": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
       "unknown": {
         "front": 0,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 18
+        "unknown": 0
       }
     },
     "full": {
       "stand": {
         "front": 6,
-        "three-quarter": 0,
-        "profile": 0,
-        "back": 0,
+        "three-quarter": 1,
+        "profile": 1,
+        "back": 1,
         "unknown": 0
       },
       "desk": {
@@ -1251,14 +1407,14 @@
         "unknown": 0
       },
       "lean": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
         "unknown": 0
       },
       "walk": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1269,10 +1425,10 @@
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 6
+        "unknown": 0
       },
       "command": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1286,7 +1442,7 @@
         "unknown": 0
       },
       "guard": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1299,25 +1455,32 @@
         "back": 0,
         "unknown": 0
       },
+      "challenge": {
+        "front": 1,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
       "unknown": {
         "front": 0,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 18
+        "unknown": 6
       }
     }
   },
   "counts": {
     "unframed": 2,
-    "assets": 72,
-    "unfiled": 50,
-    "filledCells": 21,
-    "emptyCells": 213,
-    "totalCombinations": 234,
-    "filledSlots": 21,
-    "emptySlots": 1149,
-    "totalSlots": 1170
+    "assets": 37,
+    "unfiled": 8,
+    "filledCells": 26,
+    "emptyCells": 234,
+    "totalCombinations": 260,
+    "filledSlots": 29,
+    "emptySlots": 1271,
+    "totalSlots": 1300
   },
   "gaps": [
     {
@@ -1363,6 +1526,13 @@
       "score": 780
     },
     {
+      "framing": "close",
+      "pose": "challenge",
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 780
+    },
+    {
       "framing": "full",
       "pose": "hero",
       "missingCells": 12,
@@ -1371,17 +1541,17 @@
     },
     {
       "framing": "full",
-      "pose": "lean",
+      "pose": "arms-crossed",
       "missingCells": 13,
       "totalCells": 13,
       "score": 728
     },
     {
       "framing": "full",
-      "pose": "arms-crossed",
-      "missingCells": 13,
+      "pose": "lean",
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 728
+      "score": 672
     },
     {
       "framing": "close",
@@ -1393,9 +1563,16 @@
     {
       "framing": "full",
       "pose": "command",
-      "missingCells": 13,
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 624
+      "score": 576
+    },
+    {
+      "framing": "full",
+      "pose": "challenge",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 576
     },
     {
       "framing": "full",
@@ -1414,9 +1591,9 @@
     {
       "framing": "full",
       "pose": "walk",
-      "missingCells": 13,
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 520
+      "score": 480
     },
     {
       "framing": "close",
@@ -1442,9 +1619,9 @@
     {
       "framing": "full",
       "pose": "guard",
-      "missingCells": 13,
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 312
+      "score": 288
     }
   ],
   "wanted": [
@@ -1535,162 +1712,6 @@
       ]
     },
     {
-      "path": "cutouts/tpl-lhytaria-critical-standard-close-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-critical-standard-close-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-critical-standard-full-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-critical-standard-full-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-critical-strong-close-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-critical-strong-close-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-critical-strong-full-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-critical-strong-full-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-critical-subtle-close-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-critical-subtle-close-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-critical-subtle-full-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-critical-subtle-full-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-focused-standard-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-focused-standard-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-focused-standard-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-focused-standard-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-focused-strong-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-focused-strong-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-focused-strong-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-focused-strong-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-focused-subtle-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-focused-subtle-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-focused-subtle-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-focused-subtle-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-neutral-derived-standard-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-neutral-derived-standard-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
       "path": "cutouts/tpl-lhytaria-neutral-derived-standard-full-a.png",
       "reasons": [
         "pose unknown"
@@ -1698,18 +1719,6 @@
     },
     {
       "path": "cutouts/tpl-lhytaria-neutral-derived-standard-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-neutral-derived-strong-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-neutral-derived-strong-close-b.png",
       "reasons": [
         "pose unknown"
       ]
@@ -1727,18 +1736,6 @@
       ]
     },
     {
-      "path": "cutouts/tpl-lhytaria-neutral-derived-subtle-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-neutral-derived-subtle-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
       "path": "cutouts/tpl-lhytaria-neutral-derived-subtle-full-a.png",
       "reasons": [
         "pose unknown"
@@ -1746,78 +1743,6 @@
     },
     {
       "path": "cutouts/tpl-lhytaria-neutral-derived-subtle-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-skeptical-standard-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-skeptical-standard-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-skeptical-standard-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-skeptical-standard-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-skeptical-strong-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-skeptical-strong-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-skeptical-strong-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-skeptical-strong-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-skeptical-subtle-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-skeptical-subtle-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-skeptical-subtle-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lhytaria-skeptical-subtle-full-b.png",
       "reasons": [
         "pose unknown"
       ]

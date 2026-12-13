@@ -12,7 +12,8 @@
       "command",
       "sit",
       "guard",
-      "hero"
+      "hero",
+      "challenge"
     ],
     "emotions": [
       "neutral",
@@ -40,14 +41,14 @@
       "close",
       "full"
     ],
-    "cellsPerFraming": 117,
-    "slotsPerFraming": 585
+    "cellsPerFraming": 130,
+    "slotsPerFraming": 650
   },
   "cells": {
     "close": {
       "filledCells": 11,
-      "emptyCells": 106,
-      "totalCells": 117,
+      "emptyCells": 119,
+      "totalCells": 130,
       "grid": {
         "stand": {
           "neutral": {
@@ -162,11 +163,6 @@
               {
                 "angle": "front",
                 "path": "cutouts/lillith-close-desk-wary-v2.png",
-                "nameAngle": null
-              },
-              {
-                "angle": "front",
-                "path": "cutouts/lillith-close-desk-wary.png",
                 "nameAngle": null
               }
             ]
@@ -605,13 +601,67 @@
               }
             ]
           }
+        },
+        "challenge": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
+          }
         }
       }
     },
     "full": {
-      "filledCells": 11,
-      "emptyCells": 106,
-      "totalCells": 117,
+      "filledCells": 14,
+      "emptyCells": 116,
+      "totalCells": 130,
       "grid": {
         "stand": {
           "neutral": {
@@ -620,6 +670,11 @@
               {
                 "angle": "front",
                 "path": "cutouts/lillith-stand-neutral.png",
+                "nameAngle": null
+              },
+              {
+                "angle": "three-quarter",
+                "path": "cutouts/lillith-stand-full-three-quarter.png",
                 "nameAngle": null
               }
             ]
@@ -781,11 +836,6 @@
                 "angle": "three-quarter",
                 "path": "cutouts/lillith-lean-amused-v2.png",
                 "nameAngle": null
-              },
-              {
-                "angle": "three-quarter",
-                "path": "cutouts/lillith-lean-amused.png",
-                "nameAngle": null
               }
             ]
           },
@@ -890,8 +940,14 @@
         },
         "arms-crossed": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lillith-arms-crossed-full-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -944,8 +1000,14 @@
         },
         "command": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lillith-command-full-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -998,8 +1060,14 @@
         },
         "sit": {
           "neutral": {
-            "filled": false,
-            "angles": []
+            "filled": true,
+            "angles": [
+              {
+                "angle": "front",
+                "path": "cutouts/lillith-sit-full-front.png",
+                "nameAngle": null
+              }
+            ]
           },
           "wary": {
             "filled": false,
@@ -1169,6 +1237,60 @@
               }
             ]
           }
+        },
+        "challenge": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
+          }
         }
       }
     }
@@ -1183,7 +1305,7 @@
         "unknown": 0
       },
       "desk": {
-        "front": 4,
+        "front": 3,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1194,7 +1316,7 @@
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 6
+        "unknown": 0
       },
       "walk": {
         "front": 0,
@@ -1238,18 +1360,25 @@
         "back": 0,
         "unknown": 0
       },
+      "challenge": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
       "unknown": {
         "front": 0,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 19
+        "unknown": 7
       }
     },
     "full": {
       "stand": {
         "front": 6,
-        "three-quarter": 0,
+        "three-quarter": 1,
         "profile": 0,
         "back": 0,
         "unknown": 0
@@ -1263,10 +1392,10 @@
       },
       "lean": {
         "front": 0,
-        "three-quarter": 2,
+        "three-quarter": 1,
         "profile": 0,
         "back": 0,
-        "unknown": 6
+        "unknown": 0
       },
       "walk": {
         "front": 2,
@@ -1276,21 +1405,21 @@
         "unknown": 0
       },
       "arms-crossed": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
         "unknown": 0
       },
       "command": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
         "unknown": 0
       },
       "sit": {
-        "front": 0,
+        "front": 1,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1310,25 +1439,32 @@
         "back": 0,
         "unknown": 0
       },
+      "challenge": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
       "unknown": {
         "front": 0,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
-        "unknown": 18
+        "unknown": 6
       }
     }
   },
   "counts": {
     "unframed": 2,
-    "assets": 75,
-    "unfiled": 51,
-    "filledCells": 22,
-    "emptyCells": 212,
-    "totalCombinations": 234,
-    "filledSlots": 22,
-    "emptySlots": 1148,
-    "totalSlots": 1170
+    "assets": 41,
+    "unfiled": 15,
+    "filledCells": 25,
+    "emptyCells": 235,
+    "totalCombinations": 260,
+    "filledSlots": 26,
+    "emptySlots": 1274,
+    "totalSlots": 1300
   },
   "gaps": [
     {
@@ -1374,6 +1510,13 @@
       "score": 780
     },
     {
+      "framing": "close",
+      "pose": "challenge",
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 780
+    },
+    {
       "framing": "full",
       "pose": "hero",
       "missingCells": 12,
@@ -1382,14 +1525,14 @@
     },
     {
       "framing": "full",
-      "pose": "arms-crossed",
-      "missingCells": 13,
+      "pose": "lean",
+      "missingCells": 12,
       "totalCells": 13,
-      "score": 728
+      "score": 672
     },
     {
       "framing": "full",
-      "pose": "lean",
+      "pose": "arms-crossed",
       "missingCells": 12,
       "totalCells": 13,
       "score": 672
@@ -1403,7 +1546,7 @@
     },
     {
       "framing": "full",
-      "pose": "command",
+      "pose": "challenge",
       "missingCells": 13,
       "totalCells": 13,
       "score": 624
@@ -1414,6 +1557,13 @@
       "missingCells": 6,
       "totalCells": 13,
       "score": 600
+    },
+    {
+      "framing": "full",
+      "pose": "command",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 576
     },
     {
       "framing": "full",
@@ -1437,18 +1587,18 @@
       "score": 440
     },
     {
-      "framing": "full",
-      "pose": "sit",
-      "missingCells": 13,
-      "totalCells": 13,
-      "score": 416
-    },
-    {
       "framing": "close",
       "pose": "guard",
       "missingCells": 13,
       "totalCells": 13,
       "score": 390
+    },
+    {
+      "framing": "full",
+      "pose": "sit",
+      "missingCells": 12,
+      "totalCells": 13,
+      "score": 384
     },
     {
       "framing": "full",
@@ -1553,162 +1703,6 @@
       ]
     },
     {
-      "path": "cutouts/tpl-lillith-aggressive-standard-close-a.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-aggressive-standard-close-b.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-aggressive-standard-full-a.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-aggressive-standard-full-b.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-aggressive-strong-close-a.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-aggressive-strong-close-b.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-aggressive-strong-full-a.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-aggressive-strong-full-b.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-aggressive-subtle-close-a.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-aggressive-subtle-close-b.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-aggressive-subtle-full-a.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-aggressive-subtle-full-b.png",
-      "reasons": [
-        "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-amused-standard-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-amused-standard-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-amused-standard-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-amused-standard-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-amused-strong-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-amused-strong-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-amused-strong-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-amused-strong-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-amused-subtle-close-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-amused-subtle-close-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-amused-subtle-full-a.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-amused-subtle-full-b.png",
-      "reasons": [
-        "pose unknown"
-      ]
-    },
-    {
       "path": "cutouts/tpl-lillith-mocking-derived-standard-close-a.png",
       "reasons": [
         "pose unknown",
@@ -1789,78 +1783,6 @@
       "path": "cutouts/tpl-lillith-mocking-derived-subtle-full-b.png",
       "reasons": [
         "pose unknown",
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-smug-standard-close-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-smug-standard-close-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-smug-standard-full-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-smug-standard-full-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-smug-strong-close-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-smug-strong-close-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-smug-strong-full-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-smug-strong-full-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-smug-subtle-close-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-smug-subtle-close-b.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-smug-subtle-full-a.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/tpl-lillith-smug-subtle-full-b.png",
-      "reasons": [
         "emotion unknown"
       ]
     }

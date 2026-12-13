@@ -12,7 +12,8 @@
       "command",
       "sit",
       "guard",
-      "hero"
+      "hero",
+      "challenge"
     ],
     "emotions": [
       "neutral",
@@ -40,14 +41,14 @@
       "close",
       "full"
     ],
-    "cellsPerFraming": 117,
-    "slotsPerFraming": 585
+    "cellsPerFraming": 130,
+    "slotsPerFraming": 650
   },
   "cells": {
     "close": {
       "filledCells": 7,
-      "emptyCells": 110,
-      "totalCells": 117,
+      "emptyCells": 123,
+      "totalCells": 130,
       "grid": {
         "stand": {
           "neutral": {
@@ -581,13 +582,67 @@
             "filled": false,
             "angles": []
           }
+        },
+        "challenge": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
+          }
         }
       }
     },
     "full": {
       "filledCells": 5,
-      "emptyCells": 112,
-      "totalCells": 117,
+      "emptyCells": 125,
+      "totalCells": 130,
       "grid": {
         "stand": {
           "neutral": {
@@ -1104,6 +1159,60 @@
             "filled": false,
             "angles": []
           }
+        },
+        "challenge": {
+          "neutral": {
+            "filled": false,
+            "angles": []
+          },
+          "wary": {
+            "filled": false,
+            "angles": []
+          },
+          "focused": {
+            "filled": false,
+            "angles": []
+          },
+          "skeptical": {
+            "filled": false,
+            "angles": []
+          },
+          "amused": {
+            "filled": false,
+            "angles": []
+          },
+          "challenged": {
+            "filled": false,
+            "angles": []
+          },
+          "concerned": {
+            "filled": false,
+            "angles": []
+          },
+          "angry": {
+            "filled": false,
+            "angles": []
+          },
+          "afraid": {
+            "filled": false,
+            "angles": []
+          },
+          "defensive": {
+            "filled": false,
+            "angles": []
+          },
+          "shocked": {
+            "filled": false,
+            "angles": []
+          },
+          "embarrassed": {
+            "filled": false,
+            "angles": []
+          },
+          "heroic": {
+            "filled": false,
+            "angles": []
+          }
         }
       }
     }
@@ -1173,6 +1282,13 @@
         "back": 0,
         "unknown": 0
       },
+      "challenge": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
       "unknown": {
         "front": 0,
         "three-quarter": 0,
@@ -1183,7 +1299,7 @@
     },
     "full": {
       "stand": {
-        "front": 4,
+        "front": 3,
         "three-quarter": 0,
         "profile": 0,
         "back": 0,
@@ -1245,6 +1361,13 @@
         "back": 0,
         "unknown": 0
       },
+      "challenge": {
+        "front": 0,
+        "three-quarter": 0,
+        "profile": 0,
+        "back": 0,
+        "unknown": 0
+      },
       "unknown": {
         "front": 0,
         "three-quarter": 0,
@@ -1256,14 +1379,14 @@
   },
   "counts": {
     "unframed": 0,
-    "assets": 15,
-    "unfiled": 2,
+    "assets": 14,
+    "unfiled": 1,
     "filledCells": 12,
-    "emptyCells": 222,
-    "totalCombinations": 234,
+    "emptyCells": 248,
+    "totalCombinations": 260,
     "filledSlots": 13,
-    "emptySlots": 1157,
-    "totalSlots": 1170
+    "emptySlots": 1287,
+    "totalSlots": 1300
   },
   "gaps": [
     {
@@ -1323,6 +1446,13 @@
       "score": 780
     },
     {
+      "framing": "close",
+      "pose": "challenge",
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 780
+    },
+    {
       "framing": "full",
       "pose": "lean",
       "missingCells": 13,
@@ -1342,6 +1472,13 @@
       "missingCells": 13,
       "totalCells": 13,
       "score": 650
+    },
+    {
+      "framing": "full",
+      "pose": "challenge",
+      "missingCells": 13,
+      "totalCells": 13,
+      "score": 624
     },
     {
       "framing": "close",
@@ -1468,12 +1605,6 @@
   "unfiled": [
     {
       "path": "cutouts/vex-stand-cold-v2.png",
-      "reasons": [
-        "emotion unknown"
-      ]
-    },
-    {
-      "path": "cutouts/vex-stand-cold.png",
       "reasons": [
         "emotion unknown"
       ]

@@ -29,7 +29,11 @@ const DEFAULT_KIND = {
   references: 'reference',
 };
 
-export const STATUSES = new Set(['keep', 'regenerate']);
+// `drop` is the audit's verdict for a file that no contract slot accepts and no
+// render can save: the file stays on disk, the index says so, and the composer
+// skips it (see compose.mjs). It is not a work order, so a check violation must
+// not overwrite it with `regenerate`.
+export const STATUSES = new Set(['keep', 'regenerate', 'drop']);
 
 // The fx family: overlays a compositor lays over a plate. Every overlay is a
 // 1024x1024 RGBA PNG on a transparent background, white only, and its coverage
@@ -333,7 +337,7 @@ export function markRegenerate(root, result) {
     if (!family.hasIndex || !family.entries.length) continue;
     let dirty = false;
     for (const entry of family.entries) {
-      if (offending.has(entry.path) && entry.status !== 'regenerate') {
+      if (offending.has(entry.path) && entry.status === 'keep') {
         entry.status = 'regenerate';
         dirty = true;
         changed.push(entry.path);
