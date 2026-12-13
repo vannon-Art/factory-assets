@@ -1,0 +1,46 @@
+name: Refresh MANIFEST.json
+
+# On every push to main: rebuild MANIFEST.json from the files and the family
+# indexes, and write it back as a bot commit when it changed. `[skip ci]` keeps
+# that commit from starting another run. Nothing here blocks a build: no pull
+# request trigger, no required check, exit 0 when the file is already current.
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: manifest-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Full history: the youngest file in a doubled slot is decided by the
+          # last commit that touched it. A shallow clone cannot see that.
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Rebuild the manifest
+        run: npm run assets:manifest
+
+      - name: Commit the manifest when it changed
+        run: |
+          if git diff --quiet -- MANIFEST.json; then
+            echo "MANIFEST.json is current"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add MANIFEST.json
+          git commit -m "Refresh MANIFEST.json [skip ci]"
+          git push

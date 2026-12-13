@@ -5,7 +5,8 @@
   "type": "module",
   "description": "Private sorted store for every image asset of the Webkit-Factory manhwa pipeline.",
   "scripts": {
-    "assets:index": "node scripts/build-index.mjs",
+    "assets:index": "node scripts/build-index.mjs && node scripts/build-manifest.mjs",
+    "assets:manifest": "node scripts/build-manifest.mjs",
     "assets:check": "node scripts/check.mjs",
     "assets:gallery": "node scripts/gallery.mjs",
     "assets:cast": "node scripts/cast.mjs",

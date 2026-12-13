@@ -1,36 +1,25 @@
 # AGENTS.md
 
-Read this before you touch a file. This repo is an asset store with one rule.
+Read `MANIFEST.json` first. It holds every file, every gap and every double.
 
-## Layout is flat
+## The record
 
-One level of folders, no nesting: `cutouts/`, `backgrounds/`, `props/`, `fx/`, `palettes/`, `fonts/`, `references/`, `index/`, `licenses/`, `inbox/`.
+A file name is the record: `<character>-<pose>-<framing>-<emotion>-<angle>.png`.
+A value the name or `index/<family>.json` does not prove is `unknown`. Do not guess.
 
-A scene with four views is four files in `backgrounds/`: `backstreet-front.svg`, `backstreet-left.svg`, `backstreet-back.svg`, `backstreet-right.svg`. Not a folder per scene. Name carries the structure.
+## Before you generate
 
-## The one rule: consistency
+1. A slot with no file is in `gaps`. Fill a gap before you add a second angle.
+2. A slot with more than one file is in `duplicates.slots`. The winner is `keep`,
+   the others are `superseded`. Do not overwrite, rename or delete them.
+3. The new file is named after its slot, exactly, lowercase ASCII.
+4. Add the file and its entry to `index/<family>.json` in the same commit, then
+   run `npm run assets:index`. `npm run assets:check` must print `0 violation(s)`.
+5. `MANIFEST.json` is generated. Never edit it by hand.
 
-`npm run assets:check` must pass. It compares each file with its family and fails on:
+## Store rules
 
-- a name that does not match `<subject>-<variant>[-<view>].<ext>`, lowercase ASCII
-- a size or aspect that differs from the family standard
-- a cutout that is not a transparent PNG, or has no transparent corner
-- a colour palette that drifts from the family palette beyond the tolerance
-- the same sha256 twice under different names
-- a file with no index entry, or an index entry with no file
-
-A failing file is never deleted and never silently fixed. It is marked `status: regenerate` in its family index and it shows up in the README under `Regenerate`. That section is the work list for new images.
-
-## Index
-
-`index/<family>.json` is written by hand or by a tool, one file per family. `index/assets.json` is built from them, never edited.
-Every entry: `path`, `kind`, `width`, `height`, `bytes`, `sha256`, `license`, `origin`, `status` (`keep` or `regenerate`), `notes`.
-
-## Rules of work
-
-1. Sort, do not dump. Root stays empty. New files land in `inbox/` and get filed in the same commit.
-2. Never delete an asset. A changed asset gets a new name and the old entry gets `supersededBy`.
-3. No code in this repo except `scripts/` and `package.json`.
-4. No secrets, no personal data, no art without a licence note.
-5. `npm run assets:check` green before you claim anything. Say the exit code.
-6. Two agents never own the same family. If you did not create `index/<family>.json`, do not touch it.
+- Layout is flat, one level. Of this repo only `scripts/` and `package.json` hold code.
+- No asset is ever deleted. An index entry may carry `supersededBy`.
+- One family, one owner. If you did not create `index/<family>.json`, do not touch it.
+- Sizes, hashes and alpha in `MANIFEST.json` are measured from the bytes on disk.
