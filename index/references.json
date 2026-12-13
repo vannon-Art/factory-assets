@@ -168,6 +168,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/lhytaria-challenge-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1002019,
+    "sha256": "8cf4f630cf9052c446633dd707c9cefccaf3e1e02c1287a1401d215ffce341a3",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/238b3c1d-f3ab-4a7b-a62d-76efa5e1c862.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-challenge-full-front), key green"
+  },
+  {
     "path": "references/lhytaria-close-afraid.jpg",
     "kind": "reference",
     "width": 832,
@@ -362,6 +375,19 @@
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
   },
   {
+    "path": "references/lhytaria-command-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1042380,
+    "sha256": "cf94a5785fe3ea178eae8131997b5eb034736b4bb59f524c96c8b27973d5c3ff",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/80a0fb36-5d1d-4aa6-b869-80067669ccb9.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-command-full-front), key green"
+  },
+  {
     "path": "references/lhytaria-edit-focused-raw.jpg",
     "kind": "reference",
     "width": 880,
@@ -372,6 +398,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/lhytaria-edit-focused.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/lhytaria-edit-focused.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/lhytaria-guard-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1079818,
+    "sha256": "7eaac010f3d3c626ac322d2b7d9c2c47352ce8e2948afadcaab835e0eb7032be",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/3051a6ae-1e8c-4448-8cf7-4636f9554e9b.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-guard-full-front), key green"
   },
   {
     "path": "references/lhytaria-hero-heroic.jpg",
@@ -385,6 +424,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/a4c5e11b-2899-4d6e-8d89-882a57678573.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
+    "path": "references/lhytaria-lean-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 943742,
+    "sha256": "f613e605c45882ad528af5a5bc5be0809e6be5aea9844516b6b133de1d970c24",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/bfb65134-a3d3-4ecc-a425-36ef24ff1394.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-lean-full-front), key green"
   },
   {
     "path": "references/lhytaria-portrait.jpg",
@@ -464,6 +516,45 @@
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-embarrassed.png."
   },
   {
+    "path": "references/lhytaria-stand-full-back.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 869399,
+    "sha256": "3e517fbee8078f0afd0c0ce3f2a36e79f12807131a1e7638b664e10e7e16ee0e",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/fbeb9a37-2d1f-4ad0-ba0b-8b5e650ca414.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 2 full-body poses (lhytaria-stand-full-back), key green"
+  },
+  {
+    "path": "references/lhytaria-stand-full-profile.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 890728,
+    "sha256": "32abd3fa9c71e78b1f428aed9a01a5fcde777e51de43d53cefe86d4e59c79792",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/583f17f7-a480-4943-8374-b711321ecbee.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 2 full-body poses (lhytaria-stand-full-profile), key green"
+  },
+  {
+    "path": "references/lhytaria-stand-full-three-quarter.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 910511,
+    "sha256": "cc70b46f622661066d639751fd5ba7b56469a9f508d58fd179eb981952ea888d",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/0dab8293-c030-4ff9-b0bb-34199b4861ad.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-stand-full-three-quarter), key green"
+  },
+  {
     "path": "references/lhytaria-stand-neutral.jpg",
     "kind": "reference",
     "width": 832,
@@ -488,6 +579,46 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/713e7201-f50c-46b1-8de7-5cf740d284e5.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-shocked.png."
+  },
+  {
+    "path": "references/lhytaria-walk-full-front-v2.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1040555,
+    "sha256": "3ecfeccfd08f6d9690524c1ec161bcb553054b764ed7ec0c79dee8b5129cefc9",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/731c3ad0-afc1-4ebf-9843-7240c2c92ce5.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (lhytaria-walk-full-front-v2), key green"
+  },
+  {
+    "path": "references/lhytaria-walk-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 856784,
+    "sha256": "607845c16931130c4d6260a992957495baaae389d56f6d099a4fc6abcabd581d",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/3c1faa96-6c6b-4bfc-a697-f4022fa8e22d.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-walk-full-front), key green",
+    "supersededBy": "references/lhytaria-walk-full-front-v2.png"
+  },
+  {
+    "path": "references/lillith-arms-crossed-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 859417,
+    "sha256": "947e1bf057a5a701f0e0a5f86f3a53877a01846e86861e5d1b05de509be22280",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/e23925c3-f7ad-4309-a44c-38c284592c38.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-arms-crossed-full-front), key green"
   },
   {
     "path": "references/lillith-challenge-raw.jpg",
@@ -670,6 +801,19 @@
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
   },
   {
+    "path": "references/lillith-command-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 880960,
+    "sha256": "dd30d1439f9144a8c1548610b3813e6a1eb41459f47e08673f97966da4b284a1",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/cc518ea8-e2be-430d-82ba-059a86b1b1fd.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-command-full-front), key green"
+  },
+  {
     "path": "references/lillith-guard-defensive.jpg",
     "kind": "reference",
     "width": 832,
@@ -746,6 +890,19 @@
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
   },
   {
+    "path": "references/lillith-sit-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 983036,
+    "sha256": "a542bbd73b4de6974fc05e4f7de2f4543a4162e4d55a7d9bf74dc1b083aa8cf8",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/0585765f-0db9-47e3-9e9d-742bb89b0bf2.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-sit-full-front), key green"
+  },
+  {
     "path": "references/lillith-stand-afraid.jpg",
     "kind": "reference",
     "width": 832,
@@ -796,6 +953,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/6e84aef1-d3bb-4d2d-ad64-73125b9b7182.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-embarrassed.png."
+  },
+  {
+    "path": "references/lillith-stand-full-three-quarter.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 877609,
+    "sha256": "3759d036ecbcc4108db774bf28e843d7e2df1ed12b3cf3a50fa27afab89c450f",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/edf9f416-9ce0-4547-9c62-3cb68a7b5717.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-stand-full-three-quarter), key green"
   },
   {
     "path": "references/lillith-stand-neutral.jpg",
@@ -861,6 +1031,19 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/080830c1-3b27-42e7-a09a-2bd37ddcc9bf.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
+  },
+  {
+    "path": "references/shinon-arms-crossed-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1091413,
+    "sha256": "83ddd590232d402684fd2dd2915344633f7e3512c93c1784ece7364281804b7c",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/4f83259f-0d5e-4ac1-b9ca-c65652473029.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (shinon-arms-crossed-full-front), key green"
   },
   {
     "path": "references/shinon-close-arms-crossed-focused.jpg",
@@ -1095,6 +1278,19 @@
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
   },
   {
+    "path": "references/shinon-lean-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1058926,
+    "sha256": "ff1473331b795a799ce0424dd46a4da49489e687375e0bcc4fa29a4ceed6a54f",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/e09179ad-d17f-4290-8f6e-33a645e9c319.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (shinon-lean-full-front), key green"
+  },
+  {
     "path": "references/shinon-portrait.jpg",
     "kind": "reference",
     "width": 880,
@@ -1105,6 +1301,19 @@
     "origin": "Webkit-Factory assets/portraits/shinon.jpg (copied as-is on 2026-12-10). Freebuff generate_image, 2026-12-08. Silver-white hair in a high bun, ice-blue eyes, black high-collar tactical suit, cyan holo panels. Prompt in references/sources.json.",
     "status": "keep",
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
+  },
+  {
+    "path": "references/shinon-sit-full-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 929857,
+    "sha256": "bab5ea7544512fb832862745cd8bdd9555ac89226e44204b2750bf1da8ffcf6d",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/ac611a84-010d-4c25-a6d4-4da289d885ef.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (shinon-sit-full-front), key green"
   },
   {
     "path": "references/shinon-stand-afraid-orange.jpg",
@@ -1196,6 +1405,45 @@
     "origin": "https://www.codebuff.com/api/v1/generate-image/34b62740-1782-4bc7-96a4-90af3145fa99.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/shinon-stand-embarrassed.png."
+  },
+  {
+    "path": "references/shinon-stand-full-back.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 828702,
+    "sha256": "bebf1ff5a77b38447e70a76c425c5666f1ad86ce19438f38c9ac8232f82c8e05",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/7ecb22e3-5d53-4367-affa-66ebbeb4f212.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (shinon-stand-full-back), key green"
+  },
+  {
+    "path": "references/shinon-stand-full-profile.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 874710,
+    "sha256": "e20a3d548dadfcc1c0d4af47dd4768ccde0f73ef061245b4f7e8b7c7b9c1d6fe",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/b21a3ace-142c-4dc9-9e7b-0a221787a797.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (shinon-stand-full-profile), key green"
+  },
+  {
+    "path": "references/shinon-stand-full-three-quarter.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 942366,
+    "sha256": "d308f3ab2486a499c4db26f4a8cb9069a8d2f92b2f71f676134da8ba243c6c17",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/13bbedec-4cf7-4465-9228-271042a74ae6.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (shinon-stand-full-three-quarter), key green"
   },
   {
     "path": "references/shinon-stand-neutral-orange.jpg",
@@ -1298,6 +1546,19 @@
     "origin": "Webkit-Factory assets/portraits/sources.json (copied as-is on 2026-12-10, original file name kept).",
     "status": "keep",
     "notes": "Provenance for the 4 portraits: tool, date, style and prompt per id. Not an image, so it has no pixel size."
+  },
+  {
+    "path": "references/vannon-arms-crossed-close-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1416551,
+    "sha256": "ae136043d9600700b1cc3e13d97fcf8e9d6cf52ec681651160dcdf9f80a7825c",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/b65a088d-abd1-4985-ae50-3443c8a037dd.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (vannon-arms-crossed-close-front), key green"
   },
   {
     "path": "references/vannon-close-angry-v2.jpg",
@@ -1481,6 +1742,19 @@
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
   },
   {
+    "path": "references/vannon-command-close-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1289519,
+    "sha256": "522f6bd8bc676142272c731a10ad278731a9565926e665cabbc4a2c7dc189978",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/2138130b-c6a0-4f1d-9d17-40c9059f269d.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (vannon-command-close-front), key green"
+  },
+  {
     "path": "references/vannon-command-focused.jpg",
     "kind": "reference",
     "width": 832,
@@ -1506,6 +1780,19 @@
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
   },
   {
+    "path": "references/vannon-guard-close-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1469724,
+    "sha256": "4ccb23fe79c69e2e14c1921fae5a416a7dfa98a85518ba5ffec4e305a93c4e13",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/c22826ea-d87c-4e1e-8bc2-3d95b48870f1.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (vannon-guard-close-front), key green"
+  },
+  {
     "path": "references/vannon-hero-heroic.jpg",
     "kind": "reference",
     "width": 832,
@@ -1519,6 +1806,19 @@
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
   },
   {
+    "path": "references/vannon-lean-close-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1194507,
+    "sha256": "143c2fabbdc8aa59705bd8c20e8d1db1982c91394d7e4e898ce6175e639007bc",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/59fae26d-40e1-423c-9c4b-f8d9e1e3ce18.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (vannon-lean-close-front), key green"
+  },
+  {
     "path": "references/vannon-portrait.jpg",
     "kind": "reference",
     "width": 880,
@@ -1529,6 +1829,19 @@
     "origin": "Webkit-Factory assets/portraits/vannon.jpg (copied as-is on 2026-12-10). Freebuff generate_image, 2026-12-08. Young developer, messy dark brown hair, amber eyes, stubble, black over-ear headphones, brown techwear jacket. Prompt in references/sources.json.",
     "status": "keep",
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
+  },
+  {
+    "path": "references/vannon-sit-close-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1549072,
+    "sha256": "3048c006c7d7d0f2019315fea7f71f56d6e71e84032759322dc6f36d21b1bc1a",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/7d38c4a4-2b96-4036-af20-8558153a8ea3.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (vannon-sit-close-front), key green"
   },
   {
     "path": "references/vannon-stand-afraid.jpg",
@@ -1632,6 +1945,19 @@
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/vannon-stand-wary.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/vannon-stand-wary.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
+  },
+  {
+    "path": "references/vannon-walk-close-front.png",
+    "kind": "reference",
+    "width": 832,
+    "height": 1248,
+    "canvas": "own",
+    "bytes": 1198988,
+    "sha256": "334d2918d62ffc1c91e9cd5c21bc2bdcbfafb3906ef5767aaf4c69b05791f7b0",
+    "license": "internal",
+    "origin": "https://www.codebuff.com/api/v1/generate-image/35beb43e-1866-4806-a72d-d7f7c1438052.jpg (832x1248 PNG in references/)",
+    "status": "keep",
+    "notes": "chroma green source for the keyer, part 3 full-body and close poses (vannon-walk-close-front), key green"
   },
   {
     "path": "references/vannon-walk-focused-v2.jpg",

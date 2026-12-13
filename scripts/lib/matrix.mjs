@@ -9,7 +9,7 @@ import { basename } from 'node:path';
 export const UNKNOWN = 'unknown';
 
 export const CHARACTERS = ['vannon', 'lillith', 'shinon', 'lhytaria', 'vex', 'morrow'];
-export const POSES = ['stand', 'desk', 'lean', 'walk', 'arms-crossed', 'command', 'sit', 'guard', 'hero'];
+export const POSES = ['stand', 'desk', 'lean', 'walk', 'arms-crossed', 'command', 'sit', 'guard', 'hero', 'challenge'];
 export const EMOTIONS = [
   'neutral',
   'wary',
@@ -72,6 +72,7 @@ export const POSE_USAGE = {
   sit: 4,
   guard: 3,
   hero: 8,
+  challenge: 6,
 };
 
 export const EMOTION_PRIORITY = {
