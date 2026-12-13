@@ -12,7 +12,7 @@
       "name": "cutouts",
       "kind": "cutout",
       "file": "index/cutouts.json",
-      "count": 382
+      "count": 404
     },
     {
       "name": "extras",
@@ -1240,6 +1240,84 @@
       }
     },
     {
+      "path": "cutouts/lhytaria-desk-full-focused-front.png",
+      "kind": "cutout",
+      "width": 658,
+      "height": 1180,
+      "canvas": "own",
+      "bytes": 675645,
+      "sha256": "8e15f74742cf2de1c4bb33a4964e53430b66dbae7ad4ef9f38807608e1f75b47",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Sitzt in der Luft, Fuesse flach, keine Moebel. Blick gerade: fokussiert. Key gruen, coverage 46.35%, weiche Kante 773 px, bbox 126,114 578x1043, skaliert 1051->1180, Raender 4/3/4/3 px. Figur laut locks/characters.json lhytaria: langes dunkelmarineblaues Haar mit violetten Highlights, violette Augen, schwarzer Editor-Anzug mit silbernen Verschluessen, fingerlose Handschuhe.",
+      "hasText": false,
+      "character": "lhytaria",
+      "pose": "desk",
+      "emotion": "focused",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 412897,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/lhytaria-desk-full-neutral-front.png",
+      "kind": "cutout",
+      "width": 463,
+      "height": 1151,
+      "canvas": "own",
+      "bytes": 481567,
+      "sha256": "ce0ba4e5356a6675118da5b58dfa5653a05cb7022731b06982284d14c1413639",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Sitzt in der Luft, Knie auseinander, Fuesse flach am Boden, Haende auf den Knien, nichts unter der Huefte, keine Moebel. Gesicht ruhig: neutral. Dritter Versuch; die ersten zwei sind in out/wave/m2/rejected/ (gekreuzte Beine, dunkle Masse unter der Huefte). Key gruen, coverage 48.64%, weiche Kante 717 px, bbox 188,62 455x1143, Raender 4/4/4/4 px. Figur laut locks/characters.json lhytaria: langes dunkelmarineblaues Haar mit violetten Highlights, violette Augen, schwarzer Editor-Anzug mit silbernen Verschluessen, fingerlose Handschuhe.",
+      "hasText": false,
+      "character": "lhytaria",
+      "pose": "desk",
+      "emotion": "neutral",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 273692,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/lhytaria-desk-full-wary-front.png",
+      "kind": "cutout",
+      "width": 555,
+      "height": 1110,
+      "canvas": "own",
+      "bytes": 614552,
+      "sha256": "58d035c511edb8c1ba1d05a6f0a8eef4b9571f42842ca7e367b9e7768104a1f8",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Sitzt in der Luft, keine Moebel in der Datei. Kopf gesenkt, Augen verengt: wachsam. Hohe Kantenzahl (1438 px weiche Kante), Kontur pruefen. Key gruen, coverage 49.21%, weiche Kante 1438 px, bbox 142,73 547x1102, Raender 4/4/4/4 px. Figur laut locks/characters.json lhytaria: langes dunkelmarineblaues Haar mit violetten Highlights, violette Augen, schwarzer Editor-Anzug mit silbernen Verschluessen, fingerlose Handschuhe.",
+      "hasText": false,
+      "character": "lhytaria",
+      "pose": "desk",
+      "emotion": "wary",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 312871,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/lhytaria-edit-focused.png",
       "kind": "cutout",
       "width": 567,
@@ -1318,6 +1396,32 @@
       }
     },
     {
+      "path": "cutouts/lhytaria-lean-full-focused-front.png",
+      "kind": "cutout",
+      "width": 392,
+      "height": 1183,
+      "canvas": "own",
+      "bytes": 499353,
+      "sha256": "09095aa732e7b654ef29a252ad3f7842d866ad21d01d55926fdb0c677750ab5a",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Gewicht auf einem Bein, Blick gerade: fokussiert. Key gruen, coverage 52.07%, weiche Kante 910 px, bbox 234,50 384x1175, Raender 4/4/4/4 px. Figur laut locks/characters.json lhytaria: langes dunkelmarineblaues Haar mit violetten Highlights, violette Augen, schwarzer Editor-Anzug mit silbernen Verschluessen, fingerlose Handschuhe.",
+      "hasText": false,
+      "character": "lhytaria",
+      "pose": "lean",
+      "emotion": "focused",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 222281,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/lhytaria-lean-full-front.png",
       "kind": "cutout",
       "width": 379,
@@ -1340,6 +1444,32 @@
       "alpha": {
         "hasAlpha": true,
         "transparentPixels": 223130,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/lhytaria-lean-full-wary-front.png",
+      "kind": "cutout",
+      "width": 326,
+      "height": 1192,
+      "canvas": "own",
+      "bytes": 435815,
+      "sha256": "67ed7894d32f808856f3d02f3ca2c2aa8e9ab47527441975b4e0cbb1074ddcd0",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Gewicht auf einem Bein, keine Wand in der Datei. Augen verengt: wachsam. Key gruen, coverage 55.33%, weiche Kante 770 px, bbox 254,39 318x1184, Raender 4/4/4/4 px. Figur laut locks/characters.json lhytaria: langes dunkelmarineblaues Haar mit violetten Highlights, violette Augen, schwarzer Editor-Anzug mit silbernen Verschluessen, fingerlose Handschuhe.",
+      "hasText": false,
+      "character": "lhytaria",
+      "pose": "lean",
+      "emotion": "wary",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 173568,
         "cornersTransparent": true
       }
     },
@@ -1527,6 +1657,32 @@
       }
     },
     {
+      "path": "cutouts/lhytaria-stand-full-focused-front.png",
+      "kind": "cutout",
+      "width": 316,
+      "height": 1151,
+      "canvas": "own",
+      "bytes": 374150,
+      "sha256": "b680dcaab3ac25ebfa1c58cbb08c7917a731509ef5aa351b779b5e3dd856f217",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Ganze Figur, Blick gerade, Brauen zusammen: fokussiert. Key gruen, coverage 56.29%, weiche Kante 693 px, bbox 258,59 308x1143, Raender 4/4/4/4 px. Figur laut locks/characters.json lhytaria: langes dunkelmarineblaues Haar mit violetten Highlights, violette Augen, schwarzer Editor-Anzug mit silbernen Verschluessen, fingerlose Handschuhe.",
+      "hasText": false,
+      "character": "lhytaria",
+      "pose": "stand",
+      "emotion": "focused",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 158970,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/lhytaria-stand-full-neutral-three-quarter.png",
       "kind": "cutout",
       "width": 295,
@@ -1604,6 +1760,32 @@
         "cornersTransparent": true
       },
       "supersededBy": "cutouts/lhytaria-stand-full-neutral-three-quarter.png"
+    },
+    {
+      "path": "cutouts/lhytaria-stand-full-wary-front.png",
+      "kind": "cutout",
+      "width": 343,
+      "height": 1186,
+      "canvas": "own",
+      "bytes": 494124,
+      "sha256": "8b6429633ba074cf4779e6f48a3795a46de3a1327afe345cd490c57f7f10ce5f",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Ganze Figur Kopf bis Boots, 4 px Rand, Ecken transparent. Augen verengt: wachsam. Key gruen, coverage 56.29%, weiche Kante 815 px, bbox 247,44 335x1178, Raender 4/4/4/4 px. Figur laut locks/characters.json lhytaria: langes dunkelmarineblaues Haar mit violetten Highlights, violette Augen, schwarzer Editor-Anzug mit silbernen Verschluessen, fingerlose Handschuhe.",
+      "hasText": false,
+      "character": "lhytaria",
+      "pose": "stand",
+      "emotion": "wary",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 177821,
+        "cornersTransparent": true
+      }
     },
     {
       "path": "cutouts/lhytaria-stand-neutral.png",
@@ -2140,6 +2322,84 @@
       }
     },
     {
+      "path": "cutouts/lillith-desk-full-focused-front.png",
+      "kind": "cutout",
+      "width": 632,
+      "height": 1153,
+      "canvas": "own",
+      "bytes": 831549,
+      "sha256": "506a0f4d530c49d5ed6a96208e83e6c28f464adfd19459460fafbfe06bc6e818",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Sitzt in der Luft, Blick gerade. Mantel liegt unter dem Koerper breit auf wie eine Bank, violettes Futter sichtbar. Gleicher Mangel wie bei vex. Key gruen, coverage 49.21%, weiche Kante 855 px, bbox 103,53 624x1145, Raender 4/4/4/4 px. Figur laut locks/characters.json lillith: langes magenta-violettes Haar, violette Augen, schwarzer asymmetrischer Mantel mit violettem Futter und Silberkette.",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "desk",
+      "emotion": "focused",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 370127,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/lillith-desk-full-neutral-front.png",
+      "kind": "cutout",
+      "width": 529,
+      "height": 1103,
+      "canvas": "own",
+      "bytes": 639407,
+      "sha256": "8c5d07343916b86d8d987a9e4c806a1bff570094deb44665f81b546462d5fc16",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Sitzt in der Luft, Haende auf den Knien, keine Moebel in der Datei. Gesicht ruhig: neutral. Key gruen, coverage 49.08%, weiche Kante 825 px, bbox 155,82 521x1095, Raender 4/4/4/4 px. Figur laut locks/characters.json lillith: langes magenta-violettes Haar, violette Augen, schwarzer asymmetrischer Mantel mit violettem Futter und Silberkette.",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "desk",
+      "emotion": "neutral",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 297129,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/lillith-desk-full-wary-front.png",
+      "kind": "cutout",
+      "width": 650,
+      "height": 1131,
+      "canvas": "own",
+      "bytes": 698039,
+      "sha256": "ab68ef7f3294b06c316b2b3617e112373296cdc64a0883c273cb7554c691f229",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Sitzt in der Luft, keine Moebel in der Datei. Der Mantel legt sich unter dem Koerper breit auf wie eine Bank; das violette Futter ist dort sichtbar. Gleicher Mangel wie bei vex. Ein dritter Versuch mit geschlossenem Mantel ist angeboten. Key gruen, coverage 48.64%, weiche Kante 779 px, bbox 89,72 642x1123, Raender 4/4/4/4 px. Figur laut locks/characters.json lillith: langes magenta-violettes Haar, violette Augen, schwarzer asymmetrischer Mantel mit violettem Futter und Silberkette.",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "desk",
+      "emotion": "wary",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 377540,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/lillith-guard-defensive.png",
       "kind": "cutout",
       "width": 485,
@@ -2244,6 +2504,84 @@
       },
       "cornerRule": "bleed",
       "supersededBy": "cutouts/lillith-lean-amused-v2.png"
+    },
+    {
+      "path": "cutouts/lillith-lean-full-focused-front.png",
+      "kind": "cutout",
+      "width": 374,
+      "height": 1166,
+      "canvas": "own",
+      "bytes": 477968,
+      "sha256": "fad829e8a5d5bfaf74a00065981d97f7b4fc712db7f3c21ed69853ba8015ec8e",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Gewicht auf einem Bein, Blick gerade: fokussiert. Key gruen, coverage 60.56%, weiche Kante 983 px, bbox 235,53 366x1158, Raender 4/4/4/4 px. Figur laut locks/characters.json lillith: langes magenta-violettes Haar, violette Augen, schwarzer asymmetrischer Mantel mit violettem Futter und Silberkette.",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "lean",
+      "emotion": "focused",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 171984,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/lillith-lean-full-neutral-front.png",
+      "kind": "cutout",
+      "width": 330,
+      "height": 1152,
+      "canvas": "own",
+      "bytes": 450661,
+      "sha256": "0271280b25d3cabae2ebaeafa7db719518ca3ec4e72101c8f7d3cabf6e1c0710",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Gewicht auf einem Bein, keine Wand in der Datei. Abweichung: hoher Mantelschlitz zeigt ein blosses Bein, dazu Absaetze statt Boots. Die anderen sieben Dateien tragen Stiefel. Key gruen, coverage 60.47%, weiche Kante 748 px, bbox 248,67 322x1144, Raender 4/4/4/4 px. Figur laut locks/characters.json lillith: langes magenta-violettes Haar, violette Augen, schwarzer asymmetrischer Mantel mit violettem Futter und Silberkette.",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "lean",
+      "emotion": "neutral",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 150289,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/lillith-lean-full-wary-front.png",
+      "kind": "cutout",
+      "width": 375,
+      "height": 1114,
+      "canvas": "own",
+      "bytes": 458991,
+      "sha256": "6dce472b7332dcebe83868ef9d964d91b2309d6de7e57f72ecb5a9f2a2ae2c67",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Gewicht auf einem Bein, Augen verengt: wachsam. Stiefel wie in den uebrigen Dateien. Key gruen, coverage 55.99%, weiche Kante 603 px, bbox 224,82 367x1106, Raender 4/4/4/4 px. Figur laut locks/characters.json lillith: langes magenta-violettes Haar, violette Augen, schwarzer asymmetrischer Mantel mit violettem Futter und Silberkette.",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "lean",
+      "emotion": "wary",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 183847,
+        "cornersTransparent": true
+      }
     },
     {
       "path": "cutouts/lillith-lean-smirk.png",
@@ -2456,6 +2794,32 @@
       }
     },
     {
+      "path": "cutouts/lillith-stand-full-focused-front.png",
+      "kind": "cutout",
+      "width": 352,
+      "height": 1161,
+      "canvas": "own",
+      "bytes": 448507,
+      "sha256": "b7dc73e724602d15e18dfdebdc47a44f5e71e26335691bc372b1990e36340ec0",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Ganze Figur, Blick gerade, Brauen zusammen: fokussiert. Key gruen, coverage 58.73%, weiche Kante 823 px, bbox 239,58 344x1153, Raender 4/4/4/4 px. Figur laut locks/characters.json lillith: langes magenta-violettes Haar, violette Augen, schwarzer asymmetrischer Mantel mit violettem Futter und Silberkette.",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "stand",
+      "emotion": "focused",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 168656,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/lillith-stand-full-three-quarter.png",
       "kind": "cutout",
       "width": 313,
@@ -2478,6 +2842,32 @@
       "alpha": {
         "hasAlpha": true,
         "transparentPixels": 130323,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/lillith-stand-full-wary-front.png",
+      "kind": "cutout",
+      "width": 345,
+      "height": 1172,
+      "canvas": "own",
+      "bytes": 442099,
+      "sha256": "4d8507c552bbb7833b9cd2e659020a166907ad609f7f72341fd09852a2a1e692",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Ganze Figur Kopf bis Boots, 4 px Rand, Ecken transparent. Augen verengt: wachsam. Key gruen, coverage 61.86%, weiche Kante 676 px, bbox 246,49 337x1164, Raender 4/4/4/4 px. Figur laut locks/characters.json lillith: langes magenta-violettes Haar, violette Augen, schwarzer asymmetrischer Mantel mit violettem Futter und Silberkette.",
+      "hasText": false,
+      "character": "lillith",
+      "pose": "stand",
+      "emotion": "wary",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 154231,
         "cornersTransparent": true
       }
     },
@@ -3330,6 +3720,84 @@
       "emptyBackground": true
     },
     {
+      "path": "cutouts/shinon-desk-full-focused-front.png",
+      "kind": "cutout",
+      "width": 587,
+      "height": 1153,
+      "canvas": "own",
+      "bytes": 605779,
+      "sha256": "cf93fbb94ccc9d153bf27e6182ee2c5cd752e63f0ae6f17a8a5f87e0fc44af07",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Sitzt in der Luft, Haende auf den Knien, keine Moebel in der Datei. Blick gerade, Brauen zusammen: fokussiert. Key gruen, coverage 44.34%, weiche Kante 1248 px, bbox 125,54 579x1145, Raender 4/4/4/4 px. Figur laut locks/characters.json shinon: silberweisses Haar im hohen Dutt mit losen Seitenstraehnen, klare blaue Augen, schwarzer hochgeschlossener Tactical-Anzug mit Cyan-Kanten.",
+      "hasText": false,
+      "character": "shinon",
+      "pose": "desk",
+      "emotion": "focused",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 376733,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/shinon-desk-full-neutral-front.png",
+      "kind": "cutout",
+      "width": 472,
+      "height": 1139,
+      "canvas": "own",
+      "bytes": 534375,
+      "sha256": "d7c81accec34e0485fa9768cbf1a598147fbcd42c2f2384769e0f2009c522d50",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Sitzt in der Luft auf Schreibtischhoehe, Fuesse flach am Boden, Haende auf den Knien, keine Moebel in der Datei. Gesicht ruhig: neutral. Key gruen, coverage 44.40%, weiche Kante 1062 px, bbox 181,60 464x1131, Raender 4/4/4/4 px. Figur laut locks/characters.json shinon: silberweisses Haar im hohen Dutt mit losen Seitenstraehnen, klare blaue Augen, schwarzer hochgeschlossener Tactical-Anzug mit Cyan-Kanten.",
+      "hasText": false,
+      "character": "shinon",
+      "pose": "desk",
+      "emotion": "neutral",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 298921,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/shinon-desk-full-wary-front.png",
+      "kind": "cutout",
+      "width": 637,
+      "height": 1180,
+      "canvas": "own",
+      "bytes": 732608,
+      "sha256": "c6855ed63b7820351481d031ee6ea652a4d1ac77735d6cab50ac514920368928",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Sitzt in der Luft, Haende auf den Knien, keine Moebel in der Datei. Kopf leicht gesenkt, Augen verengt: wachsam. Key gruen, coverage 42.52%, weiche Kante 1059 px, bbox 120,104 582x1085, skaliert 1043->1180, Raender 4/3/4/3 px. Figur laut locks/characters.json shinon: silberweisses Haar im hohen Dutt mit losen Seitenstraehnen, klare blaue Augen, schwarzer hochgeschlossener Tactical-Anzug mit Cyan-Kanten.",
+      "hasText": false,
+      "character": "shinon",
+      "pose": "desk",
+      "emotion": "wary",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 428719,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/shinon-guard-wary.png",
       "kind": "cutout",
       "width": 342,
@@ -3382,6 +3850,32 @@
       }
     },
     {
+      "path": "cutouts/shinon-lean-full-focused-front.png",
+      "kind": "cutout",
+      "width": 348,
+      "height": 1199,
+      "canvas": "own",
+      "bytes": 437452,
+      "sha256": "8fdbd936604052438feb18422edfc37d7200a3cca148a605596f08ec994cd084",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Gewicht auf einem Bein, Huefte verschoben, keine Wand in der Datei. Blick gerade: fokussiert. Key gruen, coverage 49.61%, weiche Kante 1166 px, bbox 247,40 340x1191, Raender 4/4/4/4 px. Figur laut locks/characters.json shinon: silberweisses Haar im hohen Dutt mit losen Seitenstraehnen, klare blaue Augen, schwarzer hochgeschlossener Tactical-Anzug mit Cyan-Kanten.",
+      "hasText": false,
+      "character": "shinon",
+      "pose": "lean",
+      "emotion": "focused",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 210260,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/shinon-lean-full-front.png",
       "kind": "cutout",
       "width": 311,
@@ -3404,6 +3898,32 @@
       "alpha": {
         "hasAlpha": true,
         "transparentPixels": 179970,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/shinon-lean-full-wary-front.png",
+      "kind": "cutout",
+      "width": 385,
+      "height": 1178,
+      "canvas": "own",
+      "bytes": 445173,
+      "sha256": "21613eab824227b1a7c96ecc100cb16daa7ca45e169b1021156fb00c22a95ab1",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Gewicht auf einem Bein, Huefte verschoben, keine Wand in der Datei. Augen verengt: wachsam. Key gruen, coverage 43.35%, weiche Kante 1054 px, bbox 191,47 377x1170, Raender 4/4/4/4 px. Figur laut locks/characters.json shinon: silberweisses Haar im hohen Dutt mit losen Seitenstraehnen, klare blaue Augen, schwarzer hochgeschlossener Tactical-Anzug mit Cyan-Kanten.",
+      "hasText": false,
+      "character": "shinon",
+      "pose": "lean",
+      "emotion": "wary",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 256929,
         "cornersTransparent": true
       }
     },
@@ -3697,6 +4217,32 @@
       }
     },
     {
+      "path": "cutouts/shinon-stand-full-focused-front.png",
+      "kind": "cutout",
+      "width": 338,
+      "height": 1166,
+      "canvas": "own",
+      "bytes": 485318,
+      "sha256": "0f4b10d3e0084988d64f5abd8e22933b585d748826a6856bbe0bb02c8948aa6d",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Brauen zusammengezogen, Blick gerade: liest sich fokussiert. Key gruen, coverage 51.74%, weiche Kante 1187 px, bbox 248,48 330x1158, Raender 4/4/4/4 px. Figur laut locks/characters.json shinon: silberweisses Haar im hohen Dutt mit losen Seitenstraehnen, klare blaue Augen, schwarzer hochgeschlossener Tactical-Anzug mit Cyan-Kanten.",
+      "hasText": false,
+      "character": "shinon",
+      "pose": "stand",
+      "emotion": "focused",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 190182,
+        "cornersTransparent": true
+      }
+    },
+    {
       "path": "cutouts/shinon-stand-full-neutral-three-quarter.png",
       "kind": "cutout",
       "width": 272,
@@ -3771,6 +4317,32 @@
       "alpha": {
         "hasAlpha": true,
         "transparentPixels": 136602,
+        "cornersTransparent": true
+      }
+    },
+    {
+      "path": "cutouts/shinon-stand-full-wary-front.png",
+      "kind": "cutout",
+      "width": 315,
+      "height": 1169,
+      "canvas": "own",
+      "bytes": 457871,
+      "sha256": "5259c67b1aae50bbd1deb2b72029609c518cd721761f64e37b5d6568596c50b3",
+      "license": "CC-BY-4.0",
+      "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
+      "status": "keep",
+      "notes": "Ganze Figur Kopf bis Boots, 4 px Rand je Seite, Ecken transparent. Augen verengt, Mund geschlossen: liest sich wachsam. Key gruen, coverage 53.53%, weiche Kante 1211 px, bbox 260,47 307x1161, Raender 4/4/4/4 px. Figur laut locks/characters.json shinon: silberweisses Haar im hohen Dutt mit losen Seitenstraehnen, klare blaue Augen, schwarzer hochgeschlossener Tactical-Anzug mit Cyan-Kanten.",
+      "hasText": false,
+      "character": "shinon",
+      "pose": "stand",
+      "emotion": "wary",
+      "angle": "front",
+      "framing": "full",
+      "gaze": "camera",
+      "emptyBackground": true,
+      "alpha": {
+        "hasAlpha": true,
+        "transparentPixels": 171110,
         "cornersTransparent": true
       }
     },
