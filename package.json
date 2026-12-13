@@ -3,7 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Private sorted store for every image asset of the Webkit-Factory manhwa pipeline.",
+  "description": "Sorted public store for every image asset of the Webkit-Factory manhwa pipeline.",
+  "license": "CC-BY-4.0",
   "scripts": {
     "assets:index": "node scripts/build-index.mjs && node scripts/build-manifest.mjs",
     "assets:manifest": "node scripts/build-manifest.mjs",
