@@ -35,6 +35,11 @@ const DEFAULT_KIND = {
 // not overwrite it with `regenerate`.
 export const STATUSES = new Set(['keep', 'regenerate', 'drop']);
 
+// The licences the store allows. LICENSING.md is the prose; this is the gate.
+// Images are CC BY 4.0, fonts are SIL OFL 1.1. `internal` was the placeholder of
+// the first import and is deliberately not a licence: it tells a reader nothing.
+export const LICENSES = new Set(['CC-BY-4.0', 'OFL-1.1']);
+
 // The fx family: overlays a compositor lays over a plate. Every overlay is a
 // 1024x1024 RGBA PNG on a transparent background, white only, and its coverage
 // (non-transparent pixels over all pixels) must land in its band. The band comes
@@ -232,6 +237,12 @@ export function audit(root) {
       if (!family.files.includes(file) || entry.path.split('/')[0] !== family.name) {
         add(rel, `index entry points to a missing file`);
         continue;
+      }
+      if (!LICENSES.has(entry.license)) {
+        add(
+          rel,
+          `license ${JSON.stringify(entry.license ?? null)} is not allowed; LICENSING.md allows ${[...LICENSES].join(' and ')}`,
+        );
       }
       const info = measured.get(file);
       if (!info) continue;

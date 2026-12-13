@@ -129,7 +129,7 @@ test('an entry marked supersededBy is listed but not measured against the family
       height: 3,
       bytes: 1,
       sha256: sha,
-      license: 'internal',
+      license: 'CC-BY-4.0',
       origin: 'test fixture',
       status: 'keep',
       notes: '',

@@ -1343,7 +1343,7 @@ Es sind jetzt zwei Verträge, und sie decken sich nicht:
 | `G-prop-hand` | props have no hand anchor and no contract slot that binds a prop to a figure; the contract only has cast slots | `props/badge.png`, `props/data-drive.png`, `props/door-handle.png` |
 | `G-emotion-missing` | the new batch names no emotion, but the MANIFEST slot grammar requires one | `cutouts/lhytaria-challenge-full-front.png`, `cutouts/shinon-stand-full-back.png` |
 | `G-bg-state` | time, weather and damage live in the file name, the contract has no field for them | `backgrounds/backstreet-rain-night-front-damaged.png`, `backgrounds/backstreet-fog-night.jpg` |
-| `G-license-drift` | LICENSING.md says CC BY 4.0, the index says internal | `index/cutouts.json`, `index/references.json` |
+| `G-license-drift` | **geschlossen:** LICENSING.md sagt CC BY 4.0, der Index sagt jetzt dasselbe; `assets:check` erzwingt es | `index/cutouts.json`, `index/references.json` |
 
 ### 5.3 Die Lücken, die erst beim Hinsehen sichtbar wurden
 
@@ -1371,7 +1371,7 @@ Es sind jetzt zwei Verträge, und sie decken sich nicht:
 
 **G-consumer-bridge — es gibt keinen Pfad vom Store in die Pipeline.** Webkit `AGENTS.md` sagt „the sync step is not built yet“; `grep -rn "factory-assets" --include='*.mjs'` = 0 Treffer. Der Vertrag beschreibt logical ids (`cast/vannon-stand-wary`), aber kein Code löst sie auf. Die Sortierung ist heute eine Fleißarbeit ohne Abnehmer — der Abnehmer muss erst gebaut werden.
 
-**G-license-drift — der Index sagt „internal“, die Lizenz sagt CC BY 4.0.** `LICENSING.md` (neu auf `main`) stellt alle Bilder unter CC BY 4.0; 570 von 578 Index-Einträgen tragen `license: "internal"`, 8 tragen `OFL-1.1`. Wer nur den Index liest, hat keine Lizenz; wer nur `LICENSING.md` liest, hat keine Datei-Zuordnung.
+**G-license-drift — geschlossen.** `LICENSING.md` stellt alle Bilder unter CC BY 4.0; 570 von 578 Index-Einträgen trugen `license: "internal"`, 8 tragen `OFL-1.1`. Die 570 sind auf `CC-BY-4.0` umgestellt, `licenses/fx.md` und `licenses/references.md` behaupten es nicht mehr anders, und `assets:check` lässt nur noch `CC-BY-4.0` und `OFL-1.1` durch. Der Test `an entry with license internal fails the check` hält die Regel offen.
 
 ## 6. Zahlen
 
@@ -1434,14 +1434,14 @@ Belege: `chapter01/v2/composer-layers.mjs:95-106` löst `image(rel)` gegen `ROOT
 | „`assets.json` kennt 12 von ≥83 Cutouts“ | Webkit `docs/bestandsliste-webnovel.md` | der Builder kennt 344; nur die committete Datei war alt |
 | „192 Slots = 192 Varianten“ | Store `scripts/gallery-template.md` | 96 Close-Streifen (83–254 px breit) + 96 Vollfiguren, 0 mit Vertragsanker, 12 offiziell |
 | `MANIFEST.contract.slot` = 5 Felder mit Emotion | Store `MANIFEST.json` | 20 von 25 neuen Cutouts haben 4 Tokens, keine Emotion |
-| Bilder stehen unter CC BY 4.0 | Store `LICENSING.md` | 570 von 578 Index-Einträgen sagen `license: "internal"` |
+| Bilder stehen unter CC BY 4.0 | Store `LICENSING.md` | 570 von 578 Index-Einträgen sagten `license: "internal"` — behoben, jetzt `CC-BY-4.0` in allen 570 |
 
 ## 9. Grenzen dieser Prüfung
 
 - Geprüft wurde bei 250 × 320 px pro Zelle plus gezielte 1:1-Messungen. Ein Saum von 1–2 px ist auf dem Kontaktbogen nicht sichtbar; die Bright-Edge-Zahl deckt ihn ab, das Auge nicht.
 - Die zweite Charge (51 Bilder) wurde nach dem Rebase angesehen, aber nicht mit derselben Tiefe wie die ersten 518 (keine 1:1-Nachmessung jeder Datei, nur Metriken für die 25 Cutouts).
 - Kein Bild wurde im Browser gerendert. Ausgesagt ist die Qualität der Datei, nicht die der komponierten Seite.
-- Lizenzen wurden nicht juristisch geprüft. `LICENSING.md` und `LICENSE` sagen CC BY 4.0 für Bilder, OFL für Schriften, AGPL für Code; der Index widerspricht (siehe G-license-drift). Ob das für eine Veröffentlichung reicht, ist eine Entscheidung, keine Messung.
+- Lizenzen wurden nicht juristisch geprüft. `LICENSING.md` und `LICENSE` sagen CC BY 4.0 für Bilder, OFL für Schriften, AGPL für Code; der Index sagt jetzt dasselbe (G-license-drift geschlossen). Ob das für eine Veröffentlichung reicht, ist eine Entscheidung, keine Messung.
 - `inbox/workshop-desk-wide.jpg` ist unindiziert, 1392 × 752, mit eingebrannten Letterbox-Balken; beurteilt (`regenerate`), aber nicht einsortiert, weil `inbox/` keine Familie ist.
 
 ## 10. Arbeitsliste

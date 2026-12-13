@@ -26,7 +26,7 @@ function entryFor(root, path, extra = {}) {
     height: 3,
     bytes: png.length,
     sha256: sha256(png),
-    license: 'internal',
+    license: 'CC-BY-4.0',
     origin: 'test fixture',
     status: 'keep',
     notes: '',
@@ -74,7 +74,7 @@ test('gallery puts a marked entry under Regenerate with a reason', () => {
       height: 10,
       bytes: Buffer.byteLength(svg),
       sha256: sha256(Buffer.from(svg)),
-      license: 'internal',
+      license: 'CC-BY-4.0',
       origin: 'test fixture',
       status: 'regenerate',
       notes: '',
@@ -145,7 +145,7 @@ test('check skips the size rule for a file with no measurable size', () => {
       height: width === null ? null : 3,
       bytes: buffer.length,
       sha256: sha256(buffer),
-      license: 'internal',
+      license: 'CC-BY-4.0',
       origin: 'test',
       status: 'keep',
       notes: '',
@@ -189,7 +189,7 @@ test('check skips the size rule for an entry marked canvas: own', () => {
       height: 3,
       bytes: buffer.length,
       sha256: 'x' + path,
-      license: 'internal',
+      license: 'CC-BY-4.0',
       origin: 'test',
       status: 'keep',
       notes: '',
@@ -236,7 +236,7 @@ test('check fails a size that differs from the family standard', () => {
       height: 3,
       bytes,
       sha256: 'x' + path,
-      license: 'internal',
+      license: 'CC-BY-4.0',
       origin: 'test',
       status: 'keep',
       notes: '',
@@ -255,6 +255,31 @@ test('check fails a size that differs from the family standard', () => {
     );
     const reasons = audit(root).violations.map((violation) => `${violation.path} ${violation.reason}`);
     assert.ok(reasons.some((line) => line.includes('door-c.png') && line.includes('family standard 3x3')));
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('an entry with license internal fails the check', () => {
+  const root = workspace();
+  try {
+    mkdirSync(join(root, 'cutouts'), { recursive: true });
+    const entry = entryFor(root, 'cutouts/vannon-stand.png', { license: 'internal' });
+    const indexFile = join(root, 'index', 'cutouts.json');
+    writeFileSync(indexFile, JSON.stringify([entry], null, 2));
+
+    const refused = audit(root).violations.map((violation) => `${violation.path} ${violation.reason}`);
+    assert.ok(
+      refused.some((line) => line.includes('vannon-stand.png') && line.includes('license')),
+      `an internal licence must be refused, got: ${refused.join(' | ')}`,
+    );
+
+    writeFileSync(indexFile, JSON.stringify([{ ...entry, license: 'CC-BY-4.0' }], null, 2));
+    const accepted = audit(root).violations.map((violation) => `${violation.path} ${violation.reason}`);
+    assert.ok(
+      !accepted.some((line) => line.includes('license')),
+      `CC-BY-4.0 must pass, got: ${accepted.join(' | ')}`,
+    );
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
