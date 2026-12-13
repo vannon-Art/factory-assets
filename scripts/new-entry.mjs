@@ -20,14 +20,25 @@ export function appendEntry(root, entry) {
   const family = entry.path.split('/')[0];
   const file = join(root, 'index', `${family}.json`);
   let entries = [];
+  // A family index may carry a top-level wrapper next to its entries, e.g.
+  // `canvases`. `--append` changes the entry list only and writes the wrapper
+  // back unchanged; losing it would drop a family's declared canvases.
+  let wrapper = null;
   if (existsSync(file)) {
     const parsed = JSON.parse(readFileSync(file, 'utf8'));
-    entries = Array.isArray(parsed) ? parsed : Array.isArray(parsed.entries) ? parsed.entries : [];
+    if (Array.isArray(parsed)) {
+      entries = parsed;
+    } else {
+      entries = Array.isArray(parsed.entries) ? parsed.entries : [];
+      wrapper = { ...parsed };
+    }
   }
   entries = entries.filter((existing) => existing.path !== entry.path);
   entries.push(entry);
   mkdirSync(join(root, 'index'), { recursive: true });
-  writeFileSync(file, `${JSON.stringify(sortEntries(entries), null, 2)}\n`);
+  const sorted = sortEntries(entries);
+  const output = wrapper ? { ...wrapper, entries: sorted } : sorted;
+  writeFileSync(file, `${JSON.stringify(output, null, 2)}\n`);
   return file;
 }
 
