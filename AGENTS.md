@@ -23,3 +23,9 @@ A value the name or `index/<family>.json` does not prove is `unknown`. Do not gu
 - No asset is ever deleted. An index entry may carry `supersededBy`.
 - One family, one owner. If you did not create `index/<family>.json`, do not touch it.
 - Sizes, hashes and alpha in `MANIFEST.json` are measured from the bytes on disk.
+
+## One master per place
+
+- An outdoor place has exactly one master plate, named in `locks/master-<place>.json`. Every `ext-<place>-<weather>` file is an edit of that one file.
+- A weather state changes the light and the weather only. A new place, a new facade or a new camera is another place: give it a new name, not a new weather.
+- `npm run assets:check` runs `assets:master-check`: geometry, full-resolution structure and the declared `facade` must pass, or the entry becomes `regenerate` and the check exits 1.

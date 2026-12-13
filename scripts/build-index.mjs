@@ -15,6 +15,7 @@ const FIELDS = {
   license: 'SPDX id: CC-BY-4.0 (images) or OFL-1.1 (fonts)',
   origin: 'what produced it: tool, prompt id, source sheet, or hand drawn',
   area: 'interior | exterior (only where a family mixes rooms and outdoor plates)',
+  facade: 'facade variant id of an outdoor plate, must equal locks/master-<place>.json',
   status: 'keep | regenerate',
   notes: 'free text',
 };
