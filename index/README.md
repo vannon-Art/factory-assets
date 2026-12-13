@@ -12,14 +12,16 @@ One file per family. `assets.json` is built from these by `npm run assets:index`
   "height": 1536,
   "bytes": 423870,
   "sha256": "...",
-  "license": "internal",
+  "license": "CC-BY-4.0",
   "origin": "chapter01/v2/cast/raw/vannon-stand-wary.jpg, cut by tools/cutout",
   "status": "keep",
   "notes": ""
 }
 ```
 
-`status` is `keep` or `regenerate`. `regenerate` is not a punishment for a file. It is the work list for the next image generation.
+`license` is a closed list, not free text: `CC-BY-4.0` for images, `OFL-1.1` for fonts. `npm run assets:check` fails any other value, including the old placeholder `internal`.
+
+`status` is `keep`, `regenerate` or `drop`. `regenerate` is not a punishment for a file. It is the work list for the next image generation.
 
 ## Canvases
 

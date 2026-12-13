@@ -3,7 +3,7 @@
 // same path. Width, height, bytes and sha256 always come from the file itself.
 //
 // Usage: node scripts/new-entry.mjs <path> [--kind cutout] [--origin "..."] [--notes "..."]
-//        [--status keep] [--license internal] [--corner-rule vignette] [--append]
+//        [--status keep] [--license CC-BY-4.0|OFL-1.1] [--corner-rule vignette] [--append]
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -61,7 +61,9 @@ function main() {
     canvas: Number.isFinite(info.width) && Number.isFinite(info.height) ? `${info.width}x${info.height}` : null,
     bytes: info.bytes,
     sha256: info.sha256,
-    license: flag('license', 'internal'),
+    // Never `internal`: LICENSING.md allows CC-BY-4.0 for images and OFL-1.1
+    // for fonts, and `assets:check` refuses anything else.
+    license: flag('license', 'CC-BY-4.0'),
     origin: flag('origin', ''),
     status: flag('status', 'keep'),
     notes: flag('notes', ''),

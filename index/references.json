@@ -7,7 +7,7 @@
     "canvas": "own",
     "bytes": 62807,
     "sha256": "2610e33ff880087557f7ca96ec95e353e38cb0c5af8e71d0366340ff2f6d93e4",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/98f38aa3-bded-4571-b0ed-e4e014106b7a.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
@@ -20,7 +20,7 @@
     "canvas": "own",
     "bytes": 115922,
     "sha256": "e9ff8416b384a2e172fbc05d7164cadb8882202b7975271523a0aa6bf648f336",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/09209752-389e-4c59-a742-c6f7aacfb859.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
@@ -33,7 +33,7 @@
     "canvas": "own",
     "bytes": 43172,
     "sha256": "47784333545c07ac7cfb64f4c28442204331c874472701834a14acb2ce1a8e5e",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/997e57f0-90b9-4e9f-a9bd-fb9e80f9cfed.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch props family and renders (badge), key green"
@@ -45,7 +45,7 @@
     "height": 1608,
     "bytes": 198734,
     "sha256": "53859d19ca0efbe7a5a318784da0c7117ae881ba055fdbf70b67b907160dab72",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/contact-sheet.jpg (copied as-is on 2026-12-10).",
     "status": "keep",
     "notes": "Contact sheet montage of the 12 cast source sheets. It montages sheets of the 880x1184 canvas, so its own canvas is 994x1608 and cannot match the family standard; canvas: own records that on purpose.",
@@ -59,7 +59,7 @@
     "canvas": "own",
     "bytes": 39984,
     "sha256": "7f2880aa64533fa1623d43e7e575613ce2450e8b6c140ac7d0ada1a0efe120cc",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/15468d65-3aa5-4db6-9777-7c70f6361612.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch props family and renders (data drive), key green"
@@ -72,7 +72,7 @@
     "canvas": "own",
     "bytes": 44794,
     "sha256": "536eb8ebcc15468bbfdc93cc5c3f6ad4470559b7ee8480fe26a757512acf41ad",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/b804c662-4bd6-4024-81bb-0f42f44d2de8.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close the chapter (door handle), key green"
@@ -85,7 +85,7 @@
     "canvas": "own",
     "bytes": 123294,
     "sha256": "b4fccc9d776b964ce9aaeda3fbfecc961b8bad3e28d7910f8282ccaa7ad875c2",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/61578452-2319-4001-9991-06534c3d4d12.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to extras/extra-cat-stray.png."
@@ -98,7 +98,7 @@
     "canvas": "own",
     "bytes": 67474,
     "sha256": "92eb5098611e086818ef20643ace9e0cb3df8e1d3474f2bc24e3aff3ee41b3aa",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/1762b6d2-a398-4598-9a7a-9be7b360f992.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to extras/extra-courier-phone.png."
@@ -111,7 +111,7 @@
     "canvas": "own",
     "bytes": 60486,
     "sha256": "54b04e2923a8ac8242bcb8654bac1f4e4e90f03b729698d9d0b0fb76e0eb9628",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/aaebca1d-f765-4700-bc53-c3d85f0058e3.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to extras/extra-guard-cap.png."
@@ -124,7 +124,7 @@
     "canvas": "own",
     "bytes": 72131,
     "sha256": "578da0e66a8b38b3fd7db4480959e4a595d4981ae81975013de9d1f01ae7c5c5",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/e1ba258e-ae3d-4bb9-ac61-dfaca1fe2e4a.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to extras/extra-oldman-cane.png."
@@ -137,7 +137,7 @@
     "canvas": "own",
     "bytes": 73801,
     "sha256": "8cb3086989118d4da444093b97da5d17f43ddc4047fa948df73b40db6421df87",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/7501e37d-4e92-43ec-817e-f17a217d5863.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to extras/extra-salaryman-umbrella.png."
@@ -150,7 +150,7 @@
     "canvas": "own",
     "bytes": 60749,
     "sha256": "cef201fbc1d588ade159734a193d599411c03dd7b0c5f2159176a35c2bedc5ac",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/09f74ad1-2eed-47b9-be81-e5889d8bc533.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to extras/extra-woman-jacket.png."
@@ -162,7 +162,7 @@
     "height": 1184,
     "bytes": 52131,
     "sha256": "6c0d1dbcf8eceb6dd72532950f1dadd7fa0d3e92b367028444b015494c1ca5dc",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/lhytaria-arms-crossed.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/lhytaria-arms-crossed.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
@@ -175,7 +175,7 @@
     "canvas": "own",
     "bytes": 1002019,
     "sha256": "8cf4f630cf9052c446633dd707c9cefccaf3e1e02c1287a1401d215ffce341a3",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/238b3c1d-f3ab-4a7b-a62d-76efa5e1c862.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-challenge-full-front), key green"
@@ -188,7 +188,7 @@
     "canvas": "own",
     "bytes": 89455,
     "sha256": "2859613384604fba95601a0c5cf7e02eadfbb843896d5d5adb70d7c8af300d14",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/6bc63c2d-3ab3-4f4c-ac9f-3be6193c7a0f.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 2 (lhytaria close afraid), key green"
@@ -201,7 +201,7 @@
     "canvas": "own",
     "bytes": 94247,
     "sha256": "fb10515f05f97fb92c225cefc410d5e182000d57ee0119448d9576e0e747a846",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/9781fa05-e376-4900-bfa4-1da6b6da133c.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close stand emotions (challenged), key green"
@@ -214,7 +214,7 @@
     "canvas": "own",
     "bytes": 90202,
     "sha256": "0a6139afb0ed5701db1134d9fa2ac225c37cb80c202c0d7de0136dc3970fcb9c",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/c6fd0311-5c0d-44e2-b873-b5300bc94ffe.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 2 (lhytaria close concerned), key green"
@@ -227,7 +227,7 @@
     "canvas": "own",
     "bytes": 89216,
     "sha256": "a951ef251557d42da25d1114776e41d02e7228a9e409711b5352ce7b845158c5",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/7f9b5e75-c87d-4122-9ea9-055803faf8ae.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close the chapter (lhytaria close defensive tq), key green"
@@ -240,7 +240,7 @@
     "canvas": "own",
     "bytes": 93596,
     "sha256": "93d9f6367a917471d22c81fcbb92a088d284ce27075b01b1e9fae9aa51fc92e7",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/07d8b423-2056-4ebc-a009-6dae42aa8710.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 2 (focused), key green"
@@ -253,7 +253,7 @@
     "canvas": "own",
     "bytes": 88074,
     "sha256": "8e3d757d57c8b7c3bc894580c039a33b2ad10edab8a5b4846a877782c6c500eb",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/07420202-c9e5-4b8e-893a-b8ff1488983a.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 1, key green"
@@ -266,7 +266,7 @@
     "canvas": "own",
     "bytes": 78540,
     "sha256": "bd3449ec9ae37adbc3941856e9bf8f6718ebfb64b7637bfde73f1730a73ca096",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/2904cc22-c53d-4e5e-a6bd-834ef7c9984e.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero and re-shoots (desk wary re-shoot), key green"
@@ -279,7 +279,7 @@
     "canvas": "own",
     "bytes": 88633,
     "sha256": "55c7ea2df32c7b066b5c1aea4fa86cb95eeb3d8afd261f76e5573206f5df3838",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/47a61867-a099-465a-af26-2a144390872f.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 2 (wary), key green"
@@ -292,7 +292,7 @@
     "canvas": "own",
     "bytes": 86567,
     "sha256": "15925ea97d624699086a7d7bfe05bbfe4b04b856157747fc1ba0444d12c9dd61",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/ff7632ac-17d2-407b-9c30-cf4dc432e7db.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
@@ -305,7 +305,7 @@
     "canvas": "own",
     "bytes": 94536,
     "sha256": "830123e0c0525a512a53681d79cffa33f0c56b719afb9a692f703dd82c250974",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/7070ff17-efd5-4858-ba5b-e35459468f41.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero and re-shoots (hero heroic), key green"
@@ -318,7 +318,7 @@
     "canvas": "own",
     "bytes": 91355,
     "sha256": "7301629dbfa47d10452d72e670f584fa173ae9acf8980a0efd4e89853b7dd64e",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/38689fa8-8580-490a-a187-be11b56cc144.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close 1, key green"
@@ -331,7 +331,7 @@
     "canvas": "own",
     "bytes": 102177,
     "sha256": "e280dae5a47e23eaacb2ea70c46233f096fd96bab658928f8f09a1f32372d418",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/df9b53b7-ec7b-49ef-a04c-684d9f0f2c7f.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 2 (lhytaria close shocked), key green"
@@ -343,7 +343,7 @@
     "height": 1184,
     "bytes": 107952,
     "sha256": "c471516fd438b64dd10266cff7dd82e2db2780dc9c9d6870daf3e9f7bb841842",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/lhytaria-close-skeptical.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/lhytaria-close-skeptical.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
@@ -356,7 +356,7 @@
     "canvas": "own",
     "bytes": 82300,
     "sha256": "9b78940bf20c105e1e2d19b939c35a4e44a1489de9ed01dad2731c7f3d86e1f6",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/3c71fd73-6986-4daf-a44a-f8cc85b97141.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close stand emotions (skeptical), key green"
@@ -369,7 +369,7 @@
     "canvas": "own",
     "bytes": 94094,
     "sha256": "587ca4e876bb7d2a4c321b9c77f729a68f1fd0978b8c7f98bb0123426f546f70",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/ad38c286-f3ee-490e-b807-b1ebd99cd3c0.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
@@ -382,7 +382,7 @@
     "canvas": "own",
     "bytes": 1042380,
     "sha256": "cf94a5785fe3ea178eae8131997b5eb034736b4bb59f524c96c8b27973d5c3ff",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/80a0fb36-5d1d-4aa6-b869-80067669ccb9.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-command-full-front), key green"
@@ -394,7 +394,7 @@
     "height": 1184,
     "bytes": 61538,
     "sha256": "524f166fe6bb94ae7b9bf676e6235427f0dd93ccc88f2ce86fee72047301b0e3",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/lhytaria-edit-focused.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/lhytaria-edit-focused.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
@@ -407,7 +407,7 @@
     "canvas": "own",
     "bytes": 1079818,
     "sha256": "7eaac010f3d3c626ac322d2b7d9c2c47352ce8e2948afadcaab835e0eb7032be",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/3051a6ae-1e8c-4448-8cf7-4636f9554e9b.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-guard-full-front), key green"
@@ -420,7 +420,7 @@
     "canvas": "own",
     "bytes": 71932,
     "sha256": "9b2308cda0a43545ed25750cf865e0453c89f0e9b5db058ca22faeba07342c9b",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/a4c5e11b-2899-4d6e-8d89-882a57678573.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
@@ -433,7 +433,7 @@
     "canvas": "own",
     "bytes": 943742,
     "sha256": "f613e605c45882ad528af5a5bc5be0809e6be5aea9844516b6b133de1d970c24",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/bfb65134-a3d3-4ecc-a425-36ef24ff1394.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-lean-full-front), key green"
@@ -445,7 +445,7 @@
     "height": 1184,
     "bytes": 116570,
     "sha256": "bc0144ff0eeb70d8f47798d05ea03ed1ca356f95da42f50877086ab624f46c17",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/portraits/lhytaria.jpg (copied as-is on 2026-12-10). Freebuff generate_image, 2026-12-08. Long dark navy hair with violet highlights, violet eyes, black editor suit, stylus. Prompt in references/sources.json.",
     "status": "keep",
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
@@ -458,7 +458,7 @@
     "canvas": "own",
     "bytes": 73267,
     "sha256": "6fabe3826d9936b8b2917c7d69d72eacc89e7aa818ae43f206681eb8041a2aba",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/c15820ed-5cb7-4426-9a37-e5a2e9e46559.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch movement poses (lhytaria sit focused), key green"
@@ -471,7 +471,7 @@
     "canvas": "own",
     "bytes": 61647,
     "sha256": "a62b2eba090f3b51adaefb43b0946ccbb5b7e44f6aec1f47a0231bf6070315eb",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/62145819-e3ca-4739-a907-301334fb3b81.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-afraid.png."
@@ -484,7 +484,7 @@
     "canvas": "own",
     "bytes": 61969,
     "sha256": "0134af8f4124f208316e232ca7c973ca2a69b89f7886ffcdb135d069bf5c48be",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/3cf5d63f-3ca4-462e-85e7-d82db6853bd0.jpg",
     "status": "keep",
     "notes": "chroma green #00ff00 (green key) source for the keyer, batch cast emotions 2 (lhytaria-stand-angry)"
@@ -497,7 +497,7 @@
     "canvas": "own",
     "bytes": 72423,
     "sha256": "3f2e51f073a98645d73f625cc50c903ecdc2821e21ebe7eee44baea37c42df0d",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/5b23a51d-1c17-4a10-a35d-12d8933f8bda.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch challenged 1, key green"
@@ -510,7 +510,7 @@
     "canvas": "own",
     "bytes": 64350,
     "sha256": "a3fcfcb48e541f89f54faee5cdc8b61008cf4e80c8cc1804dd2074439606c06b",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/8db3fe08-e999-4e93-be9e-08e39364f91a.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-embarrassed.png."
@@ -523,7 +523,7 @@
     "canvas": "own",
     "bytes": 869399,
     "sha256": "3e517fbee8078f0afd0c0ce3f2a36e79f12807131a1e7638b664e10e7e16ee0e",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/fbeb9a37-2d1f-4ad0-ba0b-8b5e650ca414.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 2 full-body poses (lhytaria-stand-full-back), key green"
@@ -536,7 +536,7 @@
     "canvas": "own",
     "bytes": 890728,
     "sha256": "32abd3fa9c71e78b1f428aed9a01a5fcde777e51de43d53cefe86d4e59c79792",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/583f17f7-a480-4943-8374-b711321ecbee.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 2 full-body poses (lhytaria-stand-full-profile), key green"
@@ -549,7 +549,7 @@
     "canvas": "own",
     "bytes": 910511,
     "sha256": "cc70b46f622661066d639751fd5ba7b56469a9f508d58fd179eb981952ea888d",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/0dab8293-c030-4ff9-b0bb-34199b4861ad.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-stand-full-three-quarter), key green"
@@ -562,7 +562,7 @@
     "canvas": "own",
     "bytes": 55355,
     "sha256": "a6f83adee07c1246ad4c1d30952c97b310fd10943048f9b0086dd2321ecae30b",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/e1a445fc-2fd2-4ec4-b61c-2a7b02dcbc05.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/lhytaria-stand-neutral.png."
@@ -575,7 +575,7 @@
     "canvas": "own",
     "bytes": 61141,
     "sha256": "779a24298014a1c9f68c286ba4c37d6e2e4ca8175f859882b843d8803f94e754",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/713e7201-f50c-46b1-8de7-5cf740d284e5.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lhytaria-stand-shocked.png."
@@ -588,7 +588,7 @@
     "canvas": "own",
     "bytes": 1040555,
     "sha256": "3ecfeccfd08f6d9690524c1ec161bcb553054b764ed7ec0c79dee8b5129cefc9",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/731c3ad0-afc1-4ebf-9843-7240c2c92ce5.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (lhytaria-walk-full-front-v2), key green"
@@ -601,7 +601,7 @@
     "canvas": "own",
     "bytes": 856784,
     "sha256": "607845c16931130c4d6260a992957495baaae389d56f6d099a4fc6abcabd581d",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/3c1faa96-6c6b-4bfc-a697-f4022fa8e22d.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 1 lhytaria full-body poses (lhytaria-walk-full-front), key green",
@@ -615,7 +615,7 @@
     "canvas": "own",
     "bytes": 859417,
     "sha256": "947e1bf057a5a701f0e0a5f86f3a53877a01846e86861e5d1b05de509be22280",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/e23925c3-f7ad-4309-a44c-38c284592c38.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-arms-crossed-full-front), key green"
@@ -627,7 +627,7 @@
     "height": 1184,
     "bytes": 75043,
     "sha256": "2cab33d53ed062802c70461532e1132f5866a5c35e4da643e9c5027c25eef595",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/lillith-challenge.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/lillith-challenge.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
@@ -639,7 +639,7 @@
     "height": 1184,
     "bytes": 122050,
     "sha256": "fa97a7e1bdce416c7a6f28e0ffe30d7d89ce4337117bc9c8b298d63c2b61e3ca",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/lillith-close-amused.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/lillith-close-amused.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
@@ -652,7 +652,7 @@
     "canvas": "own",
     "bytes": 103995,
     "sha256": "0343205dd6656a958509e30354d740408583da5de6bd4928c76474d1800f37e8",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/3430a0d1-cc1d-4d4a-abcc-091da314317f.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 2 (lillith close angry), key green"
@@ -665,7 +665,7 @@
     "canvas": "own",
     "bytes": 104102,
     "sha256": "e15d422018adf4b3e21c6bac8a9ff32890cfe0c0a46df0b1f77a4cb6fa736492",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/5740bef5-054d-4c64-a7d6-76a934f4f6c6.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close stand emotions (challenged), key green"
@@ -678,7 +678,7 @@
     "canvas": "own",
     "bytes": 100322,
     "sha256": "a15cbdc3511ae7affa16b01dc4c62b6c57fbb883fcaa600fc76d648f3850dcd7",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/99d80051-7951-4697-a118-bc3c5af3c0da.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 2 (lillith close defensive), key green"
@@ -691,7 +691,7 @@
     "canvas": "own",
     "bytes": 91443,
     "sha256": "2a69a9b7384ee4519a2b56623337952f27a02a9745ee2691360d5d597bbd4123",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/5a89a536-d5bd-4ca0-b606-706d598dd5f6.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 2 (focused), key green"
@@ -704,7 +704,7 @@
     "canvas": "own",
     "bytes": 95754,
     "sha256": "817a7cb7ffd8819494142ca49ee184d5498e21ea40bc7423a8003104f691b9c2",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/bb2c442b-b862-479e-b4f4-36f8ffb30037.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 1, key green"
@@ -717,7 +717,7 @@
     "canvas": "own",
     "bytes": 83212,
     "sha256": "e043b33fd5d2c887e8f281d77d47a6037083916e53caf9771249ca431d34431e",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/4d26648c-6683-4e5e-bf0e-08f23c7fa5d6.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero and re-shoots (desk wary re-shoot), key green"
@@ -730,7 +730,7 @@
     "canvas": "own",
     "bytes": 88194,
     "sha256": "78cab1a485c410d3dbffa3dbdf64cac9ebbdec85fa0adee8b01519121b57250e",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/9b6695cf-ce35-436d-8078-7a021111c373.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 2 (wary), key green"
@@ -743,7 +743,7 @@
     "canvas": "own",
     "bytes": 94622,
     "sha256": "5808c4958473741ae5085280b11c3d6f791f32faf1629b61bf13ce7ea4350c47",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/d41d8a7a-630c-4136-984b-8f9728843c7b.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
@@ -756,7 +756,7 @@
     "canvas": "own",
     "bytes": 97090,
     "sha256": "abdd4ae51d45e96528ad2a04eda954f690ff517ffb95291d8b97787eb8c9a10d",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/34a66df7-4cef-47f3-b11d-c5ddcbb08029.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero and re-shoots (hero heroic), key green"
@@ -769,7 +769,7 @@
     "canvas": "own",
     "bytes": 102056,
     "sha256": "863528b07d5283b9e1615412381e820dc5616a93be3d7c31493314c45bd809a3",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/f020a1b4-4c91-49e4-af2e-0ce15b020f29.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close 1, key green"
@@ -782,7 +782,7 @@
     "canvas": "own",
     "bytes": 103583,
     "sha256": "2ffbb0b5b2b21ccf291def2f3bee9f158d033b33234bc91a1d19556aba657fa6",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/4ce7b12d-ffb9-4385-9b44-636624380ddc.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close stand emotions (skeptical), key green"
@@ -795,7 +795,7 @@
     "canvas": "own",
     "bytes": 95002,
     "sha256": "10f99b9fbe35d4b01a8ee0dff32490d55b25e173162ed4995109001adb287986",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/f04bc72e-2c99-47e0-bbcd-c869d401ffd7.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
@@ -808,7 +808,7 @@
     "canvas": "own",
     "bytes": 880960,
     "sha256": "dd30d1439f9144a8c1548610b3813e6a1eb41459f47e08673f97966da4b284a1",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/cc518ea8-e2be-430d-82ba-059a86b1b1fd.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-command-full-front), key green"
@@ -821,7 +821,7 @@
     "canvas": "own",
     "bytes": 67115,
     "sha256": "1dbd1857c056d1456d93081c483c642ca451d299ff514ec58baf375528432469",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/db04e631-cbec-4ce8-ad12-fdaf73565067.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch slot exact faces (lillith guard defensive), key green"
@@ -834,7 +834,7 @@
     "canvas": "own",
     "bytes": 75929,
     "sha256": "ef0419974a7ef5436c3a0d5f4423e69cb3130d87a6e07e0061a03d5a6832dd03",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/c05856de-213f-422b-a4f9-e7771c98479a.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
@@ -847,7 +847,7 @@
     "canvas": "own",
     "bytes": 73134,
     "sha256": "c39b40e2af18c2647fe721e8fd7aa0f2110827b0ef2a9e617594fe3769a69dde",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/565f0834-8141-459b-af68-cc12c5af75fb.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch props family and renders (lillith lean amused v2), key green"
@@ -860,7 +860,7 @@
     "canvas": "own",
     "bytes": 75120,
     "sha256": "fd3467c17d388acfd8742055e8f7a520b81065f899e10fe38d70a855585a0b61",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/16ed5642-3c15-45ec-b8c8-b084ae9a4981.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch slot exact faces (lillith lean amused), key green"
@@ -872,7 +872,7 @@
     "height": 1184,
     "bytes": 57969,
     "sha256": "37fa89ddeab3059a26765d760b4f2b4c0b8093415af45a162d6811f4cf19dd3c",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/lillith-lean-smirk.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/lillith-lean-smirk.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
@@ -884,7 +884,7 @@
     "height": 1184,
     "bytes": 111545,
     "sha256": "b952fcb41e3f2a3ec8f495a06fe4e21f53f4ab88df6e0245f69ddc875e4f285c",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/portraits/lillith.jpg (copied as-is on 2026-12-10). Freebuff generate_image, 2026-12-08. Long magenta-violet hair, violet eyes, black asymmetric coat, knowing smirk. Prompt in references/sources.json.",
     "status": "keep",
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
@@ -897,7 +897,7 @@
     "canvas": "own",
     "bytes": 983036,
     "sha256": "a542bbd73b4de6974fc05e4f7de2f4543a4162e4d55a7d9bf74dc1b083aa8cf8",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/0585765f-0db9-47e3-9e9d-742bb89b0bf2.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-sit-full-front), key green"
@@ -910,7 +910,7 @@
     "canvas": "own",
     "bytes": 66845,
     "sha256": "efc8c0cbe92bc9d9649b3f73445c5761d6e300c1b3d50c96fafcd7195e0aa994",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/cdff376e-c1e0-4caf-be36-dcc2fbe865fa.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-afraid.png."
@@ -923,7 +923,7 @@
     "canvas": "own",
     "bytes": 70102,
     "sha256": "e17f93fb88b0dae8f43e56056eecc4b796d87935d456067bde1e8eaa07868083",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/d6eab723-68da-4a0e-8ba2-f52a72e5a0e0.jpg",
     "status": "keep",
     "notes": "chroma green #00ff00 (green key) source for the keyer, batch cast emotions 2 (lillith-stand-angry)"
@@ -936,7 +936,7 @@
     "canvas": "own",
     "bytes": 77857,
     "sha256": "d32206b87d44fb7373c94da885b0858d3436302b4368caf17a481c36b8725f0c",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/0d404133-2676-4d30-a8f8-00bd9b1107db.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch challenged 1, key green"
@@ -949,7 +949,7 @@
     "canvas": "own",
     "bytes": 63676,
     "sha256": "0b22613af6be312b14001939c048dae698ad82bed05e9861409dbc78d1206481",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/6e84aef1-d3bb-4d2d-ad64-73125b9b7182.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-embarrassed.png."
@@ -962,7 +962,7 @@
     "canvas": "own",
     "bytes": 877609,
     "sha256": "3759d036ecbcc4108db774bf28e843d7e2df1ed12b3cf3a50fa27afab89c450f",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/edf9f416-9ce0-4547-9c62-3cb68a7b5717.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 2 full-body poses (lillith-stand-full-three-quarter), key green"
@@ -975,7 +975,7 @@
     "canvas": "own",
     "bytes": 61330,
     "sha256": "b38d11a4994a33c6a18644ed65d6239ad652e0427e399b97d85f8f53962f1a42",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/22960adb-8042-4380-ad9b-e4c26788b728.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/lillith-stand-neutral.png."
@@ -988,7 +988,7 @@
     "canvas": "own",
     "bytes": 69391,
     "sha256": "2dd3b15fe365898c4bfbc45fa3fbf6a525786fa6b0d28c1aba4a8ffe611ac5d2",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/300d33f5-61ae-49fd-8876-639dbc6268c6.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/lillith-stand-shocked.png."
@@ -1001,7 +1001,7 @@
     "canvas": "own",
     "bytes": 73330,
     "sha256": "31067d2f7b2cf68c2e9509fbab63af493bee90d5592388684065f0dbb7a5b77e",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/d61109f7-9b63-4981-9d50-84c830ea0536.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch slot exact faces (lillith walk focused), key green"
@@ -1014,7 +1014,7 @@
     "canvas": "own",
     "bytes": 64383,
     "sha256": "05647b30f748ca5975f9c54a2a798b63a4da3bca1db732ada02009799bcc5ec6",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/601f0660-ded8-4460-9210-3933fbef4c46.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch movement poses (lillith walk neutral), key green"
@@ -1027,7 +1027,7 @@
     "canvas": "own",
     "bytes": 73476,
     "sha256": "ebe3c32cd06e151bcd22e94e3a394132c2d6b46cab1746bef26692001a729e2c",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/080830c1-3b27-42e7-a09a-2bd37ddcc9bf.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
@@ -1040,7 +1040,7 @@
     "canvas": "own",
     "bytes": 1091413,
     "sha256": "83ddd590232d402684fd2dd2915344633f7e3512c93c1784ece7364281804b7c",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/4f83259f-0d5e-4ac1-b9ca-c65652473029.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (shinon-arms-crossed-full-front), key green"
@@ -1053,7 +1053,7 @@
     "canvas": "own",
     "bytes": 83654,
     "sha256": "263f32f2ac8dbdcd12869c72e15c7be5cdf50cbc08c1dbce650cfa2721fe0a8d",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/fafa78d3-a861-4327-8c41-df698f83fd9f.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch slot exact faces (shinon arms-crossed focused), key green"
@@ -1066,7 +1066,7 @@
     "canvas": "own",
     "bytes": 86579,
     "sha256": "f24d3be0d70bd15d53fa0a664ffcbf749eeae78e48805323d89d500dd09013b3",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/655f0220-74ed-4933-8b61-e2f5b2c72207.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close stand emotions (challenged), key green"
@@ -1078,7 +1078,7 @@
     "height": 1184,
     "bytes": 108762,
     "sha256": "551c32eb0e7dda45e2285d19d9ad90135f410e29e221bb69d97defefd625ab55",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/shinon-close-concerned.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/shinon-close-concerned.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
@@ -1091,7 +1091,7 @@
     "canvas": "own",
     "bytes": 88068,
     "sha256": "b57630757fe5043759645b606a1e812eea4c86629a944cb13ed44ea75c2dfd04",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/cfe2f25d-23f1-4f2e-96ad-d953df560af6.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 2 (shinon close concerned v2), key green"
@@ -1104,7 +1104,7 @@
     "canvas": "own",
     "bytes": 82092,
     "sha256": "921494b7f38bdd4ae21e0682f673749c68930fd8364cfc324d7aa3bbed042bf8",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/d0a53be7-d9e9-4c34-a7f1-467e8550bf60.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 2 (focused), key green"
@@ -1117,7 +1117,7 @@
     "canvas": "own",
     "bytes": 74513,
     "sha256": "096e831ec667909912cf9b1c0d10debfffeae455d02066242d0d5b7e84a110b3",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/2f873c8f-62af-4d8a-9fb9-9ed670965596.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 1, key green"
@@ -1130,7 +1130,7 @@
     "canvas": "own",
     "bytes": 81594,
     "sha256": "46a24e3213678b5d79a152d158d325c5f08763029866e5a9a3940d8df8624fd0",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/f3591893-e83e-439a-8f0f-607af5f1d08d.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero and re-shoots (desk wary re-shoot), key green"
@@ -1143,7 +1143,7 @@
     "canvas": "own",
     "bytes": 91243,
     "sha256": "fcc01528f9864ca820d4b09fd90451bca1c87c68ac62cad4da754143cee95bd3",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/a12afd16-c541-464e-9015-034ceaed869f.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 2 (wary), key green"
@@ -1156,7 +1156,7 @@
     "canvas": "own",
     "bytes": 76773,
     "sha256": "dd55a7098588ae9796de60ecea33ed48274540eda727c2d32dd18a322826f400",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/f31760fd-2503-4b3b-88bf-e1a798dda480.jpg",
     "status": "keep",
     "notes": "chroma red source for the keyer, batch close emotions 1, key red"
@@ -1169,7 +1169,7 @@
     "canvas": "own",
     "bytes": 94282,
     "sha256": "a4f1640e775a3caf21ac58b12b3f8951bf487fabe70a43546e0332baf0f8f90e",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/42f3f954-7d7f-4f30-bad1-8199cd8fb6a2.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero and re-shoots (hero heroic), key green"
@@ -1182,7 +1182,7 @@
     "canvas": "own",
     "bytes": 88708,
     "sha256": "2fcf3c13d2615414ff7c7be622965d5cd9248073501b17d26c973e8f780a6409",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/8c7d018b-b92a-4795-aa0d-8ac3851baf55.jpg",
     "status": "keep",
     "notes": "chroma red source for the keyer, batch close 1, key red"
@@ -1195,7 +1195,7 @@
     "canvas": "own",
     "bytes": 92232,
     "sha256": "628d96c1d21a0e89a38c42efa643fab226cd33bdf6e09eedf69e6123135b53f1",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/da7feb0b-2458-4721-81b4-4c821e44da8c.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, third shinon skeptical shot, key green"
@@ -1208,7 +1208,7 @@
     "canvas": "own",
     "bytes": 85682,
     "sha256": "29c957088c4b940dae28bde9dcf3cad32ec569b83d833a535afb852b594067c8",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/d4526ba6-b03e-43fb-ba4e-8134471478ed.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close stand emotions (skeptical), key green"
@@ -1221,7 +1221,7 @@
     "canvas": "own",
     "bytes": 87901,
     "sha256": "0c9e514527eb5ddadba5512b53d920b2dccff631f0654af3540dfebadaf1d2d0",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/b92cab3b-f97c-47a4-8953-7a95bb5849d6.jpg",
     "status": "keep",
     "notes": "chroma red source for the keyer, batch close emotions 1, key red"
@@ -1234,7 +1234,7 @@
     "canvas": "own",
     "bytes": 59665,
     "sha256": "5789749d491200eb036dc4d82c83a027ce5e0eed3f94e3ed01d187c189289946",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/4a43394d-7601-4c0f-a7c6-174d697dd3bf.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch movement poses (shinon command focused), key green"
@@ -1246,7 +1246,7 @@
     "height": 1184,
     "bytes": 54564,
     "sha256": "8151badad50baf7e60ff29400060f7d07a9b7865677dd6123927b2eb742a2992",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/shinon-command.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/shinon-command.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
@@ -1259,7 +1259,7 @@
     "canvas": "own",
     "bytes": 59150,
     "sha256": "f5ec5576c415027881f413d8952b58b24cf40445020d268b1b1658a6b9098b1a",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/83a91385-b8a2-41ed-8d46-5a65fbcfa1e3.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch movement poses (shinon guard wary), key green"
@@ -1272,7 +1272,7 @@
     "canvas": "own",
     "bytes": 72116,
     "sha256": "7bcab808f2076addd9b892be7e251396f6216692d646af25c39acf629e63ea1e",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/311b743a-f021-4712-bf68-9a78e71a2c3c.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
@@ -1285,7 +1285,7 @@
     "canvas": "own",
     "bytes": 1058926,
     "sha256": "ff1473331b795a799ce0424dd46a4da49489e687375e0bcc4fa29a4ceed6a54f",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/e09179ad-d17f-4290-8f6e-33a645e9c319.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (shinon-lean-full-front), key green"
@@ -1297,7 +1297,7 @@
     "height": 1184,
     "bytes": 129301,
     "sha256": "2d8a34d2c4472db4628e0724638da265766a58ea23b5b20305c75b0823951755",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/portraits/shinon.jpg (copied as-is on 2026-12-10). Freebuff generate_image, 2026-12-08. Silver-white hair in a high bun, ice-blue eyes, black high-collar tactical suit, cyan holo panels. Prompt in references/sources.json.",
     "status": "keep",
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
@@ -1310,7 +1310,7 @@
     "canvas": "own",
     "bytes": 929857,
     "sha256": "bab5ea7544512fb832862745cd8bdd9555ac89226e44204b2750bf1da8ffcf6d",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/ac611a84-010d-4c25-a6d4-4da289d885ef.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (shinon-sit-full-front), key green"
@@ -1323,7 +1323,7 @@
     "canvas": "own",
     "bytes": 56113,
     "sha256": "71f901ca5b54c4ee70fb523be5078386481ebce1543a84cdf40364d806fb5e3a",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/e1f522d5-ddbc-4cb7-b59e-f8e7759d18dc.jpg",
     "status": "keep",
     "notes": "chroma orange #ff9a2a (orange-bright key) source for the keyer, batch cast emotions 2 (shinon-stand-afraid-orange)"
@@ -1336,7 +1336,7 @@
     "canvas": "own",
     "bytes": 64066,
     "sha256": "361872829e96bce115dc154aa6c1e9a79d444311141ba3d186d40182aa2a5261",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/e7abc9eb-3727-4eaa-ac4c-824b13adc704.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/shinon-stand-afraid.png."
@@ -1349,7 +1349,7 @@
     "canvas": "own",
     "bytes": 59665,
     "sha256": "c78acd3230de7248cdbfe273686e762ee0c13ed0387eb5b1ba686f2f8b2336ce",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/26feba11-5977-4cd9-8624-f7897cf51d59.jpg",
     "status": "keep",
     "notes": "chroma orange #ff9a2a (orange-bright key) source for the keyer, batch cast emotions 2 (shinon-stand-angry-orange)"
@@ -1362,7 +1362,7 @@
     "canvas": "own",
     "bytes": 69782,
     "sha256": "9450dd30d6bebc9788365d9039f741179a587fbb21acfed682b799025cc8bdef",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/f48dc286-1efe-47fd-b6de-ead88894a3e9.jpg",
     "status": "keep",
     "notes": "chroma orange (#ff7a00) source for the keyer, batch challenged 1, key orange"
@@ -1375,7 +1375,7 @@
     "canvas": "own",
     "bytes": 60045,
     "sha256": "53c5184aec15fa181c42e44b57fd8de015e362155df7b47e310e62dbfbab3fd8",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/332b806d-48bb-436a-b59a-3f7395fec733.jpg",
     "status": "keep",
     "notes": "chroma red source for the keyer, batch close 1, key red"
@@ -1388,7 +1388,7 @@
     "canvas": "own",
     "bytes": 64230,
     "sha256": "5071ea33d176f78a2a0047358bc61ae3de27495d51ab4324112199e5886bd362",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/6d6b05fd-fda2-45fd-ac88-e1fd79ee483e.jpg",
     "status": "keep",
     "notes": "chroma orange #ff9a2a (orange-bright key) source for the keyer, batch cast emotions 2 (shinon-stand-embarrassed-orange)"
@@ -1401,7 +1401,7 @@
     "canvas": "own",
     "bytes": 66080,
     "sha256": "cfebf0eb6bd888745d6a6e64207b3c40fae2d10f320f6d4d661e187398a761c8",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/34b62740-1782-4bc7-96a4-90af3145fa99.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/shinon-stand-embarrassed.png."
@@ -1414,7 +1414,7 @@
     "canvas": "own",
     "bytes": 828702,
     "sha256": "bebf1ff5a77b38447e70a76c425c5666f1ad86ce19438f38c9ac8232f82c8e05",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/7ecb22e3-5d53-4367-affa-66ebbeb4f212.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (shinon-stand-full-back), key green"
@@ -1427,7 +1427,7 @@
     "canvas": "own",
     "bytes": 874710,
     "sha256": "e20a3d548dadfcc1c0d4af47dd4768ccde0f73ef061245b4f7e8b7c7b9c1d6fe",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/b21a3ace-142c-4dc9-9e7b-0a221787a797.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (shinon-stand-full-profile), key green"
@@ -1440,7 +1440,7 @@
     "canvas": "own",
     "bytes": 942366,
     "sha256": "d308f3ab2486a499c4db26f4a8cb9069a8d2f92b2f71f676134da8ba243c6c17",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/13bbedec-4cf7-4465-9228-271042a74ae6.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (shinon-stand-full-three-quarter), key green"
@@ -1453,7 +1453,7 @@
     "canvas": "own",
     "bytes": 62159,
     "sha256": "ce7504cd33335a423aa49ff668bf22ee4b474a80f21ff5535b7da1ef4d7c0adc",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/d660f54a-d075-450e-9250-8c169a6cb575.jpg",
     "status": "keep",
     "notes": "chroma orange #ff9a2a (orange-bright key) source for the keyer, batch cast emotions 2 (shinon-stand-neutral-orange)"
@@ -1466,7 +1466,7 @@
     "canvas": "own",
     "bytes": 59409,
     "sha256": "9d7b0f0b62ebc7f8956f710178153b18049b0de23166e7124ff844bf4f9a8801",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/d7034549-1681-4a92-855c-2389f9992a4e.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/shinon-stand-neutral.png."
@@ -1479,7 +1479,7 @@
     "canvas": "own",
     "bytes": 60163,
     "sha256": "e981c7d74e2f2ac19e3a91ffb4ae1b64b9254069df7a158297f8efe54948e906",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/a15422f5-b5cd-4a86-8d55-320be15afdb8.jpg",
     "status": "keep",
     "notes": "chroma orange #ff9a2a (orange-bright key) source for the keyer, batch cast emotions 2 (shinon-stand-shocked-orange)"
@@ -1492,7 +1492,7 @@
     "canvas": "own",
     "bytes": 61532,
     "sha256": "357f81a1087f4d5864a2ad4c130fa0f505762997c27054bedc106b908b30cc9b",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/b7edbba8-00a0-4e94-8f04-3c1f41f992ed.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/shinon-stand-shocked.png."
@@ -1504,7 +1504,7 @@
     "height": 1184,
     "bytes": 52232,
     "sha256": "499f6c857aa2ac584c068cbb02a954661ebce4a89e8a77a57b237aef11b45570",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/shinon-terminal-neutral.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/shinon-terminal-neutral.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
@@ -1517,7 +1517,7 @@
     "canvas": "own",
     "bytes": 56913,
     "sha256": "df1636f064deb9b095c9227439267ab5c0dffdd6454d0c18b03f0d2b7b859710",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/7e395fa9-e4ae-4a23-a4e0-7345f0ea42ad.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch movement poses (shinon walk neutral), key green"
@@ -1530,7 +1530,7 @@
     "canvas": "own",
     "bytes": 57537,
     "sha256": "953cf025d449d93d13805d733f5dc1a2df8dfc8a922926b417046d2c26913479",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/3f9236c9-fe4a-4dc2-8e1d-44f3127b032c.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch slot exact faces (shinon walk wary), key green"
@@ -1542,7 +1542,7 @@
     "height": null,
     "bytes": 2352,
     "sha256": "38cec9d34f96540ce408926ebfcfa046eb2da161555ec208d8a8a11c1d5bca8d",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/portraits/sources.json (copied as-is on 2026-12-10, original file name kept).",
     "status": "keep",
     "notes": "Provenance for the 4 portraits: tool, date, style and prompt per id. Not an image, so it has no pixel size."
@@ -1555,7 +1555,7 @@
     "canvas": "own",
     "bytes": 1416551,
     "sha256": "ae136043d9600700b1cc3e13d97fcf8e9d6cf52ec681651160dcdf9f80a7825c",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/b65a088d-abd1-4985-ae50-3443c8a037dd.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (vannon-arms-crossed-close-front), key green"
@@ -1568,7 +1568,7 @@
     "canvas": "own",
     "bytes": 106237,
     "sha256": "12b9d46a03752e9c3293eaf1ced9291160867537896b03e3cfecdc338fb7044f",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/107b4d22-9861-4ec5-8a04-5618efea9736.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch props family and renders (vannon close angry v2), key green"
@@ -1581,7 +1581,7 @@
     "canvas": "own",
     "bytes": 109274,
     "sha256": "0fd2227ea3e617ae211ad54701025782bf3bb3a7a2656a77ea06ba6522ec3826",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/b2d7abc0-76cb-4bc3-bfdf-cf998d603276.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 2 (vannon close angry), key green"
@@ -1594,7 +1594,7 @@
     "canvas": "own",
     "bytes": 108198,
     "sha256": "304cb9689cb87278f274d8d642677f9c5a155b06ae95268248ce891281ef6814",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/867f22c9-3eac-400e-84f3-cd4d05cf8f00.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close stand emotions (challenged), key green"
@@ -1607,7 +1607,7 @@
     "canvas": "own",
     "bytes": 107501,
     "sha256": "5b6eff22bff250b2aa0565e1cc103ff26f5ff746baf8af87e8449e53e0e10124",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/70ac48b5-5857-439f-86f9-a9c3d73db5f7.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch slot exact faces (vannon close concerned), key green"
@@ -1619,7 +1619,7 @@
     "height": 1184,
     "bytes": 113360,
     "sha256": "2036b51635e1f06f74bcaa7f1b1c07266571f7023cf5c6d4e2b4cff1015ba3e3",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/vannon-close-defensive.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/vannon-close-defensive.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
@@ -1632,7 +1632,7 @@
     "canvas": "own",
     "bytes": 101291,
     "sha256": "4ea0704260fe49fbb0727512b2037928611d40bb0c66d9f943e941baa0106bfc",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/60a33149-cd01-421e-be7b-b21814b5e47e.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero and re-shoots (desk focused re-shoot), key green"
@@ -1645,7 +1645,7 @@
     "canvas": "own",
     "bytes": 113833,
     "sha256": "6e9c5e20f2f73251e589173f67412202d6ae79b34454eae2fa402fa9adb94760",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/b78388a4-bf75-4c3a-b226-8e166a28ee43.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 2 (focused), key green"
@@ -1658,7 +1658,7 @@
     "canvas": "own",
     "bytes": 105823,
     "sha256": "e68e2c9450a7777bd36f91654d188b76404de8989f83ef3539622309c71aeb76",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/53f7e082-cc6a-4d6c-a6c9-937933aab409.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 1, key green"
@@ -1671,7 +1671,7 @@
     "canvas": "own",
     "bytes": 105770,
     "sha256": "287fbe7b317cc005f39fe37799c843c59f21b0007800c73cf69c176742e6cb71",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/c605bd3c-3686-4d00-ab05-1a503fbad088.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close desk 2 (wary), key green"
@@ -1684,7 +1684,7 @@
     "canvas": "own",
     "bytes": 99801,
     "sha256": "c75bcaf76589da842b1afa912a966fc3ba85de6786d90f0cbe35c449b805a2a5",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/9aa04772-75f9-4482-a444-dfd73d01b5e7.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
@@ -1697,7 +1697,7 @@
     "canvas": "own",
     "bytes": 108213,
     "sha256": "f5f6e946edcd3455d286ff5b90847218731b4517ced870aa4bce28225733bfa7",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/b827e1b1-5882-4ca2-a1d1-8aa5302e3c82.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero and re-shoots (hero heroic), key green"
@@ -1710,7 +1710,7 @@
     "canvas": "own",
     "bytes": 96249,
     "sha256": "5757d68a38b22b8e6138972c9b40df3dd788c2bebf0211346239633f23d2f293",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/f639ffa6-e5b2-4927-ba85-0ac0c0042025.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close 1, key green"
@@ -1723,7 +1723,7 @@
     "canvas": "own",
     "bytes": 108947,
     "sha256": "e33bd59a5b41fd2092b128abc0124d2eec57cb7ac9ff4d701425f22a77ff6489",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/9df7ef38-2d30-4a9c-9c78-ea978e807a9b.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close stand emotions (skeptical), key green"
@@ -1736,7 +1736,7 @@
     "canvas": "own",
     "bytes": 96507,
     "sha256": "ca6e21c7ee90e8d6e2e325ea7602b9e12008ecd703ef518c5c464055f274ea4f",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/dfcd5f0a-ae0a-4e4f-8a36-0873ceddaefe.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 1, key green"
@@ -1749,7 +1749,7 @@
     "canvas": "own",
     "bytes": 1289519,
     "sha256": "522f6bd8bc676142272c731a10ad278731a9565926e665cabbc4a2c7dc189978",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/2138130b-c6a0-4f1d-9d17-40c9059f269d.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (vannon-command-close-front), key green"
@@ -1762,7 +1762,7 @@
     "canvas": "own",
     "bytes": 67697,
     "sha256": "60c88e6b96c4bb8f18ad6485da32eb18b90b2b98862591231c4ac034411bcbe7",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/23ed161e-833c-4273-8398-22550e8873b8.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch movement poses (vannon command focused), key green"
@@ -1774,7 +1774,7 @@
     "height": 1184,
     "bytes": 88238,
     "sha256": "c15eb0a7b2e7652082a9a1a43cdfa3d0f00395289426aad5d6cc3c1584d898a1",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/vannon-desk-guarded.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/vannon-desk-guarded.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
@@ -1787,7 +1787,7 @@
     "canvas": "own",
     "bytes": 1469724,
     "sha256": "4ccb23fe79c69e2e14c1921fae5a416a7dfa98a85518ba5ffec4e305a93c4e13",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/c22826ea-d87c-4e1e-8bc2-3d95b48870f1.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (vannon-guard-close-front), key green"
@@ -1800,7 +1800,7 @@
     "canvas": "own",
     "bytes": 73927,
     "sha256": "17a914e1034fb5a13ad1916c4916c4eca0c2de32b6f7bda5dea8e62ab09a89ae",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/4924f8ff-06f8-473a-88a3-e05d8df0b3e3.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
@@ -1813,7 +1813,7 @@
     "canvas": "own",
     "bytes": 1194507,
     "sha256": "143c2fabbdc8aa59705bd8c20e8d1db1982c91394d7e4e898ce6175e639007bc",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/59fae26d-40e1-423c-9c4b-f8d9e1e3ce18.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (vannon-lean-close-front), key green"
@@ -1825,7 +1825,7 @@
     "height": 1184,
     "bytes": 111866,
     "sha256": "0d470ec092a4981d40b9934a332e8975e9a1b0f060ea6e95fb1984b1b3aabbb8",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/portraits/vannon.jpg (copied as-is on 2026-12-10). Freebuff generate_image, 2026-12-08. Young developer, messy dark brown hair, amber eyes, stubble, black over-ear headphones, brown techwear jacket. Prompt in references/sources.json.",
     "status": "keep",
     "notes": "In-house AI portrait, 880x1184 (3:4). Not in production; identity reference for the cast."
@@ -1838,7 +1838,7 @@
     "canvas": "own",
     "bytes": 1549072,
     "sha256": "3048c006c7d7d0f2019315fea7f71f56d6e71e84032759322dc6f36d21b1bc1a",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/7d38c4a4-2b96-4036-af20-8558153a8ea3.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (vannon-sit-close-front), key green"
@@ -1851,7 +1851,7 @@
     "canvas": "own",
     "bytes": 70708,
     "sha256": "f5886667cc9a86496a4a8b95d6d7dc31304db4ca3f6df1688e150ea4825b5a1c",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/199a10ac-c060-4952-a769-0d30d7805aaf.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/vannon-stand-afraid.png."
@@ -1864,7 +1864,7 @@
     "canvas": "own",
     "bytes": 59790,
     "sha256": "b6755110728834330475afb9dd2c0b6df83881fccb621c6e02eaf4fe66e92f89",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/58d557ee-e0bc-4bdf-ba2b-53328fddab15.jpg",
     "status": "keep",
     "notes": "chroma green #00ff00 (green key) source for the keyer, batch cast emotions 2 (vannon-stand-angry)"
@@ -1877,7 +1877,7 @@
     "canvas": "own",
     "bytes": 68233,
     "sha256": "4c40e2925cb6b660f0c4495c2156276d1fdd6c98d4d08031293e857c4e31a7f8",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/c35f0c6b-e43b-455f-a44a-10d93ff4a98b.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch challenged 1, key green"
@@ -1890,7 +1890,7 @@
     "canvas": "own",
     "bytes": 63504,
     "sha256": "672b5f9bfd35e1aeae55c33f9a919ed4d970ee524657be762e496873955a95c0",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/e105f9e7-bd52-4c7d-8383-1e5031b4bf62.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch props family and renders (vannon stand defensive), key green"
@@ -1903,7 +1903,7 @@
     "canvas": "own",
     "bytes": 64226,
     "sha256": "11a4553fc4150bde9e7d79a4fac662851187a6dd3f7054381dbf8874931957f3",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/121051c1-4756-496a-8f67-148db44d28f4.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/vannon-stand-embarrassed.png."
@@ -1916,7 +1916,7 @@
     "canvas": "own",
     "bytes": 61702,
     "sha256": "50d5ac5c0855d533886e319d4ffbc066b9863653230c15081a90aff89a1d8b28",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/0db5a956-0180-48fc-99c9-4d154fa57a1b.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, 832x1248 JPG. Keyed to cutouts/vannon-stand-neutral.png."
@@ -1929,7 +1929,7 @@
     "canvas": "own",
     "bytes": 63660,
     "sha256": "de609b11d59c89f9c422afdb9f80547dae43eef0386f079286fe488cc73edbbf",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/bde2db93-ae23-4be5-97d0-0491d9377328.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch cast emotions 1. 832x1248 JPG, keyed to cutouts/vannon-stand-shocked.png."
@@ -1941,7 +1941,7 @@
     "height": 1184,
     "bytes": 61363,
     "sha256": "035582de3c94d5c8a9c0f0b797d837cad2c71a5879a8ca4eac7430cdf4909d41",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Webkit-Factory assets/chapter01/v2/cast/raw/vannon-stand-wary.jpg (copied as-is on 2026-12-10). Source sheet for cutouts/vannon-stand-wary.png.",
     "status": "keep",
     "notes": "Source sheet, 880x1184. The cutout is cut from this file; keep it as the origin record."
@@ -1954,7 +1954,7 @@
     "canvas": "own",
     "bytes": 1198988,
     "sha256": "334d2918d62ffc1c91e9cd5c21bc2bdcbfafb3906ef5767aaf4c69b05791f7b0",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/35beb43e-1866-4806-a72d-d7f7c1438052.jpg (832x1248 PNG in references/)",
     "status": "keep",
     "notes": "chroma green source for the keyer, part 3 full-body and close poses (vannon-walk-close-front), key green"
@@ -1967,7 +1967,7 @@
     "canvas": "own",
     "bytes": 63630,
     "sha256": "4d611da32fe6531f01669096a158f4690eddccf2bc6a964b3c9e3f31128cedb6",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/b596a1ac-ab34-4543-a141-6edec513fe4e.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch props family and renders (vannon walk focused v2), key green"
@@ -1980,7 +1980,7 @@
     "canvas": "own",
     "bytes": 62015,
     "sha256": "2e97bb3ce24983228bf8a3ebfc0d123421894d37fac4a747d625039c31edfdde",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/c91b8e1c-129d-428a-bd9e-915981f411bd.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch slot exact faces (vannon walk focused), key green"
@@ -1993,7 +1993,7 @@
     "canvas": "own",
     "bytes": 59026,
     "sha256": "490a6b388fb672b6624ba19eba361cea5c28163607b0302e51e4d7784a9ad769",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/6e5f08c1-3b40-4380-b6d2-1bbb73e13a00.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch movement poses (vannon walk neutral), key green"
@@ -2006,7 +2006,7 @@
     "canvas": "own",
     "bytes": 84773,
     "sha256": "dd5dbf6ebe4d4b722d2901e7dbb69ab460a2ca205591291055afa3d927e96b1c",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/9bbb9c9f-d5af-4708-a397-4262d5036d1c.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch vex close set (vex close amused), key green"
@@ -2019,7 +2019,7 @@
     "canvas": "own",
     "bytes": 84405,
     "sha256": "0145f465c69bee410f0ee4c6b666bcd38dc1a2bbc744f91a334dac7eb00f5738",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/6f6275f6-07e6-451f-816b-1db4463b489c.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch vex close set (vex close angry), key green"
@@ -2032,7 +2032,7 @@
     "canvas": "own",
     "bytes": 79172,
     "sha256": "cf52b24732f3ba4afd8e513bc05c6f05d1cde0a295aba69965ff2f5effa93a0f",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/edb508fe-d86d-4cbf-af07-add8c157da0d.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch vex close set (vex close challenged), key green"
@@ -2045,7 +2045,7 @@
     "canvas": "own",
     "bytes": 87540,
     "sha256": "29dd8b6b84320218923f8af6e99cc76a9eda09090d163cc33fbdfd29414a73ec",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/f87ec93a-c6f5-43bd-8fad-1e77229a0bba.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch props family and renders (vex close defensive tq), key green"
@@ -2058,7 +2058,7 @@
     "canvas": "own",
     "bytes": 85321,
     "sha256": "aa36d67f0f8c742679bd2a051123e47ddf968ad4ab44e0d8025fcb74892619b1",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/83cccbda-ea83-4eea-9354-bb4c8d58d6ac.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch vex close set (vex close defensive), key green"
@@ -2071,7 +2071,7 @@
     "canvas": "own",
     "bytes": 91974,
     "sha256": "e5db38dc1febc712fe784542830fdef794d96ed35285f0988b54f5300ed0cef9",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/3538e7f7-3980-40e1-b0ff-48a3818a6cc8.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch vex close set (vex close neutral), key green"
@@ -2084,7 +2084,7 @@
     "canvas": "own",
     "bytes": 88552,
     "sha256": "ee2be629d26614401f76ef354c27ec06f3866a5070177b87ae3c94e2ae1379c2",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/7a025a88-2de1-4773-ac8f-e4ce381e31a4.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch vex close set (vex close skeptical), key green"
@@ -2097,7 +2097,7 @@
     "canvas": "own",
     "bytes": 77436,
     "sha256": "d170f1b40cf9f2c645307facca4a3578e43b28ce9e2fa58a2730c89a478eafa9",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/4ec14611-b8bc-489d-a7a5-d2ab9ddcca3a.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch vex close set (vex close wary), key green"
@@ -2110,7 +2110,7 @@
     "canvas": "own",
     "bytes": 62767,
     "sha256": "c07ab1db08db5a0227b1f1dfaa88d7911f796dd3fd262fd0ac817c29ce3f903c",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/85d0216c-988f-4a79-8cb7-e06b1b14b97d.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch props family and renders (vex command challenged), key green"
@@ -2123,7 +2123,7 @@
     "canvas": "own",
     "bytes": 56052,
     "sha256": "af5de8582c582358e2014f57359f8da7648d8c30655a54f58be4f48bfa3ec189",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/b219c709-6d36-4e6f-9114-e6554a831929.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch challenged 1, key green, retry with a clean ground line"
@@ -2136,7 +2136,7 @@
     "canvas": "own",
     "bytes": 52025,
     "sha256": "7fc88a0fd86df930622da6080d9161a6d3c77880018ee7d25f1654ec823c18fd",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/101d211c-c21e-4191-b445-2e48affdad78.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch hero/antagonist/animal 1"
@@ -2149,7 +2149,7 @@
     "canvas": "own",
     "bytes": 60433,
     "sha256": "68dff7dff582e435d27248c9b9ade9639ea1e85a93febc49ba564f261c0e5658",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/86bbb338-7275-42ba-b8c8-57193b811aae.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch slot exact faces (vex stand defensive), key green"
@@ -2162,7 +2162,7 @@
     "canvas": "own",
     "bytes": 55391,
     "sha256": "a6597fa9c0b0e461d14a2737815c944929230a4e49a61b5b0e2ae5662195ed07",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/2ab2969e-4b95-4c88-9a48-8b80739e658f.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch vex close set (vex stand full neutral), key green"
@@ -2175,7 +2175,7 @@
     "canvas": "own",
     "bytes": 64645,
     "sha256": "cc9a80f19fbf6212942bdb4eeb1eb8bcc00a1e8fc5213b7294ab0bf4453822d5",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/da625587-5a54-4384-b82d-63ff75912311.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch close emotions 2 (vex walk challenged), key green"
@@ -2188,7 +2188,7 @@
     "canvas": "own",
     "bytes": 64404,
     "sha256": "813e4c6c9e839c46f090e744dd088a5ee5756224fa726c5e27d214ca281e3b05",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "https://www.codebuff.com/api/v1/generate-image/07257608-45d8-47ed-aea7-cb06b4bebb3e.jpg",
     "status": "keep",
     "notes": "chroma green source for the keyer, batch movement poses (vex walk wary), key green"

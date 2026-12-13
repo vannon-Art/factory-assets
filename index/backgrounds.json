@@ -12,7 +12,7 @@
       "canvas": "832x1248",
       "bytes": 174266,
       "sha256": "1cc025b1aee8a82e9cb4afada0a8bebf0198582b7c91f40c5a134873f745f46a",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, edit chain from backstreet-rain-night-front",
       "status": "keep",
       "notes": "clear night, 832x1248, model output, drifts from the other views. Caveat: model-generated edit of the backstreet angle set, not a measured 360 degree turnaround; the scenery drifts between the views. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask."
@@ -25,7 +25,7 @@
       "canvas": "832x1248",
       "bytes": 171880,
       "sha256": "519d773dcdd0b28e81786f91760e5616894c823cb243f51d3dc6f964e0789829",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, edit chain from backstreet-rain-night-front",
       "status": "keep",
       "notes": "dawn, 832x1248, model output, drifts from the other views. Caveat: model-generated edit of the backstreet angle set, not a measured 360 degree turnaround; the scenery drifts between the views. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask."
@@ -38,7 +38,7 @@
       "canvas": "832x1248",
       "bytes": 66915,
       "sha256": "9e72304f3d735cd82eb624c9ce0c38c25904eacf4c878078214a63c0c9fec5b5",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, edit chain from backstreet-rain-night-front",
       "status": "keep",
       "notes": "fog night, 832x1248, model output, drifts from the other views. Caveat: model-generated edit of the backstreet angle set, not a measured 360 degree turnaround; the scenery drifts between the views. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask."
@@ -51,7 +51,7 @@
       "canvas": "880x1184",
       "bytes": 216231,
       "sha256": "eca2145a3297b7c735890ba590216cb257ce37c7ea1f4a3793d99aef86917546",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Webkit-Factory assets/chapter01/backstreet.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
       "status": "keep",
       "notes": "Rainy neon backstreet with shuttered shopfronts and puddle reflections; no character. 880x1184 flat JPG: no alpha, one view, no mask. Master of Webkit-Factory amb-backstreet.png (550px working cut, not filed here). Legacy: a different alley from the canonical generated backstreet set; kept, superseded by backstreet-rain-night-front.jpg.",
@@ -65,7 +65,7 @@
       "canvas": "832x1248",
       "bytes": 174731,
       "sha256": "a9c119e347305aa66e798d319994c53e3efa6f216d87d2f407f8ada1a8b1f344",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, edit chain from backstreet-rain-night-front",
       "status": "keep",
       "notes": "back, angle set, model output, 832x1248. not a camera angle: same front camera, props and lighting differ. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask."
@@ -78,7 +78,7 @@
       "canvas": "832x1248",
       "bytes": 2521428,
       "sha256": "0c7e16a1b198790ad40bcdad35143ae4b48fa8943e73df71405f2dbae8dfa079",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "https://www.codebuff.com/api/v1/generate-image/b4e06d2d-8699-47a7-9b4b-a230219b3470.jpg (converted to 832x1248 PNG)",
       "status": "keep",
       "notes": "Backstreet alley at night in heavy rain: cracked facade, broken windows, deep cracks in the wet asphalt, water in the gutter, trash bags, one broken street lamp with shattered hanging glass and a weak yellow light. No figures, no text. Flat PNG, no alpha, one view, no mask."
@@ -91,7 +91,7 @@
       "canvas": "832x1248",
       "bytes": 203621,
       "sha256": "557cc89c3c3a4086f59cc3bd26a8926e42903f4e40813ee5d2f112a940c41014",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, edit chain from backstreet-rain-night-front",
       "status": "keep",
       "notes": "front, angle set, model output, 832x1248. not a camera angle: same front camera, props and lighting differ. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask."
@@ -104,7 +104,7 @@
       "canvas": "832x1248",
       "bytes": 195823,
       "sha256": "72fb72188e06835d110a174dc4f37f5d234313e5ac0294192f74d9c0d40f7246",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, edit chain from backstreet-rain-night-front",
       "status": "keep",
       "notes": "left, angle set, model output, 832x1248. not a camera angle: same front camera, props and lighting differ. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask."
@@ -117,7 +117,7 @@
       "canvas": "832x1248",
       "bytes": 184061,
       "sha256": "5a31cef3acc99a9fe275504545ebfe4fa929411e0cbeffee8f8ef279d0a3c483",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, edit chain from backstreet-rain-night-front",
       "status": "keep",
       "notes": "right, angle set, model output, 832x1248. not a camera angle: same front camera, props and lighting differ. This is a different alley from backstreet-night.jpg (880x1184). Flat JPG: no alpha, one view, no mask."
@@ -130,7 +130,7 @@
       "canvas": "880x1184",
       "bytes": 267378,
       "sha256": "345cdeed0944f1762559d1a6595bd8b7a1058c56793106ff23a99c99f3b5bccb",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Webkit-Factory assets/chapter01/city-normal.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
       "status": "keep",
       "notes": "Neon city avenue in rain, cars and billboards; no character. 880x1184 flat JPG: no alpha, one view, no mask. Master of Webkit-Factory amb-city-street.png. Legacy: renamed from backgrounds/city-street-night.jpg to free the name for the 832x1248 plate; this 880x1184 chapter01 plate is a different place from the new one.",
@@ -144,7 +144,7 @@
       "canvas": "832x1248",
       "bytes": 193719,
       "sha256": "93f9a731ba7796b68dfef1bb6bc9c2034d043e5f0e379b17420ed5eea7569564",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "keep",
       "notes": "scene city-street, weather night. Rainy shopping street: glass shopfronts, parked scooters, a bus and cars down the road, traffic lights, neon signs, wet asphalt with reflections. Reads as a night city street."
@@ -157,7 +157,7 @@
       "canvas": "832x1248",
       "bytes": 98988,
       "sha256": "df118c450aceb33be0060c7c6d86f0e4a69b7bd742b7525f7f745b6c2a7d1c00",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "keep",
       "notes": "scene corridor-lobby, weather night. Three elevator doors, a glass entrance onto a night street with a car, one broken ceiling panel and wet footprints on the tile. Reads as a lobby after rain."
@@ -170,7 +170,7 @@
       "canvas": "880x1184",
       "bytes": 206757,
       "sha256": "7fb1ec7f6b2258da740ee35881302c29b20db8a54ecf13ab0cacf64e81a2d21b",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Webkit-Factory assets/chapter01/robot-rain.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
       "status": "keep",
       "notes": "Delivery robot on a wet sidewalk in front of a rolling shutter. The robot is painted into the plate, so it is not a reusable prop. Flat JPG, one view, no mask. Master of amb-robot-rain.png."
@@ -183,7 +183,7 @@
       "canvas": "832x1248",
       "bytes": 178534,
       "sha256": "f7b4909362bc1eccd326c4c05ca2df17a538a0b244a2a6c94796dee209a52022",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "keep",
       "notes": "scene door-alley, weather night. Steel back door under a wall lamp, green wheelie bins, posters on brick, rain and puddles on broken concrete."
@@ -196,7 +196,7 @@
       "canvas": "832x1248",
       "bytes": 207793,
       "sha256": "d3049a8606935e5a878037d07c10e279003ccc2738e7f50c9496e9cdd0009434",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "keep",
       "notes": "scene robot-rain, weather night, rain. A broken white servo robot slumped against a rolling shutter under a red lamp, wet street mirroring it. The robot is painted into the plate, so it is not a reusable cutout."
@@ -209,7 +209,7 @@
       "canvas": "832x1248",
       "bytes": 90988,
       "sha256": "3f87c2ea93a89b2d4d7164bc2c3456509478828e23af3e21f2e0b59fc4e31041",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "keep",
       "notes": "Legacy dusk plate: the sky is a pink-to-violet dusk with a lit skyline, so it reads dusk, not night. Kept, not deleted; superseded by backgrounds/rooftop-night.jpg. Otherwise a clean rooftop: antenna mast, low parapet, ducts, lit skylight.",
@@ -223,7 +223,7 @@
       "canvas": "832x1248",
       "bytes": 67085,
       "sha256": "51b4e4ae8e8cb1e39a2d4395c0ef99adb0aa92621565c0c42b64971796baf77c",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "keep",
       "notes": "scene rooftop, weather night. replaces the dusk plate, deep night, same anchors"
@@ -236,7 +236,7 @@
       "canvas": "832x1248",
       "bytes": 176913,
       "sha256": "c5b1a5eadf1be0956826ee92ea37daa289147c49357931173e706f6df9bfbbf7",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "keep",
       "notes": "scene server-room, weather night. A corridor between two rows of racks, green LEDs, ceiling cable trays, a glass door under a green exit sign. Two rows, not the single rack of server-room-rack.jpg."
@@ -249,7 +249,7 @@
       "canvas": "880x1184",
       "bytes": 170309,
       "sha256": "2130cd0b5472b213e04650b34cec9153b32e4fb938fa22b43760060ed40ad767",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Webkit-Factory assets/chapter01/server-room.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
       "status": "keep",
       "notes": "One server rack under a fluorescent tube in a concrete room. Flat JPG, one view, no mask. Master of amb-server-room.png."
@@ -262,7 +262,7 @@
       "canvas": "880x1184",
       "bytes": 143333,
       "sha256": "0db21611c33a085528b3be2ec27356c4f3daebfc98832d6d10652ce404618861",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Webkit-Factory assets/chapter01/door.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
       "status": "keep",
       "notes": "Steel double service door under a red neon sign; a blank sheet of paper is taped to it as a placeholder. Flat JPG, one view, no mask. Master of amb-door.png."
@@ -275,7 +275,7 @@
       "canvas": "880x1184",
       "bytes": 182733,
       "sha256": "be219153c87ecbef8d16a4f1a0d0dc9979dbc0f021f6dd174debf44367a411fb",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Webkit-Factory assets/chapter01/stairwell.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
       "status": "regenerate",
       "notes": "Regenerate: backstairs with one bulb and littered steps, used as the 1600x2200 cover plate at 1.93x (chapter01/layout-baseline.json, accepted debt to 2026-12-31). The cover needs a taller master than 880x1184. Flat JPG, one view, no mask. Master of amb-stairwell.png. Legacy: renamed from backgrounds/stairwell-night.jpg to free the name for the 832x1248 plate; this 880x1184 chapter01 plate is a different place from the new one.",
@@ -289,7 +289,7 @@
       "canvas": "832x1248",
       "bytes": 97433,
       "sha256": "2e065d167bcf463a1cd6b714b64f8202971656aa94703a8b9947fedb1eee2ef5",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "regenerate",
       "notes": "scene stairwell, weather night. Concrete steps up to a door with a bright gap of light, one bare bulb, graffiti and cracked treads. Clean steps: no litter, unlike stairwell-night-legacy.jpg."
@@ -302,7 +302,7 @@
       "canvas": "832x1248",
       "bytes": 62206,
       "sha256": "bf5f37f3e4148906eb3c47afc56394d78ed240c1abc1fcac2c511c9621626b09",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "https://www.codebuff.com/api/v1/generate-image/f4da1156-55ec-409d-bbc7-923e5e594e6b.jpg",
       "status": "keep",
       "notes": "vannon-desk-night re-shoot, 832x1248, model output. Open-plan office at night: ceiling tiles, empty desks, one desk lamp lit, window to a dark sky, no figures in the frame. Flat JPG: no alpha, one view, no mask. Replaces the old plate where Vannon was painted into the scene."
@@ -315,7 +315,7 @@
       "canvas": "880x1184",
       "bytes": 162691,
       "sha256": "3b57107ff61f68fd26b499d1620d32a9dc273d2154ef17322e2a912f558a1ed7",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Webkit-Factory assets/chapter01/vannon-desk-2.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
       "status": "regenerate",
       "notes": "Regenerate: Vannon sits at a three-monitor desk and the character is painted into the plate, so it cannot sit behind other cast. Also the source of the vannon-desk-guarded cutout (cast.json). Superseded 2026-12-10 by backgrounds/vannon-desk-night-v2.jpg, reason: failed the store's own check. The replacement has no figures, so it can sit behind any cast.",
@@ -329,7 +329,7 @@
       "canvas": "880x1184",
       "bytes": 165108,
       "sha256": "95c2181ad7c74b610c0a2457bc2d6330a80870cd65ffbdd475349035fe3c6057",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Webkit-Factory assets/chapter01/vannon-street-2.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
       "status": "regenerate",
       "notes": "Regenerate: Vannon with a tablet in a rainy neon street, character painted into the plate. Not referenced by any file on Webkit-Factory main. Flat JPG, one view, no mask."
@@ -342,7 +342,7 @@
       "canvas": "832x1248",
       "bytes": 124325,
       "sha256": "5d797cfe78b35a247a6e5cd5020d24046a8a14812722413bf45616a44137dc59",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "keep",
       "notes": "scene window-apartment, weather night. Bedroom with an unmade bed, a wide window onto the lit skyline, TV on a dresser, curtains and one lamp on. No character in frame."
@@ -355,7 +355,7 @@
       "canvas": "880x1184",
       "bytes": 173789,
       "sha256": "fccaa1981265de8a299145090d887bfcc7b7f7a9944a30833493ae458e540da4",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Webkit-Factory assets/chapter01/workshop-vertical.jpg, copied as-is on 2026-12-10. Chapter01 scene plate; the generator and seed are not recorded in Webkit-Factory.",
       "status": "keep",
       "notes": "Workshop desk from close: stacked monitors, cable runs, rainy window. Flat JPG, one view, no mask. Master of amb-workshop.png. The wide view of the same room (workshop-wide.jpg, 1392x752) is held in inbox/: it is a second canvas, and filing it here makes assets:check fail the size rule."
@@ -368,7 +368,7 @@
       "canvas": "832x1248",
       "bytes": 162342,
       "sha256": "2481d95f0596ba46a88802ce8cb9545dfb2e1f05acd5393812884a4725ad7c7e",
-      "license": "internal",
+      "license": "CC-BY-4.0",
       "origin": "Freebuff image model, 832x1248 scene plate, same style family as the backstreet set",
       "status": "regenerate",
       "notes": "scene workshop, weather night. Tool bench, shelves of cardboard boxes, hanging lamps, a large motor with cables on the floor and a window onto the night street. A repair workshop, not the monitor desk of workshop-desk-close.jpg."

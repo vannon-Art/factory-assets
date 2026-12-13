@@ -6,7 +6,7 @@
     "height": null,
     "bytes": 1024,
     "sha256": "3e7cb41164efe91033fcfb607bc3e2559f7af6bfd101d586a1526d390b1b535f",
-    "license": "internal",
+    "license": "CC-BY-4.0",
     "origin": "Copied from Webkit-Factory story/recipe.mjs (PALETTE, FALLBACK, light.fill) on 2026-12-10. No colour was chosen in the store.",
     "status": "keep",
     "notes": "Colour tokens only: 4 POV key colours, slate fallback, fill. Light strengths stay in recipe.mjs."

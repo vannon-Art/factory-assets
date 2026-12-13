@@ -19,7 +19,7 @@ function entryFor(path) {
     height: 1248,
     bytes: 1,
     sha256: 'a'.repeat(64),
-    license: 'internal',
+    license: 'CC-BY-4.0',
     origin: 'test fixture',
     status: 'keep',
     notes: '',
