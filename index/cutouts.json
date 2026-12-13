@@ -1750,15 +1750,15 @@
   {
     "path": "cutouts/lillith-lean-full-neutral-front.png",
     "kind": "cutout",
-    "width": 330,
-    "height": 1152,
+    "width": 391,
+    "height": 1132,
     "canvas": "own",
-    "bytes": 450661,
-    "sha256": "0271280b25d3cabae2ebaeafa7db719518ca3ec4e72101c8f7d3cabf6e1c0710",
+    "bytes": 460801,
+    "sha256": "59750bba99a71dd07bb7f8e413ba9c8b35386895cf07aa68316ae3d8d7bb4682",
     "license": "CC-BY-4.0",
     "origin": "Freebuff image model, flat chroma green (#00ff00), keyed by scripts/m2-cutout.mjs",
     "status": "keep",
-    "notes": "Gewicht auf einem Bein, keine Wand in der Datei. Abweichung: hoher Mantelschlitz zeigt ein blosses Bein, dazu Absaetze statt Boots. Die anderen sieben Dateien tragen Stiefel. Key gruen, coverage 60.47%, weiche Kante 748 px, bbox 248,67 322x1144, Raender 4/4/4/4 px. Figur laut locks/characters.json lillith: langes magenta-violettes Haar, violette Augen, schwarzer asymmetrischer Mantel mit violettem Futter und Silberkette.",
+    "notes": "lillith lean full neutral front, Fassung 2. Gewicht auf einem Bein, Huefte verschoben, keine Wand in der Datei. Zwei getrennte Beine: das linke Knie leicht gebeugt, Fuss etwas zurueck und seitlich, beide Fuesse flach, beide Stiefel sichtbar, Luecke zwischen den Beinen. Gesicht ruhig: neutral. Key gruen, coverage 52.26%, weiche Kante 631 px, bbox 208,64 383x1124, Raender 4/4/4/4 px. Figur laut locks/characters.json lillith: langes magenta-violettes Haar, violette Augen, schwarzer asymmetrischer Mantel mit violettem Futter und Silberkette, schwarze Stiefel. Fassung 1 ist verworfen: die Beine lagen aufeinander und lasen sich als ein Bein mit einem Schuh (out/wave/m2/rejected/).",
     "hasText": false,
     "character": "lillith",
     "pose": "lean",
@@ -1769,7 +1769,7 @@
     "emptyBackground": true,
     "alpha": {
       "hasAlpha": true,
-      "transparentPixels": 150289,
+      "transparentPixels": 211321,
       "cornersTransparent": true
     }
   },
