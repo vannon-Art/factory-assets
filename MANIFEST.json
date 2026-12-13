@@ -6113,8 +6113,8 @@
       "width": 551,
       "height": 1175,
       "hasAlpha": true,
-      "status": "superseded",
-      "supersededBy": "cutouts/vex-stand-neutral.png"
+      "status": "regenerate",
+      "supersededBy": null
     },
     {
       "path": "cutouts/vex-stand-cold-v2.png",
@@ -6193,8 +6193,8 @@
       "width": 392,
       "height": 1175,
       "hasAlpha": true,
-      "status": "keep",
-      "supersededBy": null
+      "status": "superseded",
+      "supersededBy": "cutouts/vex-command-full-neutral-front.png"
     },
     {
       "path": "cutouts/vex-walk-challenged.png",
@@ -15807,9 +15807,9 @@
           "cutouts/vex-command-full-neutral-front.png",
           "cutouts/vex-stand-neutral.png"
         ],
-        "winner": "cutouts/vex-stand-neutral.png",
+        "winner": "cutouts/vex-command-full-neutral-front.png",
         "superseded": [
-          "cutouts/vex-command-full-neutral-front.png"
+          "cutouts/vex-stand-neutral.png"
         ]
       },
       {
@@ -15838,8 +15838,8 @@
       "references": 170
     },
     "byStatus": {
-      "keep": 417,
-      "regenerate": 20,
+      "keep": 416,
+      "regenerate": 21,
       "drop": 138,
       "superseded": 17
     },
