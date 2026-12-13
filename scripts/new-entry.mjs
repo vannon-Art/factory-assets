@@ -87,6 +87,10 @@ function main() {
   }
   const emptyBackground = flag('empty-background', null);
   if (emptyBackground !== null) entry.emptyBackground = emptyBackground === 'true';
+  // Areal: a room is `interior`, a street or courtyard plate is `exterior`.
+  // Written only when given, so families without the split keep their shape.
+  const area = flag('area', null);
+  if (area) entry.area = area;
   if (info.alpha && info.alpha.hasAlphaChannel) {
     entry.alpha = {
       hasAlpha: info.alpha.hasAlphaChannel,

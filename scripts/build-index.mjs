@@ -14,6 +14,7 @@ const FIELDS = {
   sha256: 'hash of the file as committed',
   license: 'SPDX id: CC-BY-4.0 (images) or OFL-1.1 (fonts)',
   origin: 'what produced it: tool, prompt id, source sheet, or hand drawn',
+  area: 'interior | exterior (only where a family mixes rooms and outdoor plates)',
   status: 'keep | regenerate',
   notes: 'free text',
 };
