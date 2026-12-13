@@ -30,9 +30,9 @@ export const TOLERANCE = { offsetPx: 4, scale: 0.01 };
 export const STRUCTURE_MIN = 0.4;
 
 // Weather tokens that end an `ext-<place>-<weather>` name. Longest first, and
-// the place is lazy: `ext-backstreet-clear-night` is place backstreet, weather
-// clear-night, not place backstreet-clear.
-const WEATHERS = ['clear-night', 'rain-night', 'dawn', 'day', 'dusk', 'night', 'rain', 'fog'];
+// the place is lazy: `ext-backstreet-steel-door-clear-night` is place
+// backstreet-steel-door, weather clear-night, not place backstreet-steel-door-clear.
+const WEATHERS = ['clear-night', 'rain-night', 'fog-night', 'dawn', 'day', 'dusk', 'night', 'rain', 'fog'];
 const NAME = new RegExp(`^ext-(.+?)-(${[...WEATHERS].sort((a, b) => b.length - a.length).join('|')})\\.(jpe?g|png)$`);
 const MASTER_FILE = /^master-([a-z0-9-]+)\.json$/;
 const INDEX = 'index/backgrounds.json';

@@ -1,0 +1,25 @@
+{
+  "place": "backstreet-white-frame",
+  "label": "Backstreet, white frame",
+  "master": "backgrounds/ext-backstreet-white-frame-dawn.jpg",
+  "facade": "white-frame-window",
+  "decided": "2026-12-13",
+  "reason": "Renamed out of backstreet on 2026-12-13: the window is a white-framed unit without the bars of backstreet-rain-night-front, so these three are another place, not weather states of it. The master is the medoid of the three (mean edge correlation 0.687 against the other two).",
+  "variants": [
+    {
+      "plate": "backgrounds/ext-backstreet-white-frame-dawn.jpg",
+      "verdict": "keep",
+      "why": "Medoid of the three, master of this place."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-white-frame-clear-night.jpg",
+      "verdict": "keep",
+      "why": "Same white-frame facade as the master."
+    },
+    {
+      "plate": "backgrounds/ext-backstreet-white-frame-fog-night.jpg",
+      "verdict": "keep",
+      "why": "Same white-frame facade as the master."
+    }
+  ]
+}
