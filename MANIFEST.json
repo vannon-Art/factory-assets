@@ -565,22 +565,6 @@
       "supersededBy": null
     },
     {
-      "path": "backgrounds/floor-above-corridor-night.jpg",
-      "family": "backgrounds",
-      "character": "unknown",
-      "pose": "unknown",
-      "framing": "unknown",
-      "emotion": "unknown",
-      "angle": "unknown",
-      "bytes": 164249,
-      "sha256": "593aaabd53dc73cda062794b93776376ec9a3fbaf10563be3d8fb8a253046216",
-      "width": 832,
-      "height": 1248,
-      "hasAlpha": false,
-      "status": "regenerate",
-      "supersededBy": null
-    },
-    {
       "path": "backgrounds/floor-above-office-night.jpg",
       "family": "backgrounds",
       "character": "unknown",
@@ -818,38 +802,6 @@
       "height": 1184,
       "hasAlpha": false,
       "status": "keep",
-      "supersededBy": null
-    },
-    {
-      "path": "backgrounds/stairwell-night-legacy.jpg",
-      "family": "backgrounds",
-      "character": "unknown",
-      "pose": "unknown",
-      "framing": "unknown",
-      "emotion": "unknown",
-      "angle": "unknown",
-      "bytes": 182733,
-      "sha256": "be219153c87ecbef8d16a4f1a0d0dc9979dbc0f021f6dd174debf44367a411fb",
-      "width": 880,
-      "height": 1184,
-      "hasAlpha": false,
-      "status": "regenerate",
-      "supersededBy": null
-    },
-    {
-      "path": "backgrounds/stairwell-night.jpg",
-      "family": "backgrounds",
-      "character": "unknown",
-      "pose": "unknown",
-      "framing": "unknown",
-      "emotion": "unknown",
-      "angle": "unknown",
-      "bytes": 97433,
-      "sha256": "2e065d167bcf463a1cd6b714b64f8202971656aa94703a8b9947fedb1eee2ef5",
-      "width": 832,
-      "height": 1248,
-      "hasAlpha": false,
-      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -1330,38 +1282,6 @@
       "height": 1199,
       "hasAlpha": true,
       "status": "keep",
-      "supersededBy": null
-    },
-    {
-      "path": "cutouts/lhytaria-stand-challenged.png",
-      "family": "cutouts",
-      "character": "lhytaria",
-      "pose": "stand",
-      "framing": "full",
-      "emotion": "challenged",
-      "angle": "front",
-      "bytes": 481898,
-      "sha256": "bf0906a90710fb215621c8724bf3e455e00a18113cacbfd94becd22d55551251",
-      "width": 711,
-      "height": 1216,
-      "hasAlpha": true,
-      "status": "regenerate",
-      "supersededBy": null
-    },
-    {
-      "path": "cutouts/lhytaria-stand-close-neutral-three-quarter.png",
-      "family": "cutouts",
-      "character": "lhytaria",
-      "pose": "stand",
-      "framing": "close",
-      "emotion": "neutral",
-      "angle": "three-quarter",
-      "bytes": 1599834,
-      "sha256": "72fc2b72a4c7e0185aa7e74f5a82f902c6e650021cc70fb35a02060fdc864244",
-      "width": 832,
-      "height": 1225,
-      "hasAlpha": true,
-      "status": "regenerate",
       "supersededBy": null
     },
     {
@@ -13832,6 +13752,7 @@
     "lhytaria-stand-close-heroic-three-quarter",
     "lhytaria-stand-close-neutral-back",
     "lhytaria-stand-close-neutral-profile",
+    "lhytaria-stand-close-neutral-three-quarter",
     "lhytaria-stand-close-shocked-back",
     "lhytaria-stand-close-shocked-profile",
     "lhytaria-stand-close-shocked-three-quarter",
@@ -13852,6 +13773,7 @@
     "lhytaria-stand-full-angry-profile",
     "lhytaria-stand-full-angry-three-quarter",
     "lhytaria-stand-full-challenged-back",
+    "lhytaria-stand-full-challenged-front",
     "lhytaria-stand-full-challenged-profile",
     "lhytaria-stand-full-challenged-three-quarter",
     "lhytaria-stand-full-concerned-back",
@@ -19238,10 +19160,10 @@
     ]
   },
   "counts": {
-    "files": 808,
+    "files": 803,
     "byFamily": {
-      "backgrounds": 51,
-      "cutouts": 412,
+      "backgrounds": 48,
+      "cutouts": 410,
       "extras": 8,
       "fonts": 8,
       "fx": 16,
@@ -19252,15 +19174,15 @@
     },
     "byStatus": {
       "keep": 507,
-      "regenerate": 18,
+      "regenerate": 13,
       "drop": 138,
       "superseded": 18,
       "prototype": 127
     },
     "slots": {
       "required": 6240,
-      "filled": 189,
-      "gaps": 6051,
+      "filled": 187,
+      "gaps": 6053,
       "withUnknownAngle": 5,
       "groupsWithMoreThanOneFile": 18,
       "filesSuperseded": 18
